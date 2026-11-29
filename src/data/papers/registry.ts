@@ -5,6 +5,7 @@ import { DistillationPage } from '../../pages/DistillationPage'
 import { ReactPage } from '../../pages/ReactPage'
 import { DeepSeekMoEPage } from '../../pages/DeepSeekMoEPage'
 const DeepSeekV2Page = lazy(() => import('../../pages/DeepSeekV2Page').then(module => ({ default: module.DeepSeekV2Page })))
+const DeepSeekR1Page = lazy(() => import('../../pages/DeepSeekR1Page').then(module => ({ default: module.DeepSeekR1Page })))
 
 /** 后续新论文页：在此注册 slug → 页面组件，时间线 visual 填 `/papers/<slug>` */
 export const paperRegistry: Record<string, ComponentType> = {
@@ -14,6 +15,7 @@ export const paperRegistry: Record<string, ComponentType> = {
   react: ReactPage,
   'deepseek-moe': DeepSeekMoEPage,
   'deepseek-v2': DeepSeekV2Page,
+  'deepseek-r1': DeepSeekR1Page,
 }
 
 export function getPaperPage(slug: string) {

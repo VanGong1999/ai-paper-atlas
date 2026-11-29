@@ -158,6 +158,25 @@ npm run build
 
 整站浏览器验收函数 `scripts/other-papers-browser.js` 检查 1440、715、390 三种宽度与两种主题；同样通过 Playwright CLI `run-code` 执行，使用端口 5184。
 
+## 以后新增论文
+
+从 [PROMPT.md](PROMPT.md) 复制日常指令即可。完整的通用主提示词、六篇现有论文专用要求，以及新论文要求生成、原文审查、图解优化、最终验收与续做模板，见 [论文提示词使用说明](prompts/papers/README.md)。
+
+## DeepSeek-R1 交互精读
+
+入口：`/papers/deepseek-r1`，已接入研究时间线与论文列表。2025 年 1 月节点以 [arXiv:2501.12948v1](https://arxiv.org/abs/2501.12948v1) 为唯一主来源，使用独立保存的 22 页初版 PDF；项目之前的 `2501.12948.pdf` 是后来修订的 86 页版本，不混入初版页面。
+
+- 15 个中文学习章节，分清 R1-Zero 纯 RL、R1 两轮 SFT/两轮 RL 和六个仅 SFT 的蒸馏模型。
+- 可调整奖励、策略比值、裁剪幅度与 KL 的 GRPO 小组计算器；可操作拒绝采样条件、pass@1 与多数投票类比。
+- 初版 3 个编号公式、3 张原图、6 张原表，以及 22 页原文图像/文本档案；所有图表保留来源页码。教学数值与论文结果分别标注。
+- 桌面三栏阅读、移动端目录、亮暗主题、概念悬停/固定与本地学习进度。
+- 专用提示词见 [deepseek-r1.md](prompts/papers/specialized/deepseek-r1.md)；覆盖与验证见 [DeepSeek-R1 原文核对报告](docs/deepseek-r1-source-review.md)。
+
+```sh
+node --test scripts/deepseek-r1-math.test.mjs scripts/deepseek-r1-source.test.mjs
+npm run build
+```
+
 ## 数据维护索引
 
 - 首页事件：`src/data/timeline.ts`

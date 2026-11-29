@@ -12,6 +12,7 @@ export function SourceArchive({
   title,
   pdf,
   imageRoot,
+  imageExtension = "png",
   pages,
   entries,
   initialPage = 1,
@@ -19,6 +20,7 @@ export function SourceArchive({
   title: string;
   pdf: string;
   imageRoot: string;
+  imageExtension?: "png" | "webp";
   pages: SourcePage[];
   entries: SourceEntry[];
   initialPage?: number;
@@ -143,7 +145,7 @@ export function SourceArchive({
           {mode === "image" ? (
             <img
               key={page}
-              src={`${asset(imageRoot)}/page-${page}.png`}
+              src={`${asset(imageRoot)}/page-${page}.${imageExtension}`}
               alt={`${title} 原论文第 ${page} 页，保留原始图表、公式和版式`}
               loading="lazy"
             />

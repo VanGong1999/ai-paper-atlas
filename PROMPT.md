@@ -1,10 +1,39 @@
-# 添加论文提示词
+# 论文整理与交互可视化提示词入口
 
-在 Vite + React 应用中为 ORBIT 研究图谱新增一篇论文驾驶舱。
+以后新增论文，默认使用 [通用主提示词](prompts/papers/master.md)。它规定原文覆盖、讲解深度、计算图、悬停解释、亮暗主题、项目接入与验收标准。
 
-1. 在 `src/data/papers/【slug】/` 准备 `lessons.ts`（教学步骤与舞台节点）、`fulltext-zh.ts`（按原文章节的中译）、`originals-en.ts`（英文对照摘录）。
-2. 新增 `src/pages/【Name】Page.tsx`，复用 `components/paper/*` 驾驶舱壳（Learn / 全文中译 / hover 讲解 / 步骤条）。
-3. 在 `src/data/papers/registry.ts` 注册 slug → 页面组件；在 `src/data/timeline.ts` 加入准确日期、机构、主题、中文摘要、`url` 与 `visual: '/papers/【slug】'`。首页点击该节点即进入，无需改顶栏。
-4. PDF 放入 `public/article/`，链接使用 `import.meta.env.BASE_URL`。
-5. 先阅读原论文，区分论文结果与解释性推断；交互可视化用示意数据，不伪装成论文实验。支持减少动态效果（`prefers-reduced-motion`）。
-6. `npm run build` 通过后说明验证结果。
+完整用法和全部模板见 [提示词使用说明](prompts/papers/README.md)。这些是可复制的项目提示词，不会自动在其他项目或新对话中生效；使用时明确要求读取它们。
+
+## 日常最短用法
+
+把下面内容复制给能够访问本项目的编程助手，替换方括号即可：
+
+```text
+请读取本项目 PROMPT.md，并按 prompts/papers/master.md 的完整标准，
+为下面这篇论文新增交互精读页面：
+
+论文：[标题]
+原文：[PDF 路径、附件或官方链接]
+指定版本：[版本号；未指定时先确认下载到的具体版本并记录]
+页面 slug：[可留空，由你生成]
+额外重点：[可留空]
+
+先阅读完整正文和附录，再生成适用于这篇论文的专用整理要求，
+并连续完成原文核对、中文讲解、交互可视化、亮暗主题、来源索引和验收。
+沿用现有页面的设计语言，按论文内容设计图解，不固定章节数和步骤数。
+直接在当前项目完成实现和验证；保留已有改动，不自动提交、推送或部署。
+除缺失原文、版本冲突或确实影响结果的歧义外，不必停下来征求常规实现选择。
+```
+
+## 模板选择
+
+| 要做的事 | 使用的提示词 |
+|---|---|
+| 完整新增一篇论文 | [通用主提示词](prompts/papers/master.md) |
+| 为任意新论文生成专用要求 | [单篇专用提示词生成器](prompts/papers/profile-generator.md) |
+| 对照原文查遗漏和错误 | [原文覆盖与事实审查](prompts/papers/source-audit.md) |
+| 改进粗糙计算图和悬停解释 | [可视化与讲解优化](prompts/papers/visual-refinement.md) |
+| 完成后的验收与交叉核查 | [最终验收](prompts/papers/acceptance.md) |
+| 分批工作或新对话继续 | [续做与交接](prompts/papers/resume.md) |
+
+六篇已实现论文的专用要求位于 [specialized](prompts/papers/README.md#现有六篇论文的专用要求)，应与通用主提示词一起使用。

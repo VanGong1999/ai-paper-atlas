@@ -1,0 +1,53 @@
+{
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "arxiv": "2501.12948v1",
+  "submitted": "2025-01-22",
+  "url": "https://arxiv.org/abs/2501.12948v1",
+  "pdf": "article/deepseek/2501.12948v1.pdf",
+  "pdfSha256": "52d8ca3ac93e88cef9944e1fd03b0e04aec5954495a8250fb2fadf8fa20a4dad",
+  "physicalPages": 22,
+  "numberedEquations": [
+    {"id":"eq-1","page":5,"topic":"GRPO clipped objective"},
+    {"id":"eq-2","page":5,"topic":"reference KL estimator"},
+    {"id":"eq-3","page":5,"topic":"group relative advantage"}
+  ],
+  "figures": [
+    {"id":"fig-1","page":1,"topic":"main model benchmark overview"},
+    {"id":"fig-2","page":7,"topic":"R1-Zero AIME training trajectory"},
+    {"id":"fig-3","page":8,"topic":"R1-Zero response length during RL"}
+  ],
+  "tables": [
+    {"id":"table-1","page":6,"topic":"R1-Zero training template"},
+    {"id":"table-2","page":7,"topic":"R1-Zero reasoning comparison"},
+    {"id":"table-3","page":9,"topic":"aha moment transcript"},
+    {"id":"table-4","page":13,"topic":"main model benchmark comparison"},
+    {"id":"table-5","page":14,"topic":"distilled model evaluation"},
+    {"id":"table-6","page":15,"topic":"32B RL versus distillation"}
+  ],
+  "sections": [
+    {"id":"abstract","page":1,"lesson":"overview","status":"chinese-explanation"},
+    {"id":"1","page":3,"lesson":"overview","status":"chinese-explanation"},
+    {"id":"1.1","page":4,"lesson":"overview","status":"chinese-explanation"},
+    {"id":"1.2","page":4,"lesson":"eval","status":"chinese-explanation"},
+    {"id":"2.1","page":5,"lesson":"overview","status":"interactive"},
+    {"id":"2.2","page":5,"lesson":"zero","status":"interactive"},
+    {"id":"2.2.1","page":5,"lesson":"grpo","status":"interactive"},
+    {"id":"2.2.2","page":6,"lesson":"rewards","status":"interactive"},
+    {"id":"2.2.3","page":6,"lesson":"rewards","status":"chinese-explanation"},
+    {"id":"2.2.4","page":6,"lesson":"evolution","status":"source-figure-and-chinese-explanation"},
+    {"id":"2.3","page":9,"lesson":"pipeline","status":"interactive"},
+    {"id":"2.3.1","page":9,"lesson":"cold","status":"chinese-explanation"},
+    {"id":"2.3.2","page":10,"lesson":"cold","status":"chinese-explanation"},
+    {"id":"2.3.3","page":10,"lesson":"sampling","status":"interactive"},
+    {"id":"2.3.4","page":11,"lesson":"all-rl","status":"interactive"},
+    {"id":"2.4","page":11,"lesson":"distill","status":"source-table-and-chinese-explanation"},
+    {"id":"3","page":11,"lesson":"eval","status":"interactive"},
+    {"id":"3.1","page":13,"lesson":"eval","status":"source-table-and-chinese-explanation"},
+    {"id":"3.2","page":14,"lesson":"distill","status":"source-table-and-chinese-explanation"},
+    {"id":"4.1","page":14,"lesson":"small-eval","status":"source-table-and-chinese-explanation"},
+    {"id":"4.2","page":15,"lesson":"failed","status":"chinese-explanation"},
+    {"id":"5","page":16,"lesson":"limits","status":"chinese-explanation"},
+    {"id":"references","page":17,"lesson":"archive","status":"original-pages"},
+    {"id":"appendix-a","page":20,"lesson":"archive","status":"original-pages"}
+  ]
+}

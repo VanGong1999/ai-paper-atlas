@@ -457,6 +457,7 @@ export const timeline: TimelineEvent[] = [
     blurb: '用强化学习激发推理，并研究向小模型蒸馏。',
     why: '开源推理模型浪潮的引爆点之一。',
     url: 'https://arxiv.org/abs/2501.12948',
+    visual: '/papers/deepseek-r1',
   },
   {
     id: 'kimi-k15-2025',
