@@ -88,9 +88,6 @@ export function HomePage() {
         </div>
       </section>
 
-      <Link to="/topics/pretraining" className="pt-topic-link"><span>ORBIT FIELD GUIDE / 001</span><strong>预训练，从第一步到下一代模型。</strong><span>探索专题 ↗</span></Link>
-      <Link to="/topics/inference" className="pt-topic-link"><span>ORBIT FIELD GUIDE / 002</span><strong>推理 Infra：从第一颗 Token 到系统设计。</strong><span>课程 · 交互实验 · 工程手册</span></Link>
-      <Link to="/topics/architecture" className="pt-topic-link"><span>MODEL ARCHITECTURE / 2017–2026</span><strong>模型架构图谱：跟随一颗 Token，拆开整个模型。</strong><span>架构动画 · 计算实验 · 技术演进</span></Link>
       <LiveTicker events={events} />
 
       <div className={`home-body ${view === 'graph' ? 'is-graph' : 'is-curve'}`}>
@@ -130,6 +127,10 @@ export function HomePage() {
       </div>
 
       <EventList events={events} />
+
+      <Link to="/topics/pretraining" className="pt-topic-link"><span>ORBIT FIELD GUIDE / 001</span><strong>预训练，从第一步到下一代模型。</strong><span>探索专题 ↗</span></Link>
+      <Link to="/topics/inference" className="pt-topic-link"><span>ORBIT FIELD GUIDE / 002</span><strong>推理 Infra：从第一颗 Token 到系统设计。</strong><span>课程 · 交互实验 · 工程手册</span></Link>
+      <Link to="/topics/architecture" className="pt-topic-link"><span>MODEL ARCHITECTURE / 2017–2026</span><strong>模型架构图谱：跟随一颗 Token，拆开整个模型。</strong><span>架构动画 · 计算实验 · 技术演进</span></Link>
     </div>
   )
 }
