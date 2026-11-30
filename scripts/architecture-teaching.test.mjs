@@ -1,0 +1,6 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { coreTeaching } from '../src/data/architecture/core/teaching.ts'
+import { validCoreId } from '../src/data/architecture/core/navigation.ts'
+test('all80 components answer why, intuition, actual principle, example, tradeoff and self-check',()=>{assert.equal(Object.keys(coreTeaching).length,80);for(const [id,t] of Object.entries(coreTeaching)){assert.ok(validCoreId(id),id);assert.equal(t.id,id);for(const key of ['problem','intuition','principle','example'])assert.ok(t[key].length>=30,`${id}:${key}`);assert.ok(t.walkthrough.length>=3,id);for(const key of ['benefits','tradeoffs','scenarios','misconceptions'])assert.ok(t[key].length>=1,`${id}:${key}`);assert.ok(t.check.question&&t.check.answer,id);assert.ok(t.prerequisites.every(validCoreId),id)}})
+test('close-sounding mechanisms preserve their different objectives',()=>{assert.notEqual(coreTeaching.D01.principle,coreTeaching.D02.principle);assert.notEqual(coreTeaching.G06.principle,coreTeaching.G07.principle);assert.notEqual(coreTeaching.A14.principle,coreTeaching.F03.principle);assert.notEqual(coreTeaching.E03.principle,coreTeaching.E04.principle);assert.notEqual(coreTeaching.B08.principle,coreTeaching.B09.principle)})

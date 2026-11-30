@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {resolvePrerequisite as resolve} from '../src/data/architecture/explorer/prerequisites.ts'
+test('named prerequisites resolve stable techniques, while general math remains readable text',()=>{assert.deepEqual(resolve('矩阵乘法'),{target:'TM01',label:'Matrix Multiplication'});assert.equal(resolve('点积').target,'TM10');assert.equal(resolve('KV Cache').target,'IO03');assert.equal(resolve('A01').target,'A01');assert.equal(resolve('未知数学前置'),null)})

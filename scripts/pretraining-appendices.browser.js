@@ -1,0 +1,27 @@
+async(page)=>{
+  const base='http://127.0.0.1:5190/topics/pretraining'
+  const assert=(v,m)=>{if(!v)throw new Error(m)},errors=[];page.on('pageerror',e=>errors.push(e.message))
+  const result={papers:0,newDetails:0,charts:0,metrics:0,unitDecisions:0,conditions:false,latestFilter:false,sourcePage:false,responsiveCases:0,errors}
+  const sources=['deepseek-llm','deepseek-moe','deepseek-v2','deepseek-v3','deepseek-v4','deepseek-v3-insights','deepseek-nsa','deepseek-v32','deepseek-mhc','deepseek-engram','deepseek-v41','qwen1','qwen2','qwen25','qwen3','qwen2-audio','qwen25-omni','qwen3-omni','qwen25-vl','qwen3-vl','qwen35-omni','glm-infilling','glm-130b-paper','chatglm-paper','glm-45-paper','glm-5-paper','minimax-01-paper','minimax-m1-paper','minimax-m2-paper','moonlight-muon','kimi-k2-paper','kimi-k25-paper','kimi-k3-paper']
+  await page.setViewportSize({width:1440,height:1000});await page.goto(base+'?mode=sources');await page.locator('.pt-source-list').waitFor()
+  const ids=new Set()
+  for(const id of sources){const card=page.locator(`[data-paper-source="${id}"]`);await card.locator(':scope>summary').click();await card.locator('.pt-paper-card-body').waitFor();const added=await card.locator('[data-appendix-detail]').evaluateAll(rows=>rows.map(r=>r.getAttribute('data-appendix-detail')));added.forEach(d=>ids.add(d));assert(added.length>0,'no appendixdelta '+id);assert(await card.locator('.pt-appendix-review').count()===1,'missing sourceaudit '+id);await card.locator('.pt-appendix-review>summary').click();assert(await card.locator('[data-appendix-unit]').count()>=2,'units missing '+id);result.unitDecisions+=await card.locator('[data-appendix-unit]').count();await card.locator(':scope>summary').click();result.papers++}
+  result.newDetails=ids.size;assert(ids.size>=60,'substantive delta rendered')
+  await page.goto(base+'?mode=engineering');await page.locator('.pt-paper-knowledge').waitFor();await page.getByRole('button',{name:'按问题跨团队读',exact:true}).click()
+  await page.getByRole('checkbox',{name:'只看本轮附录补充',exact:true}).check();assert(await page.locator('.pt-paper-knowledge [data-paper-source]').count()===33,'all33 reviewedpapersavailable')
+  await page.getByRole('button',{name:'展开本组',exact:true}).click();await page.waitForFunction(()=>document.querySelectorAll('.pt-paper-knowledge [data-paper-source][open]').length===33)
+  assert(await page.locator('.pt-paper-knowledge .pt-paper-detail').count()===ids.size,'only newdetails not old repeated')
+  assert(await page.locator('.pt-paper-knowledge [data-appendix-detail]').count()===ids.size,'all rendereddetailsincremental');result.latestFilter=true
+  await page.locator('.pt-appendix-review>summary').first().click();await page.locator('.pt-appendix-review .pt-source-button').first().click();await page.getByRole('dialog').waitFor()
+  assert((await page.getByRole('dialog').locator('a').filter({hasText:'本地 PDF'}).first().getAttribute('href')).includes('#page='),'sourcepageanchor');await page.keyboard.press('Escape');result.sourcePage=true
+  await page.getByRole('button',{name:'折叠本组',exact:true}).click();await page.waitForFunction(()=>document.querySelectorAll('.pt-paper-knowledge [data-paper-source][open]').length===0)
+  const charts=await page.getByLabel('横向比较问题',{exact:true}).locator('option').evaluateAll(os=>os.map(o=>o.value).filter(v=>v.startsWith('appendix-')))
+  assert(charts.length>=9,'appendixcomparisons')
+  for(const id of charts){await page.getByLabel('横向比较问题',{exact:true}).selectOption(id);await page.locator(`[data-chart="${id}"]`).waitFor();assert(await page.locator('.pt-experiment-conditions>div').count()===4,'changed/fixed/unknown/stage '+id);const ms=await page.getByLabel('横向比较指标',{exact:true}).locator('option').evaluateAll(os=>os.map(o=>o.value));for(const m of ms){await page.getByLabel('横向比较指标',{exact:true}).selectOption(m);const labels=await page.locator('.pt-chart-bar-row>strong').allTextContents();assert(labels.length>=2&&labels.every(s=>s&&!/NaN|Infinity/.test(s)),'numeric labels '+id+'/'+m);result.metrics++}result.charts++}result.conditions=true
+  for(const width of [1440,1024,390]){await page.setViewportSize({width,height:width===390?844:1000});for(const theme of ['light','dark']){if(await page.locator('html').getAttribute('data-theme')!==theme)await page.locator('.theme-toggle').click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'chart root overflow '+width+'/'+theme);result.responsiveCases++}}
+  await page.setViewportSize({width:1440,height:1000});await page.goto(base+'?mode=learn&chapter=optimization&level=engineering');await page.locator('.pt-lesson').waitFor();assert(await page.locator('.pt-content-section').count()>9,'new lesson reasoning')
+  await page.getByRole('checkbox',{name:'只看本轮附录补充',exact:true}).check();await page.getByRole('button',{name:'展开本组',exact:true}).click();await page.locator('.pt-paper-knowledge [data-appendix-detail]').first().waitFor()
+  await page.locator('.pt-paper-knowledge').evaluate(el=>el.scrollIntoView({block:'start'}));await page.screenshot({path:'output/playwright/pretraining-appendices-course.png',animations:'disabled'})
+  await page.setViewportSize({width:390,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'mobile delta overflow');await page.screenshot({path:'output/playwright/pretraining-appendices-mobile.png',animations:'disabled'})
+  assert(errors.length===0,errors.join('\n'));return result
+}

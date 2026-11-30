@@ -1,0 +1,410 @@
+{
+  "experimentSchemaVersion": 1,
+  "environment": {
+    "os": "macOS-15.7.3-arm64-arm-64bit",
+    "python": "3.12.13",
+    "numpy": "2.2.6",
+    "hardware": "Apple M4 CPU"
+  },
+  "measured": {
+    "method": "单层合成注意力，输出向量作为下一步输入。每个请求清空 KV；预热的是执行路径。计时来自进程单调时钟，无网络。",
+    "comparison": {
+      "maxAbsoluteOutputError": 1.1920928955078125e-07,
+      "cachedPeakKvPayloadBytes": 103936,
+      "recomputePersistentKvBytes": 0,
+      "medianRecomputeElapsedMs": 122.54675,
+      "medianCachedElapsedMs": 10.582896000000002,
+      "samplesPerVariant": 12,
+      "warmupsPerVariant": 3
+    },
+    "recompute": {
+      "schemaVersion": 1,
+      "label": "CPU 实测 · 全前缀重算",
+      "kind": "measured",
+      "model": "单层合成因果注意力 · 多头",
+      "modelRevision": "attention-v1:heads=4,width=64,weights-seed=1729,prompt-seed=2041",
+      "framework": "NumPy (einsum, optimize=False)",
+      "frameworkVersion": "2.2.6",
+      "hardware": "Apple M4 CPU",
+      "dtype": "float32",
+      "inputTokens": 192,
+      "outputTokens": 12,
+      "concurrency": 1,
+      "requestRate": null,
+      "cache": "cold",
+      "warmups": 3,
+      "startedAt": "2026-11-29T15:18:31.812533+00:00",
+      "requests": [
+        {
+          "id": "cpu-01",
+          "sentMs": 0.004375,
+          "firstMs": 8.631416999999999,
+          "endMs": 134.60795900000002,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 134.60795900000002
+        },
+        {
+          "id": "cpu-02",
+          "sentMs": 134.640209,
+          "firstMs": 145.508667,
+          "endMs": 274.524334,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 274.524334
+        },
+        {
+          "id": "cpu-03",
+          "sentMs": 274.62075,
+          "firstMs": 284.55116699999996,
+          "endMs": 391.044334,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 391.044334
+        },
+        {
+          "id": "cpu-04",
+          "sentMs": 391.097834,
+          "firstMs": 399.651125,
+          "endMs": 519.1115,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 519.1115
+        },
+        {
+          "id": "cpu-05",
+          "sentMs": 519.16075,
+          "firstMs": 528.95925,
+          "endMs": 633.069875,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 633.069875
+        },
+        {
+          "id": "cpu-06",
+          "sentMs": 633.113542,
+          "firstMs": 640.5557500000001,
+          "endMs": 740.156209,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 740.156209
+        },
+        {
+          "id": "cpu-07",
+          "sentMs": 740.404167,
+          "firstMs": 749.910917,
+          "endMs": 994.575,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 994.575
+        },
+        {
+          "id": "cpu-08",
+          "sentMs": 994.65225,
+          "firstMs": 1025.094375,
+          "endMs": 1205.476084,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 1205.476084
+        },
+        {
+          "id": "cpu-09",
+          "sentMs": 1205.496667,
+          "firstMs": 1224.7614589999998,
+          "endMs": 1345.087834,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 1345.087834
+        },
+        {
+          "id": "cpu-10",
+          "sentMs": 1345.111375,
+          "firstMs": 1351.466709,
+          "endMs": 1443.7581249999998,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 1443.7581249999998
+        },
+        {
+          "id": "cpu-11",
+          "sentMs": 1443.77325,
+          "firstMs": 1450.602167,
+          "endMs": 1536.210542,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 1536.210542
+        },
+        {
+          "id": "cpu-12",
+          "sentMs": 1536.261084,
+          "firstMs": 1544.168584,
+          "endMs": 1653.3353339999999,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 1653.3353339999999
+        }
+      ]
+    },
+    "cached": {
+      "schemaVersion": 1,
+      "label": "CPU 实测 · K/V 缓存增量计算",
+      "kind": "measured",
+      "model": "单层合成因果注意力 · 多头",
+      "modelRevision": "attention-v1:heads=4,width=64,weights-seed=1729,prompt-seed=2041",
+      "framework": "NumPy (einsum, optimize=False)",
+      "frameworkVersion": "2.2.6",
+      "hardware": "Apple M4 CPU",
+      "dtype": "float32",
+      "inputTokens": 192,
+      "outputTokens": 12,
+      "concurrency": 1,
+      "requestRate": null,
+      "cache": "cold",
+      "warmups": 3,
+      "startedAt": "2026-11-29T15:18:33.466904+00:00",
+      "requests": [
+        {
+          "id": "cpu-01",
+          "sentMs": 0.004083,
+          "firstMs": 9.528082999999999,
+          "endMs": 10.334624999999999,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 10.334624999999999
+        },
+        {
+          "id": "cpu-02",
+          "sentMs": 10.347083,
+          "firstMs": 18.358125,
+          "endMs": 19.180042,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 19.180042
+        },
+        {
+          "id": "cpu-03",
+          "sentMs": 19.1995,
+          "firstMs": 30.62625,
+          "endMs": 31.085,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 31.085
+        },
+        {
+          "id": "cpu-04",
+          "sentMs": 31.096667,
+          "firstMs": 38.422917,
+          "endMs": 39.192042,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 39.192042
+        },
+        {
+          "id": "cpu-05",
+          "sentMs": 39.20925,
+          "firstMs": 48.834624999999996,
+          "endMs": 49.436625,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 49.436625
+        },
+        {
+          "id": "cpu-06",
+          "sentMs": 49.451667,
+          "firstMs": 63.565667000000005,
+          "endMs": 64.585625,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 64.585625
+        },
+        {
+          "id": "cpu-07",
+          "sentMs": 64.655083,
+          "firstMs": 74.906375,
+          "endMs": 75.487875,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 75.487875
+        },
+        {
+          "id": "cpu-08",
+          "sentMs": 75.50075,
+          "firstMs": 86.771333,
+          "endMs": 88.121417,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 88.121417
+        },
+        {
+          "id": "cpu-09",
+          "sentMs": 88.143417,
+          "firstMs": 100.686792,
+          "endMs": 101.481542,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 101.481542
+        },
+        {
+          "id": "cpu-10",
+          "sentMs": 101.502708,
+          "firstMs": 114.456917,
+          "endMs": 115.172292,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 115.172292
+        },
+        {
+          "id": "cpu-11",
+          "sentMs": 115.192042,
+          "firstMs": 121.819292,
+          "endMs": 122.108917,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 122.108917
+        },
+        {
+          "id": "cpu-12",
+          "sentMs": 122.12475,
+          "firstMs": 127.7835,
+          "endMs": 128.187625,
+          "outputTokens": 12,
+          "status": "ok",
+          "lastOutputMs": 128.187625
+        }
+      ]
+    }
+  },
+  "teaching": {
+    "method": "固定 10 ms tick 的离散事件重放，时间非实测。",
+    "slo": {
+      "ttft_slo_ms": 30,
+      "tpot_slo_ms": 15
+    },
+    "static": {
+      "benchmarkRun": {
+        "schemaVersion": 1,
+        "label": "教学模拟 · static batching",
+        "kind": "teaching",
+        "model": "确定性 decode 槽位",
+        "modelRevision": "scheduler-v1",
+        "framework": "Python reference scheduler",
+        "frameworkVersion": "3.12.13",
+        "hardware": "离散事件模拟",
+        "dtype": "n/a",
+        "inputTokens": 0,
+        "outputTokens": 5,
+        "concurrency": 2,
+        "requestRate": null,
+        "cache": "cold",
+        "warmups": 0,
+        "startedAt": "2026-01-01T00:00:00Z",
+        "requests": [
+          {
+            "id": "A",
+            "sentMs": 0,
+            "firstMs": 10,
+            "endMs": 50,
+            "outputTokens": 5,
+            "status": "ok",
+            "lastOutputMs": 50
+          },
+          {
+            "id": "B",
+            "sentMs": 0,
+            "firstMs": 10,
+            "endMs": 10,
+            "outputTokens": 1,
+            "status": "ok",
+            "lastOutputMs": 10
+          },
+          {
+            "id": "C",
+            "sentMs": 10,
+            "firstMs": 60,
+            "endMs": 70,
+            "outputTokens": 2,
+            "status": "ok",
+            "lastOutputMs": 70
+          }
+        ]
+      },
+      "summary": {
+        "arrivals": 3,
+        "successfulRequests": 3,
+        "successfulOutputTokens": 8,
+        "eligibleTpot": 2,
+        "windowMs": 70,
+        "p95TtftMs": 50,
+        "p95TpotMs": 10.0,
+        "p95E2eMs": 60,
+        "outputTokensPerSecond": 114.28571428571429,
+        "sloRequests": 2,
+        "sloShareOfArrivals": 0.6666666666666666,
+        "goodputReqPerSecond": 28.571428571428573
+      }
+    },
+    "continuous": {
+      "benchmarkRun": {
+        "schemaVersion": 1,
+        "label": "教学模拟 · continuous batching",
+        "kind": "teaching",
+        "model": "确定性 decode 槽位",
+        "modelRevision": "scheduler-v1",
+        "framework": "Python reference scheduler",
+        "frameworkVersion": "3.12.13",
+        "hardware": "离散事件模拟",
+        "dtype": "n/a",
+        "inputTokens": 0,
+        "outputTokens": 5,
+        "concurrency": 2,
+        "requestRate": null,
+        "cache": "cold",
+        "warmups": 0,
+        "startedAt": "2026-01-01T00:00:00Z",
+        "requests": [
+          {
+            "id": "A",
+            "sentMs": 0,
+            "firstMs": 10,
+            "endMs": 50,
+            "outputTokens": 5,
+            "status": "ok",
+            "lastOutputMs": 50
+          },
+          {
+            "id": "B",
+            "sentMs": 0,
+            "firstMs": 10,
+            "endMs": 10,
+            "outputTokens": 1,
+            "status": "ok",
+            "lastOutputMs": 10
+          },
+          {
+            "id": "C",
+            "sentMs": 10,
+            "firstMs": 20,
+            "endMs": 30,
+            "outputTokens": 2,
+            "status": "ok",
+            "lastOutputMs": 30
+          }
+        ]
+      },
+      "summary": {
+        "arrivals": 3,
+        "successfulRequests": 3,
+        "successfulOutputTokens": 8,
+        "eligibleTpot": 2,
+        "windowMs": 50,
+        "p95TtftMs": 10,
+        "p95TpotMs": 10.0,
+        "p95E2eMs": 50,
+        "outputTokensPerSecond": 160.0,
+        "sloRequests": 3,
+        "sloShareOfArrivals": 1.0,
+        "goodputReqPerSecond": 60.0
+      }
+    }
+  }
+}

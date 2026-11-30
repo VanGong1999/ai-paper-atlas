@@ -1,0 +1,1 @@
+export function playbackFrame(frame:number,length:number,recordedKey:string,nextKey:string){return recordedKey!==nextKey?0:Math.max(0,Math.min(Math.max(0,length-1),Number.isFinite(frame)?Math.floor(frame):0))}

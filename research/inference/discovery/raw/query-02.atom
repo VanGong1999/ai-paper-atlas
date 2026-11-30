@@ -1,0 +1,319 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/MvrLLs6vpSP0HYKfE+WTK4jxuF4</id>
+  <title>arXiv Query: search_query=(ti:FlashAttention OR ti:FlashInfer OR (ti:"attention kernel" AND abs:inference) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:FlashAttention+OR+(ti:FlashInfer+OR+(ti:%22attention+kernel%22+AND+abs:inference)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>36</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2511.11581v1</id>
+    <title>The Anatomy of a Triton Attention Kernel</title>
+    <updated>2025-10-07T13:34:51Z</updated>
+    <link href="https://arxiv.org/abs/2511.11581v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.11581v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A long-standing goal in both industry and academia is to develop an LLM inference platform that is portable across hardware architectures, eliminates the need for low-level hand-tuning, and still delivers best-in-class efficiency. In this work, we demonstrate that portable, efficient cross-platform LLM inference is indeed possible and share our experience. We develop a state-of-the-art paged attention kernel, the core performance-critical component of many LLM deployments, that builds exclusively on the domain-specific just-in-time compiled language Triton to achieve state-of-the-art performance on both NVIDIA and AMD GPUs. We describe our high-level approach, the key algorithmic and system-level improvements, the parameter auto-tuning required to unlock efficiency, and the integrations into a popular inference server that are necessary to bring the performance of a generic Triton attention kernel from 19.7% of the state-of-the-art to 105.9%. Our results highlight how open-source domain-specific languages can be leveraged to unlock model portability across different GPU vendors.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-07T13:34:51Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Burkhard Ringlein</name>
+    </author>
+    <author>
+      <name>Jan van Lunteren</name>
+    </author>
+    <author>
+      <name>Radu Stoica</name>
+    </author>
+    <author>
+      <name>Thomas Parnell</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.18224v3</id>
+    <title>FSA: An Alternative Efficient Implementation of Native Sparse Attention Kernel</title>
+    <updated>2026-07-01T12:50:23Z</updated>
+    <link href="https://arxiv.org/abs/2508.18224v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.18224v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in sparse attention mechanisms have demonstrated strong potential for reducing the computational cost of long-context training and inference in large language models (LLMs). Native Sparse Attention (NSA), one state-of-the-art approach, introduces natively trainable, hardware-aligned sparse attention that delivers substantial system-level performance boosts while maintaining accuracy comparable to full attention. However, the kernel implementation of NSA forces a loop order that is only efficient with a relatively large number of query heads in each Grouped Query Attention (GQA) group, whereas existing LLMs widely adopt a much smaller number of query heads in each GQA group -- such an inconsistency significantly limits the applicability of this sparse algorithmic advance. In this work, we propose Flash Sparse Attention (FSA), an alternative kernel implementation that enables efficient NSA computation across a wide range of popular LLMs with a varied, smaller number of heads in each GQA group on modern GPUs. Compared to vanilla NSA kernel implementation, our empirical evaluation demonstrates that FSA achieves (i) up to 3.5x and on average 1.6x kernel-level latency reduction, (ii) up to 1.25x and 1.09x on average end-to-end training speedup on state-of-the-art LLMs, and (iii) up to 1.36x and 1.11x on average for prefill-phase speedup in LLM generative inference. The source code is open-sourced and publicly available at https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-25T17:22:15Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Ran Yan</name>
+    </author>
+    <author>
+      <name>Youhe Jiang</name>
+    </author>
+    <author>
+      <name>Zhuoming Chen</name>
+    </author>
+    <author>
+      <name>Haohui Mai</name>
+    </author>
+    <author>
+      <name>Beidi Chen</name>
+    </author>
+    <author>
+      <name>Binhang Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.18656v1</id>
+    <title>FlashAttention for Scalable Vector Architectures</title>
+    <updated>2026-08-19T08:02:17Z</updated>
+    <link href="https://arxiv.org/abs/2608.18656v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.18656v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inference with transformer models on CPUs is increasingly important, especially for Small Language Models (SLMs), where vector architectures are emerging as a promising execution substrate. The attention module is a major bottleneck due to high memory bandwidth requirements; FlashAttention mitigates this by fusing operations to improve data locality and reduce intermediate memory traffic. In this paper, we present FlashAttention-V, a blocked FlashAttention for scalable vector architectures that adapts efficiently from short to very long vectors by exploiting parallelism across attention heads, inter-head packing to enable efficient utilization of vector lengths beyond the head dimension, and improving vector register utilization and memory access locality. We integrate FlashAttention-V into ggml within llama.cpp and evaluate it on TinyLlama, Llama 3.2, Qwen2.5, and Pythia-410M using gem5 and a Banana Pi BPI-F3. On the Banana Pi BPI-F3, we confirm that loop reordering and loop unrolling across attention heads are effective optimization principles, scaling performance gains with larger models and most pronounced with short contexts and during decoding. Simulation-based analysis shows that FlashAttention-V achieves 22x-42x speedup over scalar FlashAttention at 512-bit VL in prefill, with an additional 2x-2.5x gain scaling to 64 lanes and 4096-bit VL. During decode, FlashAttention-V achieves 8x-11x speedup using 512-bit vector lengths over scalar FlashAttention, with performance showing diminishing sensitivity to vector width and lane count due to single-token, memory-bound execution. We further identify structural bottlenecks in Q8_0 quantized linear layers that limit arithmetic amortization under long-vector execution, consistent across RVV and Arm SVE, indicating that current quantization formats pose a fundamental challenge to long-vector scalability.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-19T08:02:17Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sonia Rani Gupta</name>
+    </author>
+    <author>
+      <name>Nikela Papadopoulou</name>
+    </author>
+    <author>
+      <name>Miquel Pericàs</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.25224v1</id>
+    <title>AMLA: MUL by ADD in FlashAttention Rescaling</title>
+    <updated>2025-09-24T10:04:59Z</updated>
+    <link href="https://arxiv.org/abs/2509.25224v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.25224v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multi-head Latent Attention (MLA) significantly reduces KVCache memory usage in Large Language Models while introducing substantial computational overhead and intermediate variable expansion. This poses challenges for efficient hardware implementation -- especially during the decode phase. This paper introduces Ascend MLA (AMLA), a high-performance kernel specifically optimized for Huawei's Ascend NPUs. AMLA is built on two core innovations: (1) A novel FlashAttention-based algorithm that replaces floating-point multiplications with integer additions for output block rescaling, leveraging binary correspondence between FP32 and INT32 representations; (2) A Preload Pipeline strategy with hierarchical tiling that maximizes FLOPS utilization: the Preload Pipeline achieves Cube-bound performance, while hierarchical tiling overlaps data movement and computation within the Cube core. Experiments show that on Ascend 910 NPUs (integrated in CloudMatrix384), AMLA achieves up to 614 TFLOPS, reaching 86.8% of the theoretical maximum FLOPS, outperforming the state-of-the-art open-source FlashMLA implementation, whose FLOPS utilization is up to 66.7% on NVIDIA H800 SXM5. The AMLA kernel has been integrated into Huawei's CANN and will be released soon.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-24T10:04:59Z</published>
+    <arxiv:comment>21 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Qichen Liao</name>
+    </author>
+    <author>
+      <name>Chengqiu Hu</name>
+    </author>
+    <author>
+      <name>Fangzheng Miao</name>
+    </author>
+    <author>
+      <name>Bao Li</name>
+    </author>
+    <author>
+      <name>Yiyang Liu</name>
+    </author>
+    <author>
+      <name>Junlong Lyu</name>
+    </author>
+    <author>
+      <name>Lirui Jiang</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <author>
+      <name>Lingchao Zheng</name>
+    </author>
+    <author>
+      <name>Jun Li</name>
+    </author>
+    <author>
+      <name>Yuwei Fan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.04105v1</id>
+    <title>Hardware-Aware FP4 FlashAttention-4</title>
+    <updated>2026-09-03T17:12:35Z</updated>
+    <link href="https://arxiv.org/abs/2609.04105v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.04105v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Blackwell's 4-bit floating-point (FP4) tensor cores do not automatically make attention faster because softmax conversion and on-chip dependencies dominate once its matrix products shrink. We address this with \emph{Direct-P} for noncausal inference and a causal path that passes the forward quantization directly into backward. Direct-P maps scores directly to FP4 probabilities and reaches up to 2.13$\times$ the bfloat16 (BF16) forward throughput on an NVIDIA GB200. The causal path reconstructs probabilities from saved quantized queries and keys and uses 8-bit floating-point (FP8) gradient operands, accelerating a complete single-GPU 8-billion-parameter update by up to 1.14$\times$. Matched distributed training retains FP8 probabilities and values; every tested MXFP4 probability/value training trajectory diverges.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-03T17:12:35Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Robert Hu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.01005v2</id>
+    <title>FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving</title>
+    <updated>2025-04-21T20:10:11Z</updated>
+    <link href="https://arxiv.org/abs/2501.01005v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.01005v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers, driven by attention mechanisms, form the foundation of large language models (LLMs). As these models scale up, efficient GPU attention kernels become essential for high-throughput and low-latency inference. Diverse LLM applications demand flexible and high-performance attention solutions. We present FlashInfer: a customizable and efficient attention engine for LLM serving. FlashInfer tackles KV-cache storage heterogeneity using block-sparse format and composable formats to optimize memory access and reduce redundancy. It also offers a customizable attention template, enabling adaptation to various settings through Just-In-Time (JIT) compilation. Additionally, FlashInfer's load-balanced scheduling algorithm adjusts to dynamism of user requests while maintaining compatibility with CUDAGraph which requires static configuration. FlashInfer have been integrated into leading LLM serving frameworks like SGLang, vLLM and MLC-Engine. Comprehensive kernel-level and end-to-end evaluations demonstrate FlashInfer's ability to significantly boost kernel performance across diverse inference scenarios: compared to state-of-the-art LLM serving solutions, FlashInfer achieve 29-69% inter-token-latency reduction compared to compiler backends for LLM serving benchmark, 28-30% latency reduction for long-context inference, and 13-17% speedup for LLM serving with parallel generation.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-02T02:02:20Z</published>
+    <arxiv:comment>Accepted by MLSys 2025, code available at http://github.com/flashinfer-ai/flashinfer</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zihao Ye</name>
+    </author>
+    <author>
+      <name>Lequn Chen</name>
+    </author>
+    <author>
+      <name>Ruihang Lai</name>
+    </author>
+    <author>
+      <name>Wuwei Lin</name>
+    </author>
+    <author>
+      <name>Yineng Zhang</name>
+    </author>
+    <author>
+      <name>Stephanie Wang</name>
+    </author>
+    <author>
+      <name>Tianqi Chen</name>
+    </author>
+    <author>
+      <name>Baris Kasikci</name>
+    </author>
+    <author>
+      <name>Vinod Grover</name>
+    </author>
+    <author>
+      <name>Arvind Krishnamurthy</name>
+    </author>
+    <author>
+      <name>Luis Ceze</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.02157v2</id>
+    <title>Efficient Neural Controlled Differential Equations via Attentive Kernel Smoothing</title>
+    <updated>2026-07-01T14:21:35Z</updated>
+    <link href="https://arxiv.org/abs/2602.02157v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02157v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural Controlled Differential Equations (Neural CDEs) provide a powerful continuous-time framework for sequence modeling, yet the roughness of the driving control path often restricts their efficiency. Standard splines introduce high-frequency variations that force adaptive solvers to take excessively small steps, driving up the Number of Function Evaluations (NFE). We propose a novel approach to Neural CDE path construction that replaces exact interpolation with Kernel and Gaussian Process (GP) smoothing, enabling explicit control over trajectory regularity. To recover details lost during smoothing, we propose an attention-based Multi-View CDE (MV-CDE) and its convolutional extension (MVC-CDE), which employ learnable queries to inform path reconstruction. This framework allows the model to distribute representational capacity across multiple trajectories, each capturing distinct temporal patterns. Empirical results demonstrate that our method, MVC-CDE with GP, achieves state-of-the-art accuracy while significantly reducing NFEs and total inference time compared to spline-based baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-02T14:35:46Z</published>
+    <arxiv:comment>Code: https://github.com/awesomeslayer/Efficient_NCE_via_Attentive_Kernel_Smoothing</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Egor Serov</name>
+    </author>
+    <author>
+      <name>Ilya Kuleshov</name>
+    </author>
+    <author>
+      <name>Alexey Zaytsev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.14201v1</id>
+    <title>FLASH-D: FlashAttention with Hidden Softmax Division</title>
+    <updated>2025-05-20T11:01:33Z</updated>
+    <link href="https://arxiv.org/abs/2505.14201v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.14201v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The transformer's attention mechanism has revolutionized AI and machine learning, with its efficient computation being crucial to its performance. However, calculating attention involves matrix operations interspersed with softmax rescaling, which inherently slows down computation and requires processing the entire input sequence. Building on online softmax computation, FlashAttention integrates softmax calculation with matrix arithmetic, enabling tiled computation independent of sequence length. While optimized for GPUs, FlashAttention's simplicity makes it amenable to direct hardware acceleration. This work re-evaluates the core FlashAttention kernel, presenting FLASH-D a mathematically equivalent, yet simplified, formulation that achieves: (a) hiding softmax division within other non-linear function evaluations; (b) inherently numerically stable computation of exponentials, eliminating the need for maximum value subtraction; and (c) a reduction in computational cost without introducing numerical approximations to the FlashAttention kernel. Importantly, the essential FlashAttention properties that facilitate efficient tiled implementation are fully preserved. Hardware implementation results at 28nm demonstrate that this proposed formulation achieves a 22.8% reduction in area and a 20.3% reduction in power, on average, compared to state-of-the-art parallel hardware architectures without any performance penalty.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-20T11:01:33Z</published>
+    <arxiv:comment>IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED) 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kosmas Alexandridis</name>
+    </author>
+    <author>
+      <name>Vasileios Titopoulos</name>
+    </author>
+    <author>
+      <name>Giorgos Dimitrakopoulos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.00227v1</id>
+    <title>FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems</title>
+    <updated>2026-01-01T06:18:53Z</updated>
+    <link href="https://arxiv.org/abs/2601.00227v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.00227v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances show that large language models (LLMs) can act as autonomous agents capable of generating GPU kernels, but integrating these AI-generated kernels into real-world inference systems remains challenging. FlashInfer-Bench addresses this gap by establishing a standardized, closed-loop framework that connects kernel generation, benchmarking, and deployment. At its core, FlashInfer Trace provides a unified schema describing kernel definitions, workloads, implementations, and evaluations, enabling consistent communication between agents and systems. Built on real serving traces, FlashInfer-Bench includes a curated dataset, a robust correctness- and performance-aware benchmarking framework, a public leaderboard to track LLM agents' GPU programming capabilities, and a dynamic substitution mechanism (apply()) that seamlessly injects the best-performing kernels into production LLM engines such as SGLang and vLLM. Using FlashInfer-Bench, we further evaluate the performance and limitations of LLM agents, compare the trade-offs among different GPU programming languages, and provide insights for future agent design. FlashInfer-Bench thus establishes a practical, reproducible pathway for continuously improving AI-generated kernels and deploying them into large-scale LLM inference.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-01T06:18:53Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Shanli Xing</name>
+    </author>
+    <author>
+      <name>Yiyan Zhai</name>
+    </author>
+    <author>
+      <name>Alexander Jiang</name>
+    </author>
+    <author>
+      <name>Yixin Dong</name>
+    </author>
+    <author>
+      <name>Yong Wu</name>
+    </author>
+    <author>
+      <name>Zihao Ye</name>
+    </author>
+    <author>
+      <name>Charlie Ruan</name>
+    </author>
+    <author>
+      <name>Yingyi Huang</name>
+    </author>
+    <author>
+      <name>Yineng Zhang</name>
+    </author>
+    <author>
+      <name>Liangsheng Yin</name>
+    </author>
+    <author>
+      <name>Aksara Bayyapu</name>
+    </author>
+    <author>
+      <name>Luis Ceze</name>
+    </author>
+    <author>
+      <name>Tianqi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.00367v1</id>
+    <title>Representation Shift: Unifying Token Compression with FlashAttention</title>
+    <updated>2025-08-01T06:53:55Z</updated>
+    <link href="https://arxiv.org/abs/2508.00367v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.00367v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers have demonstrated remarkable success across vision, language, and video. Yet, increasing task complexity has led to larger models and more tokens, raising the quadratic cost of self-attention and the overhead of GPU memory access. To reduce the computation cost of self-attention, prior work has proposed token compression techniques that drop redundant or less informative tokens. Meanwhile, fused attention kernels such as FlashAttention have been developed to alleviate memory overhead by avoiding attention map construction and its associated I/O to HBM. This, however, makes it incompatible with most training-free token compression methods, which rely on attention maps to determine token importance. Here, we propose Representation Shift, a training-free, model-agnostic metric that measures the degree of change in each token's representation. This seamlessly integrates token compression with FlashAttention, without attention maps or retraining. Our method further generalizes beyond Transformers to CNNs and state space models. Extensive experiments show that Representation Shift enables effective token compression compatible with FlashAttention, yielding significant speedups of up to 5.5% and 4.4% in video-text retrieval and video QA, respectively. Code is available at https://github.com/mlvlab/Representation-Shift.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-01T06:53:55Z</published>
+    <arxiv:comment>International Conference on Computer Vision (ICCV), 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Joonmyung Choi</name>
+    </author>
+    <author>
+      <name>Sanghyeok Lee</name>
+    </author>
+    <author>
+      <name>Byungoh Ko</name>
+    </author>
+    <author>
+      <name>Eunseo Kim</name>
+    </author>
+    <author>
+      <name>Jihyung Kil</name>
+    </author>
+    <author>
+      <name>Hyunwoo J. Kim</name>
+    </author>
+  </entry>
+</feed>

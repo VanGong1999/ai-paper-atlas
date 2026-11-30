@@ -40,6 +40,10 @@ export function LibraryPage() {
         </div>
       </header>
 
+      <Link to="/topics/pretraining" className="pt-topic-link"><span>跨论文学习专题</span><strong>预训练：从零入门到文本与多模态方法对比</strong><span>开始学习 ↗</span></Link>
+      <Link to="/topics/inference" className="pt-topic-link"><span>从零到系统设计</span><strong>推理 Infra 学院：计算、缓存、调度与分布式服务</strong><span>进入完整学习路径</span></Link>
+      <Link to="/topics/architecture" className="pt-topic-link"><span>MODEL ARCHITECTURE / 2017–2026</span><strong>模型架构图谱：跟随一颗 Token，拆开整个模型。</strong><span>架构动画 · 计算实验 · 技术演进</span></Link>
+
       <div className="library-toolbar">
         <input
           className="search-box"

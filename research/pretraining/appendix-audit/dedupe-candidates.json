@@ -1,0 +1,14 @@
+[
+  {
+    "sourceId": "deepseek-engram",
+    "id": "appendix-deepseek-engram-training-loss",
+    "score": 0.182,
+    "old": "deepseek-engram-memory:相同训练预算",
+    "oldText": "26.7B 总／3.8B 激活；262B token Engram-27B 与 MoE-27B，激活量不含 token embedding",
+    "newText": "MoE-27B、Engram-27B 与 Engram-40B 都用 3.8B 激活参数（不含 token embedding）、同训 262B token。验证损失依次为 1.634、1.622、1.610；但 HumanEval 0-shot pass@1 为 37.8、40.8、38.4。40B 变体将记忆从 5.7B 扩到 18.5B，表的总存储预算已不同。",
+    "newContribution": "补训练验证损失、代码反向变化、40B 容量增加及末段曲线边界。",
+    "priorCoverage": [
+      "deepseek-engram-memory"
+    ]
+  }
+]

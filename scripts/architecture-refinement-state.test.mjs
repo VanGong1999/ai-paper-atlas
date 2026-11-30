@@ -1,0 +1,7 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { parseArchitectureState } from '../src/data/architecture/state.ts'
+test('core component and synchronized comparison URLs restore exact learning context',()=>{const a=parseArchitectureState(new URLSearchParams('mode=components&model=deepseek-v3&core=A06'));assert.equal(a.mode,'components');assert.equal(a.core,'A06');assert.equal(parseArchitectureState(new URLSearchParams('mode=comparison')).mode,'comparison')})
+test('unknown core identifiers fall back to a valid attention example',()=>{assert.equal(parseArchitectureState(new URLSearchParams('mode=components&core=A99')).core,'A02');assert.equal(parseArchitectureState(new URLSearchParams('mode=components&core=constructor')).core,'A02')})
+test('core reading progress normalizes duplicates and rejects corrupt or unknown component ids',async()=>{const {parseCoreProgress}=await import('../src/data/architecture/core/navigation.ts');assert.deepEqual(parseCoreProgress('["A01","A01","G12","G99","constructor"]'),['A01','G12']);assert.deepEqual(parseCoreProgress('broken'),[]);assert.deepEqual(parseCoreProgress('{}'),[])})
+test('playback stage is synchronously bounded when switching to a shorter mechanism',async()=>{const {playbackFrame}=await import('../src/data/architecture/playback-state.ts');assert.equal(playbackFrame(7,4,'A14','A02'),0);assert.equal(playbackFrame(7,4,'A02','A02'),3);assert.equal(playbackFrame(-4,4,'A02','A02'),0)})

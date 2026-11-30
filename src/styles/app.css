@@ -126,6 +126,12 @@ a.toplink:hover {
   min-height: 0;
 }
 
+.pt-topic-link { display:flex; align-items:center; gap:20px; border:1px solid var(--line-strong); border-left:2px solid var(--lime-dim); background:var(--surface); border-radius:5px; padding:18px 22px; margin:16px 0 22px; color:var(--text); }
+.pt-topic-link>span { font:10px var(--font-mono); color:var(--lime-dim); }
+.pt-topic-link>strong { flex:1; font-size:14px; font-weight:500; }
+.pt-topic-link:hover { border-color:var(--lime-dim); background:var(--accent-fill); }
+@media(max-width:650px) { .pt-topic-link { padding:16px; gap:10px; flex-wrap:wrap; }.pt-topic-link>strong { flex-basis:100%; order:2; font-size:13px; }.pt-topic-link>span:last-child { margin-left:auto; } }
+
 .chip-row {
   display: flex;
   flex-wrap: wrap;
@@ -239,8 +245,18 @@ a.toplink:hover {
 }
 
 @media (max-width: 420px) {
+  .brand { font-size: 12px; gap: 5px; }
+  .brandmark { font-size: 20px; }
+  .topnav a { font-size: 10px; padding: 0 5px; }
+  .theme-toggle { font-size: 10px; padding: 5px 7px; }
   .topbar:has(a.toplink) .brandmark,
   .topnav > span {
     display: none;
   }
 }
+
+/* Keep topic navigation inside its flex region as the atlas gains sections. */
+.topnav { min-width: 0; flex: 1; overflow-x: auto; overflow-y: hidden; }
+.topnav a, .topnav > span { flex-shrink: 0; }
+.theme-toggle { position: relative; flex-shrink: 0; z-index: 1; }
+@media (min-width: 721px) and (max-width: 1200px) { .topbar > .toplink { display: none; } }

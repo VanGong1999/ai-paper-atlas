@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/WgxXqUvD3cxk/i1XBfRmNjq/2ZE</id>
+  <title>arXiv Query: search_query=(ti:"LLM serving" AND (ti:scheduling OR ti:batching OR ti:latency) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:%22LLM+serving%22+AND+(ti:scheduling+OR+(ti:batching+OR+ti:latency)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>48</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.09061v1</id>
+    <title>Fairness-Aware and Latency-Controllable Scheduling for Chunked-Prefill LLM Serving</title>
+    <updated>2026-06-08T05:55:50Z</updated>
+    <link href="https://arxiv.org/abs/2606.09061v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.09061v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models (LLMs) are increasingly deployed with highly heterogeneous workloads, chunked-prefill execution has emerged as a mainstream serving architecture. Balancing scheduling fairness and latency stability in such environments is critical; otherwise, severe head-of-line blocking and request starvation will degrade user experience. However, existing systems rely on rigid First-Come, First-Served (FCFS) policies and static token budgets, leading to fairness degradation and unpredictable latency jitter. To address these issues, we propose a fairness-aware and latency-controllable scheduling framework for chunked-prefill LLM engines. Specifically, we design a lightweight aging-based scheduling policy that dynamically calculates priorities using accumulated waiting time and remaining prefill work. Furthermore, we develop Latency-Prediction-Based Request Scheduling (LPRS) and Active Prefill Control (APC) to replace static budgets with target-time constraints and actively regulate prefill concurrency. We evaluated our scheduling framework on NVIDIA GPUs and Ascend accelerators using real-world workloads. Results show the aging policy reduces mean end-to-end latency by over 10\% compared to FCFS. Moreover, LPRS and APC significantly reduce P99 tail latency and suppress prefill fragmentation, confirming that the structural prefill control and the temporal latency constraints are fundamentally complementary. All codes have been released in Github.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-08T05:55:50Z</published>
+    <arxiv:comment>19 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Haoxin Liu</name>
+    </author>
+    <author>
+      <name>Jiayi Wang</name>
+    </author>
+    <author>
+      <name>Yueshen Xu</name>
+    </author>
+    <author>
+      <name>Rui Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.02244v1</id>
+    <title>Efficiency and Cost Alignment in Batched LLM Serving via Resource-Fair Scheduling</title>
+    <updated>2026-08-03T13:55:20Z</updated>
+    <link href="https://arxiv.org/abs/2608.02244v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.02244v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies a resource-allocation inefficiency in batched large language model (LLM) serving: heterogeneous requests that share a decode batch impose max-driven computational costs on one another. Because the wall-clock cost of a batch step is largely governed by the largest active KV-cache footprint, a short request co-batched with a long request can experience latency and GPU-resource consumption disproportionate to its own token workload. We formalize this phenomenon as a resource-fair scheduling problem. We develop a mathematical scheduling model that connects within-batch resource fairness to system throughput. The proposed fairness constraint bounds the disparity in decode progress, equivalently KV-cache footprint, among co-batched requests. Based on this model, we design the Insert-Short-Jobs-with-Limit (ISJL) algorithm, a parameterized hybrid batching policy. We prove that ISJL achieves a global competitive-ratio lower bound of $3/4$. We further examine the profit implications of resource-fair scheduling under the token-metered pricing convention used by commercial LLM APIs. Numerical experiments show that ISJL occupies a favorable middle ground between FCFS, which has large batching externalities, and LJF, which is cost-aligned but sacrifices batching flexibility. Thus, ISJL provides a bi-criterion scheduling policy: it maintains high throughput while aligning max-driven batch cost with token-metered revenue.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-03T13:55:20Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Dayi Yao</name>
+    </author>
+    <author>
+      <name>Zijie Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.15899v1</id>
+    <title>Lightweight Scheduling Policies for Continuously Batched LLM Serving Across GPU Architectures</title>
+    <updated>2026-10-11T20:27:58Z</updated>
+    <link href="https://arxiv.org/abs/2610.15899v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15899v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model serving is increasingly limited not only by model size and GPU speed, but also by scheduling during autoregressive decoding, where continuous batching interleaves requests at token granularity as sequences arrive and finish. We study whether lightweight scheduling policies can improve latency-throughput tradeoffs without changing model architectures, kernels, or deploying learned schedulers. We implement a Python/PyTorch continuous-batching testbench with real Hugging Face execution and evaluate eight policies across 1,152 GPU-model-scheduler-workload runs using ShareGPT-derived traffic, six Qwen, Gemma, and Mistral models, and Modal L40S, A100, and H100 GPUs. Scheduler choice changes throughput, TTFT, completion latency, and tail behavior under fixed model, GPU, workload, batch size, and prefill budget. Aging shortest-prompt-first is the strongest practical baseline in many L40S and mixed-workload settings, while oracle remaining-length scheduling shows that job-size knowledge alone is insufficient because batching and hardware effects also shape performance. The custom dataset has been uploaded to Hugging Face.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-11T20:27:58Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Ashman Mehra</name>
+    </author>
+    <author>
+      <name>Akshan Agrawal</name>
+    </author>
+    <author>
+      <name>Aryeh Carmi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.19179v3</id>
+    <title>CascadeInfer: Length-Aware Scheduling of LLM Serving with Low Latency and Load Balancing</title>
+    <updated>2026-05-15T11:32:47Z</updated>
+    <link href="https://arxiv.org/abs/2512.19179v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.19179v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficiently harnessing GPU compute is critical to improving user experience and reducing operational costs in large language model (LLM) services. However, current inference engine schedulers overlook the attention backend's sensitivity to request-length heterogeneity within a batch. As state-of-the-art models now support context windows exceeding 128K tokens, this once-tolerable inefficiency has escalated into a primary system bottleneck, causing severe performance degradation through GPU underutilization and increased latency. We present CascadeInfer, a runtime system that dynamically reschedules requests across multiple instances serving the same LLM to mitigate per-instance length heterogeneity. CascadeInfer partitions these instances into length-specialized groups, each handling requests within a designated length range, naturally forming a pipeline as requests flow through them. CascadeInfer devises a dynamic programming algorithm to efficiently find the stage partition with the best QoE, employs runtime range refinement together with decentralized load (re)balance both across and within groups, achieving a balanced and efficient multi-instance service. Our evaluation shows that, under the same configuration, CascadeInfer reduces end-to-end latency by up to 67% and tail latency by up to 69%, while improving overall system throughput by up to 2.89 times compared to the state-of-the-art multi-instance scheduling systems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-22T09:13:40Z</published>
+    <arxiv:comment>15 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Yitao Yuan</name>
+      <arxiv:affiliation>Peking University</arxiv:affiliation>
+      <arxiv:affiliation>ScitiX AI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Chenqi Zhao</name>
+      <arxiv:affiliation>Peking University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bohan Zhao</name>
+      <arxiv:affiliation>ScitiX AI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zane Cao</name>
+      <arxiv:affiliation>ScitiX AI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yongchao He</name>
+      <arxiv:affiliation>ScitiX AI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Wenfei Wu</name>
+      <arxiv:affiliation>Peking University</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.15177v1</id>
+    <title>Coordinated Scheduling for MoE LLM Serving</title>
+    <updated>2026-06-13T07:52:12Z</updated>
+    <link href="https://arxiv.org/abs/2606.15177v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.15177v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Serving Mixture-of-Experts (MoE) large language models (LLMs) is challenging because dynamic request workloads interact with sparse expert routing, creating both data-parallel (DP) engine imbalance and expert-level hotspots. Existing LLM serving systems typically make these decisions in isolation: frontend schedulers route requests using coarse request counters, while backend expert balancers rely mainly on aggregate expert activation counts. This separation prevents the serving system from reacting to fine-grained engine pressure, backend MoE pressure, and source-dependent expert traffic. To address this gap, we propose Gimbal, a coordinated cross-level scheduling system for efficient MoE-based LLM serving. First, Gimbal presents a fine-grained DP-engine scheduler that uses online backend pressure signals, including key-value (KV) cache usage, remaining prefill work, queue pressure, and MoE expert pressure, to dispatch requests away from overloaded engines. Inside each engine, Gimbal further applies a lightweight prefill-aware queue ordering policy with aging to reduce head-of-line blocking without output-length prediction. Second, Gimbal extends expert load balancing with online source-DP-to-expert routing statistics and uses a heuristic guided by a mixed-integer nonlinear program (MINLP) to place experts while jointly considering expert load, source-aware communication, and migration stability. Our evaluation shows that Gimbal reduces average Time To First Token (TTFT) by 42.9% and average Time Per Output Token (TPOT) by 33.3% compared with the state-of-the-art serving system vLLM, while improving high-load request throughput by 3.0%.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-13T07:52:12Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Yifan Sun</name>
+    </author>
+    <author>
+      <name>Zhexiang Zhang</name>
+    </author>
+    <author>
+      <name>Jiantong Jiang</name>
+    </author>
+    <author>
+      <name>Gholamreza Haffari</name>
+    </author>
+    <author>
+      <name>Minxian Xu</name>
+    </author>
+    <author>
+      <name>Feng Liu</name>
+    </author>
+    <author>
+      <name>Rajkumar Buyya</name>
+    </author>
+    <author>
+      <name>Adel N. Toosi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.00026v1</id>
+    <title>Request-Level Energy Attribution for Batched LLM Serving</title>
+    <updated>2026-07-11T07:41:28Z</updated>
+    <link href="https://arxiv.org/abs/2608.00026v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.00026v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Batched LLM serving improves throughput but complicates energy accounting. GPU power telemetry is aggregate, whereas sustainability reporting, chargeback, and workload analysis often require request-level energy charges. Existing inference-energy benchmarks report model-, phase-, or token-level energy, and recent carbon-accounting work motivates Shapley fairness conceptually. Neither provides measured request-level ground truth, so how far the accounting rules used in practice deviate from a fair allocation has remained unknown. We present JouleShare, an attribution framework with two components. An offline harness establishes this ground truth by replaying request subsets under vLLM with a reproducible protocol, integrating GPU power telemetry, and computing exact Shapley energy for each request. A lightweight calibration model, JCalib, then learns to predict Shapley shares from cheap request features for use at serving time. Across 16 model/workload runs, token-proportional attribution differs from exact Shapley by 0.440 normalized L1 on average under static batching and by 0.458 under continuous batching, a gap that reproduces across three data-center GPUs. JCalib reduces this error to 0.116 under static batching and 0.177 under continuous batching, below even a standalone-measurement baseline that is unavailable online, while preserving exact batch-energy efficiency. Sampled Shapley extends the measured reference to larger group sizes, where the gap persists and a single offline calibration remains the most accurate deployable rule. The results show that token attribution is not a reliable proxy for marginal energy under batched execution, and that measured Shapley ground truth can calibrate low-cost request features toward fairer attribution.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-11T07:41:28Z</published>
+    <arxiv:comment>12 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qi Luo</name>
+    </author>
+    <author>
+      <name>Kunlin Li</name>
+    </author>
+    <author>
+      <name>Ziwen Wang</name>
+    </author>
+    <author>
+      <name>Dongsheng Wang</name>
+    </author>
+    <author>
+      <name>Yun Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.14312v1</id>
+    <title>Locality-aware Fair Scheduling in LLM Serving</title>
+    <updated>2025-01-24T08:12:47Z</updated>
+    <link href="https://arxiv.org/abs/2501.14312v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.14312v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language model (LLM) inference workload dominates a wide variety of modern AI applications, ranging from multi-turn conversation to document analysis. Balancing fairness and efficiency is critical for managing diverse client workloads with varying prefix patterns. Unfortunately, existing fair scheduling algorithms for LLM serving, such as Virtual Token Counter (VTC), fail to take prefix locality into consideration and thus suffer from poor performance. On the other hand, locality-aware scheduling algorithms in existing LLM serving frameworks tend to maximize the prefix cache hit rate without considering fair sharing among clients.
+  This paper introduces the first locality-aware fair scheduling algorithm, Deficit Longest Prefix Match (DLPM), which can maintain a high degree of prefix locality with a fairness guarantee. We also introduce a novel algorithm, Double Deficit LPM (D$^2$LPM), extending DLPM for the distributed setup that can find a balance point among fairness, locality, and load-balancing. Our extensive evaluation demonstrates the superior performance of DLPM and D$^2$LPM in ensuring fairness while maintaining high throughput (up to 2.87$\times$ higher than VTC) and low per-client (up to 7.18$\times$ lower than state-of-the-art distributed LLM serving system) latency.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-24T08:12:47Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Shiyi Cao</name>
+    </author>
+    <author>
+      <name>Yichuan Wang</name>
+    </author>
+    <author>
+      <name>Ziming Mao</name>
+    </author>
+    <author>
+      <name>Pin-Lun Hsu</name>
+    </author>
+    <author>
+      <name>Liangsheng Yin</name>
+    </author>
+    <author>
+      <name>Tian Xia</name>
+    </author>
+    <author>
+      <name>Dacheng Li</name>
+    </author>
+    <author>
+      <name>Shu Liu</name>
+    </author>
+    <author>
+      <name>Yineng Zhang</name>
+    </author>
+    <author>
+      <name>Yang Zhou</name>
+    </author>
+    <author>
+      <name>Ying Sheng</name>
+    </author>
+    <author>
+      <name>Joseph Gonzalez</name>
+    </author>
+    <author>
+      <name>Ion Stoica</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.17456v2</id>
+    <title>Stage-Aware Communication Scheduling for Disaggregated LLM Serving</title>
+    <updated>2026-09-19T09:36:31Z</updated>
+    <link href="https://arxiv.org/abs/2603.17456v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.17456v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Meeting stringent Time-To-First-Token (TTFT) requirements is crucial for LLM applications. To improve efficiency, modern LLM serving systems adopt disaggregated architectures with diverse parallelisms, introducing complex multi-stage workflows involving reusable KV-block retrieval, collective communication, and P2D transfer. Flows from dependent stages overlap within and across requests on shared bottleneck links, making TTFT highly susceptible to network contention and necessitating stage-aware scheduling. Unfortunately, most existing works schedule flows in a stage-agnostic manner, leading to uncoordinated contention that constitutes a primary cause of SLO violations.
+  In this paper, we present Nuska, a holistic multi-stage flow scheduling mechanism designed to maximize TTFT SLO attainment. At its core, Nuska approximates the Least-Laxity-First (LLF) scheduling policy without requiring precise knowledge of a request's remaining slack. It achieves this through a Defer-and-Promote principle implemented through a Reverse Multi-Level Queue (RMLQ) structure. By dynamically promoting task precedence as effective laxity diminishes, Nuska prioritizes flows with less laxity while preventing requests with loose SLOs from prematurely consuming network bandwidth. We implement Nuska as a pluggable module integrated into vLLM, and evaluate it on an 8-server, 32-GPU testbed as well as through large-scale simulations. Our results demonstrate that Nuska effectively outperforms state-of-the-art baselines, improving the TTFT SLO attainment by 1.2x-2.4x.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-18T07:53:28Z</published>
+    <arxiv:comment>18 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Yijun Sun</name>
+      <arxiv:affiliation>Hong Kong University of Science and Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xudong Liao</name>
+      <arxiv:affiliation>Hong Kong University of Science and Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Songrun Xie</name>
+      <arxiv:affiliation>Hong Kong University of Science and Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+      <arxiv:affiliation>Shanghai Jiao Tong University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Han Tian</name>
+      <arxiv:affiliation>University of Science and Technology of China</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Wenxue Li</name>
+      <arxiv:affiliation>Hong Kong University of Science and Technology</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yiming Zhang</name>
+      <arxiv:affiliation>Shanghai Jiao Tong University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kai Chen</name>
+      <arxiv:affiliation>Hong Kong University of Science and Technology</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.00023v2</id>
+    <title>Preble: Efficient Distributed Prompt Scheduling for LLM Serving</title>
+    <updated>2024-10-03T17:50:33Z</updated>
+    <link href="https://arxiv.org/abs/2407.00023v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.00023v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompts to large language models (LLMs) have evolved beyond simple user questions. For LLMs to solve complex problems, today's practices are to include domain-specific instructions, illustration of tool usages, and/or long context such as textbook chapters in prompts. As such, many parts of prompts are repetitive across requests. Recent works propose to cache and reuse KV state of prompts. However, they are all confined to a single-GPU optimization, while production LLM serving systems are distributed by nature.
+  This paper proposes Preble, the first distributed LLM serving platform that targets and optimizes for prompt sharing. We designed a distributed scheduling system that co-optimizes KV state reuse and computation load-balancing with a new scheduling algorithm and a hierarchical scheduling mechanism. Our evaluation of Preble with real workloads and request arrival patterns on two open-source LLMs shows that Preble outperforms the SOTA serving systems by 1.5X to 14.5X on average latency and 2X to 10X on p99 latency.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-08T06:30:58Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Vikranth Srivatsa</name>
+    </author>
+    <author>
+      <name>Zijian He</name>
+    </author>
+    <author>
+      <name>Reyna Abhyankar</name>
+    </author>
+    <author>
+      <name>Dongming Li</name>
+    </author>
+    <author>
+      <name>Yiying Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.15051v1</id>
+    <title>An Interpretable Latency Model for Speculative Decoding in LLM Serving</title>
+    <updated>2026-05-14T16:45:28Z</updated>
+    <link href="https://arxiv.org/abs/2605.15051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.15051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding (SD) accelerates large language model (LLM) inference by using a smaller draft model to propose multiple tokens that are verified by a larger target model in parallel. While prior work demonstrates substantial speedups in isolated or fixed-batch settings, the behavior of SD in production serving systems remains poorly understood: request load varies over time, and effective batch size emerges from the serving system rather than being directly controlled or observed. In this work, we develop a simple and interpretable latency model for SD in LLM serving. We infer effective batch size from request rate using Little's Law and decompose per-request demand into load-independent and load-dependent components for prefill, drafting, and verification. We validate our model using extensive measurements from vLLM across verifier and drafter model sizes, prefill and decode lengths, request rates, draft lengths, and acceptance probabilities. The model accurately describes observed latency, explains why speedups often diminish as server load increases, and characterizes how draft length, acceptance rate, and verifier-drafter size shape latency across serving conditions, with implications for configuring SD in deployed systems. We further show how the framework extends to mixture of experts models, where sparse expert activation changes the effective service costs across load regimes. Together, our results provide a structured framework for understanding SD in real LLM serving systems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-14T16:45:28Z</published>
+    <arxiv:comment>10 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Linghao Kong</name>
+    </author>
+    <author>
+      <name>Megan Flynn</name>
+    </author>
+    <author>
+      <name>Michael Peng</name>
+    </author>
+    <author>
+      <name>Nir Shavit</name>
+    </author>
+    <author>
+      <name>Mark Kurtz</name>
+    </author>
+    <author>
+      <name>Alexandre Marques</name>
+    </author>
+  </entry>
+</feed>

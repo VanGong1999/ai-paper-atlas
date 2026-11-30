@@ -1,0 +1,326 @@
+[
+  {
+    "sourceId": "distserve",
+    "locator": "Problem Formulation 与 Design · Goodput、Prefill/Decoding Placement",
+    "page": 7,
+    "quote": "instances sep- arately to attain phase-level optimal per-gpu goodput; then, we use replication to match"
+  },
+  {
+    "sourceId": "orca",
+    "locator": "Design · Iteration-Level Scheduling 与 Selective Batching",
+    "page": 5,
+    "quote": "based generative models and propose two techniques: iteration-level scheduling and selective batching. C1:"
+  },
+  {
+    "sourceId": "attention",
+    "locator": "Transformer 原文 · Scaled Dot-Product Attention 与 Multi-Head Attention",
+    "page": 4,
+    "quote": "Multi-Head Attention consists of several attention layers running in parallel."
+  },
+  {
+    "sourceId": "vllm",
+    "locator": "PagedAttention · KV Cache Manager、Block Table 与 Copy-on-Write",
+    "page": 7,
+    "quote": "logical block, which is managed by a copy-on-write mechanism. By sharing physical blocks"
+  },
+  {
+    "sourceId": "sglang",
+    "locator": "RadixAttention · Radix Tree、Cache-aware Scheduling 与 Eviction",
+    "page": 5,
+    "quote": "We design a cache-aware scheduling algorithm to increase the cache hit rate. In"
+  },
+  {
+    "sourceId": "qwen3",
+    "locator": "Architecture 与 Evaluation · Thinking Mode 和 Inference",
+    "page": 11,
+    "quote": "thinking mode can be disabled using an additional parameter enable thinking=False. Thinking"
+  },
+  {
+    "sourceId": "flashinfer",
+    "locator": "Design · Attention State、KV Cache Layout 与动态负载",
+    "page": 2,
+    "quote": "KV-cache layout specifics are provided at compile time for JIT compilation, while sequence length information is"
+  },
+  {
+    "sourceId": "gqa",
+    "locator": "Method · Multi-Query、Grouped-Query 与 Multi-Head 架构对照",
+    "page": 2,
+    "quote": "Grouped-query attention instead shares single key and value heads for each group of query heads, interpolating"
+  },
+  {
+    "sourceId": "roofline",
+    "locator": "Roofline Model · Operational Intensity 与带宽屋顶",
+    "page": 4,
+    "quote": "Attainable GFlops/sec = Min(Peak Floating Point Performance, Peak Memory Bandwidth x Operational Intensity) These two lines"
+  },
+  {
+    "sourceId": "sarathi-serve",
+    "locator": "System Design · Chunked Prefills、Stall-free Scheduling",
+    "page": 7,
+    "quote": "dictable tail latency via two key techniques – chunked-prefills and stall-free batching."
+  },
+  {
+    "sourceId": "flashattention",
+    "locator": "Algorithm 1 · 分块计算、在线归一化与 IO Complexity",
+    "page": 5,
+    "quote": "We thus split the inputs Q, K, V into blocks (Algorithm 1 line 3),"
+  },
+  {
+    "sourceId": "speculative",
+    "locator": "Algorithm 1 · Speculative Sampling 与 Expected Improvement",
+    "page": 4,
+    "quote": "The expected improvement factor in total walltime by Algorithm 1 is 1−αγ+1"
+  },
+  {
+    "sourceId": "deepseek-v2",
+    "locator": "Architecture · Multi-head Latent Attention 与 Decoupled RoPE",
+    "page": 8,
+    "quote": "we propose the decoupled RoPE strategy that uses additional multi-head queries"
+  },
+  {
+    "sourceId": "preble",
+    "locator": "Design · Distributed Prompt Scheduling 与缓存位置",
+    "page": 5,
+    "quote": "assigning the request to the GPU that caches the tree node with the longest tokens in"
+  },
+  {
+    "sourceId": "flashattention2",
+    "locator": "Algorithm · Work Partitioning 与并行度",
+    "page": 9,
+    "quote": "how to partition the work between different warps. We typically use 4 or 8"
+  },
+  {
+    "sourceId": "smoothquant",
+    "locator": "Method · Smoothing the Activation Outliers",
+    "page": 4,
+    "quote": "SmoothQuant migrates the outlier channels from activation to weight. In the end, the outliers in"
+  },
+  {
+    "sourceId": "awq",
+    "locator": "Method · Activation-aware Scaling 与 Weight-only Quantization",
+    "page": 3,
+    "quote": "we can find 1% of the salient weights in LLMs based on the activation distribution (middle)."
+  },
+  {
+    "sourceId": "kivi",
+    "locator": "Method · Per-channel Key、Per-token Value 与 Residual Cache",
+    "page": 5,
+    "quote": "key cache should be quantized per-channel and value cache should be quan- tized per-token. Recall"
+  },
+  {
+    "sourceId": "fastserve",
+    "locator": "Design · Preemptive Scheduling 与内存管理",
+    "page": 5,
+    "quote": "Then, we present a proactive KV cache management mechanism designed to effectively"
+  },
+  {
+    "sourceId": "qwen3-vl",
+    "locator": "Model Architecture · Vision Encoder、视觉输入与位置编码",
+    "page": 2,
+    "quote": "We therefore adopt an interleaved MRoPE that distributes t, h, and w uniformly across"
+  },
+  {
+    "sourceId": "deepseek-v3",
+    "locator": "Architecture 与 Inference and Deployment · MoE 专家并行",
+    "page": 19,
+    "quote": "we use 32-way Expert Parallelism (EP32), which ensures that each expert processes a sufficiently large"
+  },
+  {
+    "sourceId": "deepseek-r1",
+    "locator": "Evaluation · Reasoning、推理长度与采样设置",
+    "page": 40,
+    "quote": "We set the maximum generation length to 32,768 tokens for the models. We"
+  },
+  {
+    "sourceId": "qwen2.5-omni",
+    "locator": "Architecture · Thinker–Talker 与 Streaming Processing",
+    "page": 5,
+    "quote": "Talker starts to autoregressively generate audio tokens and text tokens. The generation"
+  },
+  {
+    "sourceId": "distserve",
+    "locator": "Background and Motivation: prefill, decoding, TTFT and TPOT",
+    "page": 3,
+    "quote": "The prefill step deals with a new sequence, often compris- ing many tokens, and processes"
+  },
+  {
+    "sourceId": "distserve",
+    "locator": "Section 2: TTFT/TPOT constraints and goodput",
+    "page": 2,
+    "quote": "maximize per-GPU goodput, defined as the max- imum request rate that can be served adhering to the"
+  },
+  {
+    "sourceId": "roofline",
+    "locator": "Operational intensity and the roofline performance bound",
+    "page": 4,
+    "quote": "The Roofline sets an upper bound on performance of a kernel depending on its operational intensity."
+  },
+  {
+    "sourceId": "vllm",
+    "locator": "Sections 4.2–4.3: KV Cache Manager and Decoding with PagedAttention",
+    "page": 6,
+    "quote": "the mapping between logical and physical KV blocks of each request. Each"
+  },
+  {
+    "sourceId": "gqa",
+    "locator": "Multi-head, multi-query and grouped-query attention",
+    "page": 2,
+    "quote": "Multi-query attention shares single key and value heads across all query heads. Grouped-query"
+  },
+  {
+    "sourceId": "gqa",
+    "locator": "Section 2: grouped-query attention",
+    "page": 2,
+    "quote": "Grouped-query attention divides query heads into G groups, each of which shares a single key head and value"
+  },
+  {
+    "sourceId": "deepseek-v2",
+    "locator": "Sections 2.1.2–2.1.4: KV Joint Compression, Decoupled RoPE, and Cache Comparison",
+    "page": 9,
+    "quote": "Comparison of the KV cache per token among different attention mechanisms. 𝑛ℎ"
+  },
+  {
+    "sourceId": "vllm",
+    "locator": "Sections 4.2–4.4: block tables, reference counting and copy-on-write",
+    "page": 7,
+    "quote": "we introduce a reference count for each physical block. In this case, the"
+  },
+  {
+    "sourceId": "sglang",
+    "locator": "RadixAttention: cache management with a radix tree",
+    "page": 4,
+    "quote": "in a radix tree, enabling efficient prefix search, reuse, insertion, and eviction. We implement"
+  },
+  {
+    "sourceId": "preble",
+    "locator": "Distributed prefix reuse and load-aware scheduling",
+    "page": 5,
+    "quote": "For such requests, E2 exploits existing cache by assigning the request to the GPU that caches the tree node"
+  },
+  {
+    "sourceId": "flashattention",
+    "locator": "Section 3.1, Algorithm 1: tiling and online softmax",
+    "page": 4,
+    "quote": "We compute attention by blocks. Softmax couples columns of K, so we decompose the large softmax"
+  },
+  {
+    "sourceId": "gptq",
+    "locator": "Weight quantization and group size",
+    "page": 8,
+    "quote": "grouping interacts very well with GPTQ, as the group parameters can be determined during the quantization"
+  },
+  {
+    "sourceId": "awq",
+    "locator": "Activation-aware weight quantization and scaling",
+    "page": 4,
+    "quote": "Scaling up the salient channels significantly improves the perplexity (23.54 to 11.92). As"
+  },
+  {
+    "sourceId": "orca",
+    "locator": "Iteration-level scheduling",
+    "page": 6,
+    "quote": "we propose to schedule executions at the granularity of iteration."
+  },
+  {
+    "sourceId": "vllm",
+    "locator": "Continuous batching and scheduling",
+    "page": 3,
+    "quote": "After each iteration, completed requests are removed from the batch, and new ones are added."
+  },
+  {
+    "sourceId": "sarathi-serve",
+    "locator": "Chunked prefill and stall-free schedules",
+    "page": 8,
+    "quote": "The Sarathi-Serve scheduler is an iteration-level scheduler that leverages chunked-prefills and coalescing of"
+  },
+  {
+    "sourceId": "fastserve",
+    "locator": "Preemptive scheduling and skip-join MLFQ",
+    "page": 5,
+    "quote": "Skip-Join MLFQ Scheduler Strawman: fixed priority scheduling. To support preemp- tive scheduling, we need a"
+  },
+  {
+    "sourceId": "speculative",
+    "locator": "Algorithm 1: acceptance-rejection, residual sampling and the extra token",
+    "page": 3,
+    "quote": "we discard the computation of x2 and re-sample x1 from an adjusted distribution, and if"
+  },
+  {
+    "sourceId": "specinfer",
+    "locator": "Speculative verification and token trees",
+    "page": 7,
+    "quote": "SpecInfer uses tree- based parallel decoding (see Section 4.2) to compute its tree attention and"
+  },
+  {
+    "sourceId": "deepseek-v3",
+    "locator": "Auxiliary-Loss-Free Load Balancing and node-limited routing",
+    "page": 23,
+    "quote": "As for the node-limited routing, each token will be sent to at most 4 nodes (i.e.,"
+  },
+  {
+    "sourceId": "distserve",
+    "locator": "Communication overhead for transferring KV cache between stages",
+    "page": 6,
+    "quote": "Transferring KV caches from prefill to decoding instances incurs notable overheads. For"
+  },
+  {
+    "sourceId": "mooncake",
+    "locator": "Disaggregated KVCache transfer and scheduling",
+    "page": 5,
+    "quote": "The transfer of these KVCache blocks across CPUs and GPUs is handled by a separate (GPUDirect) RDMA-based"
+  },
+  {
+    "sourceId": "qwen3-vl",
+    "locator": "Model Architecture: Vision Encoder and MLP-based Vision-Language Merger",
+    "page": 2,
+    "quote": "a three-module architecture comprising a vision encoder, an MLP-based vision–language merger, and a large language"
+  },
+  {
+    "sourceId": "distserve",
+    "locator": "Goodput optimization under serving latency SLOs",
+    "page": 3,
+    "quote": "requests served per second adhering to the SLO attainment goal for each GPU provisioned"
+  },
+  {
+    "sourceId": "attention",
+    "locator": "Scaled Dot-Product Attention 与自回归掩码",
+    "page": 5,
+    "quote": "We need to prevent leftward information flow in the decoder to preserve the auto-regressive property."
+  },
+  {
+    "sourceId": "vllm",
+    "locator": "KV cache management",
+    "page": 5,
+    "quote": "The KV cache manager effectively manages the KV cache in a paged fashion, enabled by"
+  },
+  {
+    "sourceId": "qwen3",
+    "locator": "Qwen3-0.6B model card / inference support",
+    "page": 3,
+    "quote": "The Qwen3 series includes 6 dense models, namely Qwen3-0.6B, Qwen3-1.7B, Qwen3-4B,"
+  },
+  {
+    "sourceId": "distserve",
+    "locator": "Disaggregating prefill and decoding / placement and goodput",
+    "page": 7,
+    "quote": "finds the maximum rate that meets the SLO attainment target with binary search and simulation"
+  },
+  {
+    "sourceId": "vllm",
+    "locator": "Serving workloads and KV memory",
+    "page": 4,
+    "quote": "particularly the space allocated to store the KV cache. In other words, the"
+  },
+  {
+    "sourceId": "mooncake",
+    "locator": "KVCache-centric serving architecture",
+    "page": 4,
+    "quote": "Mooncake employs a disaggregated architecture that not only separates prefill from decoding nodes, but also"
+  },
+  {
+    "sourceId": "sglang",
+    "locator": "Runtime optimizations and workloads",
+    "page": 7,
+    "quote": "We evaluate the performance of SGLang across diverse LLM workloads."
+  }
+]

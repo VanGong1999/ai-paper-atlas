@@ -1,0 +1,2137 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/zDdSkDv1oL0RlX+POWxbP4sKXYg</id>
+  <title>arXiv Query: search_query=&amp;id_list=2310.01801,2305.17118,2406.07056,2405.14366,2406.12335,2406.11430,2405.12528,2405.12532,2406.09297,2405.10637,2405.05254,2406.10774,2405.04437,2112.05682,2410.18038,2305.19370,2301.03598,2405.10480,2410.20399,2210.03052,2310.19102,2403.05527,2405.14256,2403.01241,2207.00032,2010.05680,2211.05102,2010.13887,2402.01869,2312.12456,2408.12757,2402.12374,2203.16487,2402.05109,2402.02082,2404.16710,2412.12639,2310.12072,2405.19325,2404.18911,2311.13581,1811.03115,2404.11912,2403.10444,2310.15141,2406.02532,2307.05908,2402.11809,2309.08168,2408.15766,2404.09526,2310.01889,2311.09431,2405.07719,2303.06182,2408.15664,2401.11181,2403.01876,2405.01814,2311.04934,2402.05099,2402.15220,2403.19708,2405.19888,2402.14808,2405.05465,2403.09054,2401.07851&amp;start=0&amp;max_results=68</title>
+  <updated>2026-11-29T15:30:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=68&amp;id_list=2310.01801,2305.17118,2406.07056,2405.14366,2406.12335,2406.11430,2405.12528,2405.12532,2406.09297,2405.10637,2405.05254,2406.10774,2405.04437,2112.05682,2410.18038,2305.19370,2301.03598,2405.10480,2410.20399,2210.03052,2310.19102,2403.05527,2405.14256,2403.01241,2207.00032,2010.05680,2211.05102,2010.13887,2402.01869,2312.12456,2408.12757,2402.12374,2203.16487,2402.05109,2402.02082,2404.16710,2412.12639,2310.12072,2405.19325,2404.18911,2311.13581,1811.03115,2404.11912,2403.10444,2310.15141,2406.02532,2307.05908,2402.11809,2309.08168,2408.15766,2404.09526,2310.01889,2311.09431,2405.07719,2303.06182,2408.15664,2401.11181,2403.01876,2405.01814,2311.04934,2402.05099,2402.15220,2403.19708,2405.19888,2402.14808,2405.05465,2403.09054,2401.07851" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>68</opensearch:itemsPerPage>
+  <opensearch:totalResults>68</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2112.05682v3</id>
+    <title>Self-attention Does Not Need $O(n^2)$ Memory</title>
+    <updated>2022-10-10T16:36:47Z</updated>
+    <link href="https://arxiv.org/abs/2112.05682v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.05682v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a very simple algorithm for attention that requires $O(1)$ memory with respect to sequence length and an extension to self-attention that requires $O(\log n)$ memory. This is in contrast with the frequently stated belief that self-attention requires $O(n^2)$ memory. While the time complexity is still $O(n^2)$, device memory rather than compute capability is often the limiting factor on modern accelerators. Thus, reducing the memory requirements of attention allows processing of longer sequences than might otherwise be feasible. We provide a practical implementation for accelerators that requires $O(\sqrt{n})$ memory, is numerically stable, and is within a few percent of the runtime of the standard implementation of attention. We also demonstrate how to differentiate the function while remaining memory-efficient. For sequence length 16384, the memory overhead of self-attention is reduced by 59X for inference and by 32X for differentiation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-10T17:25:07Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Markus N. Rabe</name>
+    </author>
+    <author>
+      <name>Charles Staats</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.05102v1</id>
+    <title>Efficiently Scaling Transformer Inference</title>
+    <updated>2022-11-09T18:50:38Z</updated>
+    <link href="https://arxiv.org/abs/2211.05102v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.05102v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of efficient generative inference for Transformer models, in one of its most challenging settings: large deep models, with tight latency targets and long sequence lengths. Better understanding of the engineering tradeoffs for inference for large Transformer-based models is important as use cases of these models are growing rapidly throughout application areas. We develop a simple analytical model for inference efficiency to select the best multi-dimensional partitioning techniques optimized for TPU v4 slices based on the application requirements. We combine these with a suite of low-level optimizations to achieve a new Pareto frontier on the latency and model FLOPS utilization (MFU) tradeoffs on 500B+ parameter models that outperforms the FasterTransformer suite of benchmarks. We further show that with appropriate partitioning, the lower memory requirements of multiquery attention (i.e. multiple query heads share single key/value head) enables scaling up to 32x larger context lengths. Finally, we achieve a low-batch-size latency of 29ms per token during generation (using int8 weight quantization) and a 76% MFU during large-batch-size processing of input tokens, while supporting a long 2048-token context length on the PaLM 540B parameter model.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-09T18:50:38Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Reiner Pope</name>
+    </author>
+    <author>
+      <name>Sholto Douglas</name>
+    </author>
+    <author>
+      <name>Aakanksha Chowdhery</name>
+    </author>
+    <author>
+      <name>Jacob Devlin</name>
+    </author>
+    <author>
+      <name>James Bradbury</name>
+    </author>
+    <author>
+      <name>Anselm Levskaya</name>
+    </author>
+    <author>
+      <name>Jonathan Heek</name>
+    </author>
+    <author>
+      <name>Kefan Xiao</name>
+    </author>
+    <author>
+      <name>Shivani Agrawal</name>
+    </author>
+    <author>
+      <name>Jeff Dean</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.13887v4</id>
+    <title>LightSeq: A High Performance Inference Library for Transformers</title>
+    <updated>2021-04-22T09:37:37Z</updated>
+    <link href="https://arxiv.org/abs/2010.13887v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.13887v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer, BERT and their variants have achieved great success in natural language processing. Since Transformer models are huge in size, serving these models is a challenge for real industrial applications. In this paper, we propose LightSeq, a highly efficient inference library for models in the Transformer family. LightSeq includes a series of GPU optimization techniques to to streamline the computation of neural layers and to reduce memory footprint. LightSeq can easily import models trained using PyTorch and Tensorflow. Experimental results on machine translation benchmarks show that LightSeq achieves up to 14x speedup compared with TensorFlow and 1.4x compared with FasterTransformer, a concurrent CUDA implementation. The code is available at https://github.com/bytedance/lightseq.</summary>
+    <category term="cs.MS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-23T13:45:26Z</published>
+    <arxiv:comment>8 pages, 6 figures, accepted by NAACL 2021 Industry Track</arxiv:comment>
+    <arxiv:primary_category term="cs.MS"/>
+    <author>
+      <name>Xiaohui Wang</name>
+    </author>
+    <author>
+      <name>Ying Xiong</name>
+    </author>
+    <author>
+      <name>Yang Wei</name>
+    </author>
+    <author>
+      <name>Mingxuan Wang</name>
+    </author>
+    <author>
+      <name>Lei Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.14366v2</id>
+    <title>MiniCache: KV Cache Compression in Depth Dimension for Large Language Models</title>
+    <updated>2024-09-07T02:52:29Z</updated>
+    <link href="https://arxiv.org/abs/2405.14366v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.14366v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A critical approach for efficiently deploying computationally demanding large language models (LLMs) is Key-Value (KV) caching. The KV cache stores key-value states of previously generated tokens, significantly reducing the need for repetitive computations and thereby lowering latency in autoregressive generation. However, the size of the KV cache grows linearly with sequence length, posing challenges for applications requiring long context input and extensive sequence generation. In this paper, we present a simple yet effective approach, called MiniCache, to compress the KV cache across layers from a novel depth perspective, significantly reducing the memory footprint for LLM inference. Our approach is based on the observation that KV cache states exhibit high similarity between the adjacent layers in the middle-to-deep portion of LLMs. To facilitate merging, we propose disentangling the states into the magnitude and direction components, interpolating the directions of the state vectors while preserving their lengths unchanged. Furthermore, we introduce a token retention strategy to keep highly distinct state pairs unmerged, thus preserving the information with minimal additional storage overhead. Our MiniCache is training-free and general, complementing existing KV cache compression strategies, such as quantization and sparsity. We conduct a comprehensive evaluation of MiniCache utilizing various models including LLaMA-2, LLaMA-3, Phi-3, Mistral, and Mixtral across multiple benchmarks, demonstrating its exceptional performance in achieving superior compression ratios and high throughput. On the ShareGPT dataset, LLaMA-2-7B with 4-bit MiniCache achieves a remarkable compression ratio of up to 5.02x, enhances inference throughput by approximately 5x, and reduces the memory footprint by 41% compared to the FP16 full cache baseline, all while maintaining near-lossless performance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-23T09:43:52Z</published>
+    <arxiv:comment>Project is available at https://minicache.vmv.re</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Akide Liu</name>
+    </author>
+    <author>
+      <name>Jing Liu</name>
+    </author>
+    <author>
+      <name>Zizheng Pan</name>
+    </author>
+    <author>
+      <name>Yefei He</name>
+    </author>
+    <author>
+      <name>Gholamreza Haffari</name>
+    </author>
+    <author>
+      <name>Bohan Zhuang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.19888v1</id>
+    <title>Parrot: Efficient Serving of LLM-based Applications with Semantic Variable</title>
+    <updated>2024-05-30T09:46:36Z</updated>
+    <link href="https://arxiv.org/abs/2405.19888v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.19888v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rise of large language models (LLMs) has enabled LLM-based applications (a.k.a. AI agents or co-pilots), a new software paradigm that combines the strength of LLM and conventional software. Diverse LLM applications from different tenants could design complex workflows using multiple LLM requests to accomplish one task. However, they have to use the over-simplified request-level API provided by today's public LLM services, losing essential application-level information. Public LLM services have to blindly optimize individual LLM requests, leading to sub-optimal end-to-end performance of LLM applications.
+  This paper introduces Parrot, an LLM service system that focuses on the end-to-end experience of LLM-based applications. Parrot proposes Semantic Variable, a unified abstraction to expose application-level knowledge to public LLM services. A Semantic Variable annotates an input/output variable in the prompt of a request, and creates the data pipeline when connecting multiple LLM requests, providing a natural way to program LLM applications. Exposing Semantic Variables to the public LLM service allows it to perform conventional data flow analysis to uncover the correlation across multiple LLM requests. This correlation opens a brand-new optimization space for the end-to-end performance of LLM-based applications. Extensive evaluations demonstrate that Parrot can achieve up to an order-of-magnitude improvement for popular and practical use cases of LLM applications.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-30T09:46:36Z</published>
+    <arxiv:comment>To appear on USENIX OSDI 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Chaofan Lin</name>
+    </author>
+    <author>
+      <name>Zhenhua Han</name>
+    </author>
+    <author>
+      <name>Chengruidong Zhang</name>
+    </author>
+    <author>
+      <name>Yuqing Yang</name>
+    </author>
+    <author>
+      <name>Fan Yang</name>
+    </author>
+    <author>
+      <name>Chen Chen</name>
+    </author>
+    <author>
+      <name>Lili Qiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.19708v3</id>
+    <title>Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention</title>
+    <updated>2024-06-30T23:50:38Z</updated>
+    <link href="https://arxiv.org/abs/2403.19708v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.19708v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interacting with humans through multi-turn conversations is a fundamental feature of large language models (LLMs). However, existing LLM serving engines executing multi-turn conversations are inefficient due to the need to repeatedly compute the key-value (KV) caches of historical tokens, incurring high serving costs. To address the problem, this paper proposes CachedAttention, a new attention mechanism that enables reuse of KV caches across multi-turn conversations, significantly reducing the repetitive computation overheads. CachedAttention maintains a hierarchical KV caching system that leverages cost-effective memory/storage mediums to save KV caches for all requests. To reduce KV cache access overheads from slow mediums, CachedAttention employs layer-wise pre-loading and asynchronous saving schemes to overlap the KV cache access with the GPU computation. To ensure that the KV caches to be accessed are placed in the fastest hierarchy, CachedAttention employs scheduler-aware fetching and eviction schemes to consciously place the KV caches in different layers based on the hints from the inference job scheduler. To avoid the invalidation of the saved KV caches incurred by context window overflow, CachedAttention enables the saved KV caches to remain valid via decoupling the positional encoding and effectively truncating the KV caches. Extensive experimental results demonstrate that CachedAttention significantly decreases the time to the first token (TTFT) by up to 87%, improves the prompt prefilling throughput by up to 7.8$\times$ for multi-turn conversations, and reduces the end-to-end inference cost by up to 70%.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-23T10:42:49Z</published>
+    <arxiv:comment>Accepted to USENIX Annual Technical Conference (ATC) 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Bin Gao</name>
+    </author>
+    <author>
+      <name>Zhuomin He</name>
+    </author>
+    <author>
+      <name>Puru Sharma</name>
+    </author>
+    <author>
+      <name>Qingxuan Kang</name>
+    </author>
+    <author>
+      <name>Djordje Jevdjic</name>
+    </author>
+    <author>
+      <name>Junbo Deng</name>
+    </author>
+    <author>
+      <name>Xingkun Yang</name>
+    </author>
+    <author>
+      <name>Zhou Yu</name>
+    </author>
+    <author>
+      <name>Pengfei Zuo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.11912v3</id>
+    <title>TriForce: Lossless Acceleration of Long Sequence Generation with Hierarchical Speculative Decoding</title>
+    <updated>2024-08-04T00:58:04Z</updated>
+    <link href="https://arxiv.org/abs/2404.11912v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.11912v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With large language models (LLMs) widely deployed in long content generation recently, there has emerged an increasing demand for efficient long-sequence inference support. However, key-value (KV) cache, which is stored to avoid re-computation, has emerged as a critical bottleneck by growing linearly in size with the sequence length. Due to the auto-regressive nature of LLMs, the entire KV cache will be loaded for every generated token, resulting in low utilization of computational cores and high latency. While various compression methods for KV cache have been proposed to alleviate this issue, they suffer from degradation in generation quality. We introduce TriForce, a hierarchical speculative decoding system that is scalable for long sequence generation. This approach leverages the original model weights and dynamic sparse KV cache via retrieval as a draft model, which serves as an intermediate layer in the hierarchy and is further speculated by a smaller model to reduce its drafting latency. TriForce not only facilitates impressive speedups for Llama2-7B-128K, achieving up to 2.31$\times$ on an A100 GPU but also showcases scalability in handling even longer contexts. For the offloading setting on two RTX 4090 GPUs, TriForce achieves 0.108s/token$\unicode{x2014}$only half as slow as the auto-regressive baseline on an A100, which attains 7.78$\times$ on our optimized offloading system. Additionally, TriForce performs 4.86$\times$ than DeepSpeed-Zero-Inference on a single RTX 4090 GPU. TriForce's robustness is highlighted by its consistently outstanding performance across various temperatures. The code is available at https://github.com/Infini-AI-Lab/TriForce.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-18T05:25:54Z</published>
+    <arxiv:comment>COLM 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hanshi Sun</name>
+    </author>
+    <author>
+      <name>Zhuoming Chen</name>
+    </author>
+    <author>
+      <name>Xinyu Yang</name>
+    </author>
+    <author>
+      <name>Yuandong Tian</name>
+    </author>
+    <author>
+      <name>Beidi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.01241v2</id>
+    <title>IntactKV: Improving Large Language Model Quantization by Keeping Pivot Tokens Intact</title>
+    <updated>2024-05-25T10:33:03Z</updated>
+    <link href="https://arxiv.org/abs/2403.01241v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.01241v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) excel in natural language processing but demand intensive computation. To mitigate this, various quantization methods have been explored, yet they compromise LLM performance. This paper unveils a previously overlooked type of outliers in LLMs. Such outliers are found to allocate most of the attention scores on initial tokens of input, termed as pivot tokens, which are crucial to the performance of quantized LLMs. Given that, we propose IntactKV to generate the KV cache of pivot tokens losslessly from the full-precision model. The approach is simple and easy to combine with existing quantization solutions with no extra inference overhead. Besides, IntactKV can be calibrated as additional LLM parameters to boost the quantized LLMs further with minimal training costs. Mathematical analysis also proves that IntactKV effectively reduces the upper bound of quantization error. Empirical results show that IntactKV brings consistent improvement over various quantization methods across different LLMs and downstream tasks, leading to the new state-of-the-art for LLM quantization. The codes are available at https://github.com/ruikangliu/IntactKV.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-02T16:05:26Z</published>
+    <arxiv:comment>Accepted by ACL 2024 findings</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ruikang Liu</name>
+    </author>
+    <author>
+      <name>Haoli Bai</name>
+    </author>
+    <author>
+      <name>Haokun Lin</name>
+    </author>
+    <author>
+      <name>Yuening Li</name>
+    </author>
+    <author>
+      <name>Han Gao</name>
+    </author>
+    <author>
+      <name>Zhengzhuo Xu</name>
+    </author>
+    <author>
+      <name>Lu Hou</name>
+    </author>
+    <author>
+      <name>Jun Yao</name>
+    </author>
+    <author>
+      <name>Chun Yuan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.08168v2</id>
+    <title>Draft &amp; Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding</title>
+    <updated>2024-05-20T02:37:20Z</updated>
+    <link href="https://arxiv.org/abs/2309.08168v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.08168v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a novel inference scheme, self-speculative decoding, for accelerating Large Language Models (LLMs) without the need for an auxiliary model. This approach is characterized by a two-stage process: drafting and verification. The drafting stage generates draft tokens at a slightly lower quality but more quickly, which is achieved by selectively skipping certain intermediate layers during drafting. Subsequently, the verification stage employs the original LLM to validate those draft output tokens in one forward pass. This process ensures the final output remains identical to that produced by the unaltered LLM. Moreover, the proposed method requires no additional neural network training and no extra memory footprint, making it a plug-and-play and cost-effective solution for inference acceleration. Benchmarks with LLaMA-2 and its variants demonstrated a speedup up to 1.99$\times$.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-15T05:34:32Z</published>
+    <arxiv:comment>Accepted to ACL 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jun Zhang</name>
+    </author>
+    <author>
+      <name>Jue Wang</name>
+    </author>
+    <author>
+      <name>Huan Li</name>
+    </author>
+    <author>
+      <name>Lidan Shou</name>
+    </author>
+    <author>
+      <name>Ke Chen</name>
+    </author>
+    <author>
+      <name>Gang Chen</name>
+    </author>
+    <author>
+      <name>Sharad Mehrotra</name>
+    </author>
+    <arxiv:doi>10.18653/v1/2024.acl-long.607</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/v1/2024.acl-long.607" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.13581v1</id>
+    <title>PaSS: Parallel Speculative Sampling</title>
+    <updated>2023-11-22T18:37:27Z</updated>
+    <link href="https://arxiv.org/abs/2311.13581v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.13581v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scaling the size of language models to tens of billions of parameters has led to impressive performance on a wide range of tasks. At generation, these models are used auto-regressively, requiring a forward pass for each generated token, and thus reading the full set of parameters from memory. This memory access forms the primary bottleneck for generation and it worsens as the model size increases. Moreover, executing a forward pass for multiple tokens in parallel often takes nearly the same time as it does for just one token. These two observations lead to the development of speculative sampling, where a second smaller model is used to draft a few tokens, that are then validated or rejected using a single forward pass of the large model. Unfortunately, this method requires two models that share the same tokenizer and thus limits its adoption. As an alternative, we propose to use parallel decoding as a way to draft multiple tokens from a single model with no computational cost, nor the need for a second model. Our approach only requires an additional input token that marks the words that will be generated simultaneously. We show promising performance (up to $30\%$ speed-up) while requiring only as few as $O(d_{emb})$ additional parameters.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-22T18:37:27Z</published>
+    <arxiv:comment>Accepted at the 3rd workshop on Efficient Natural Language and Speech Processing (ENLSP, NeurIPS 2023)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Giovanni Monea</name>
+    </author>
+    <author>
+      <name>Armand Joulin</name>
+    </author>
+    <author>
+      <name>Edouard Grave</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.17118v2</id>
+    <title>Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time</title>
+    <updated>2023-08-28T22:48:46Z</updated>
+    <link href="https://arxiv.org/abs/2305.17118v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.17118v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models(LLMs) have sparked a new wave of exciting AI applications. Hosting these models at scale requires significant memory resources. One crucial memory bottleneck for the deployment stems from the context window. It is commonly recognized that model weights are memory hungry; however, the size of key-value embedding stored during the generation process (KV cache) can easily surpass the model size. The enormous size of the KV cache puts constraints on the inference batch size, which is crucial for high throughput inference workload. Inspired by an interesting observation of the attention scores, we hypothesize the persistence of importance: only pivotal tokens, which had a substantial influence at one step, will significantly influence future generations. Based on our empirical verification and theoretical analysis around this hypothesis, we propose Scissorhands, a system that maintains the memory usage of the KV cache at a fixed budget without finetuning the model. In essence, Scissorhands manages the KV cache by storing the pivotal tokens with a higher probability. We validate that Scissorhands reduces the inference memory usage of the KV cache by up to 5X without compromising model quality. We further demonstrate that Scissorhands can be combined with 4-bit quantization, traditionally used to compress model weights, to achieve up to 20X compression.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-26T17:39:58Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zichang Liu</name>
+    </author>
+    <author>
+      <name>Aditya Desai</name>
+    </author>
+    <author>
+      <name>Fangshuo Liao</name>
+    </author>
+    <author>
+      <name>Weitao Wang</name>
+    </author>
+    <author>
+      <name>Victor Xie</name>
+    </author>
+    <author>
+      <name>Zhaozhuo Xu</name>
+    </author>
+    <author>
+      <name>Anastasios Kyrillidis</name>
+    </author>
+    <author>
+      <name>Anshumali Shrivastava</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.03598v1</id>
+    <title>Stream-K: Work-centric Parallel Decomposition for Dense Matrix-Matrix Multiplication on the GPU</title>
+    <updated>2023-01-09T18:22:11Z</updated>
+    <link href="https://arxiv.org/abs/2301.03598v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.03598v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Stream-K, a work-centric parallelization of matrix multiplication (GEMM) and related computations in dense linear algebra. Whereas contemporary decompositions are primarily tile-based, our method operates by partitioning an even share of the aggregate inner loop iterations among physical processing elements. This provides a near-perfect utilization of computing resources, regardless of how efficiently the output tiling for any given problem quantizes across the underlying processing elements.
+  On GPU processors, our Stream-K parallelization of GEMM produces a peak speedup of up to 14$\times$ and 6.7$\times$, and an average performance response that is both higher and more consistent across 32,824 GEMM problem geometries than state-of-the-art math libraries such as CUTLASS and cuBLAS. Furthermore, we achieve this performance from a single tile size configuration per floating-point precision, whereas today's math libraries employ complex kernel-selection heuristics to select from a large ensemble of kernel variants.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-09T18:22:11Z</published>
+    <arxiv:comment>This work previously appeared in the author's PhD dissertation, available at arXiv:2212.08964</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Muhammad Osama</name>
+    </author>
+    <author>
+      <name>Duane Merrill</name>
+    </author>
+    <author>
+      <name>Cris Cecka</name>
+    </author>
+    <author>
+      <name>Michael Garland</name>
+    </author>
+    <author>
+      <name>John D. Owens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.19370v3</id>
+    <title>Blockwise Parallel Transformer for Large Context Models</title>
+    <updated>2023-08-28T20:13:33Z</updated>
+    <link href="https://arxiv.org/abs/2305.19370v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.19370v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers have emerged as the cornerstone of state-of-the-art natural language processing models, showcasing exceptional performance across a wide range of AI applications. However, the memory demands posed by the self-attention mechanism and the large feedforward network in Transformers limit their ability to handle long sequences, thereby creating challenges for tasks involving multiple long sequences or long-term dependencies. We present a distinct approach, Blockwise Parallel Transformer (BPT), that leverages blockwise computation of self-attention and feedforward network fusion to minimize memory costs. By processing longer input sequences while maintaining memory efficiency, BPT enables training sequences 32 times longer than vanilla Transformers and up to 4 times longer than previous memory-efficient methods. Extensive experiments on language modeling and reinforcement learning tasks demonstrate the effectiveness of BPT in reducing memory requirements and improving performance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-30T19:25:51Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hao Liu</name>
+    </author>
+    <author>
+      <name>Pieter Abbeel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.07056v1</id>
+    <title>Effectively Compress KV Heads for LLM</title>
+    <updated>2024-06-11T08:37:33Z</updated>
+    <link href="https://arxiv.org/abs/2406.07056v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.07056v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The advent of pre-trained large language models (LLMs) has revolutionized various natural language processing tasks. These models predominantly employ an auto-regressive decoding mechanism that utilizes Key-Value (KV) caches to eliminate redundant calculations for previous tokens. Nevertheless, as context lengths and batch sizes increase, the linear expansion in memory footprint of KV caches becomes a key bottleneck of LLM deployment, which decreases generation speeds significantly. To mitigate this issue, previous techniques like multi-query attention (MQA) and grouped-query attention (GQA) have been developed, in order to reduce KV heads to accelerate inference with comparable accuracy to multi-head attention (MHA). Despite their effectiveness, existing strategies for compressing MHA often overlook the intrinsic properties of the KV caches. In this work, we explore the low-rank characteristics of the KV caches and propose a novel approach for compressing KV heads. In particular, we carefully optimize the MHA-to-GQA transformation to minimize compression error, and to remain compatible with rotary position embeddings (RoPE), we also introduce specialized strategies for key caches with RoPE. We demonstrate that our method can compress half or even three-quarters of KV heads while maintaining performance comparable to the original LLMs, which presents a promising direction for more efficient LLM deployment in resource-constrained environments.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-11T08:37:33Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hao Yu</name>
+    </author>
+    <author>
+      <name>Zelan Yang</name>
+    </author>
+    <author>
+      <name>Shen Li</name>
+    </author>
+    <author>
+      <name>Yong Li</name>
+    </author>
+    <author>
+      <name>Jianxin Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.07719v5</id>
+    <title>USP: A Unified Sequence Parallelism Approach for Long Context Generative AI</title>
+    <updated>2024-07-02T09:03:26Z</updated>
+    <link href="https://arxiv.org/abs/2405.07719v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.07719v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sequence parallelism (SP), which divides the sequence dimension of input tensors across multiple computational devices, is becoming key to unlocking the long-context capabilities of generative AI models. This paper investigates the state-of-the-art SP approaches, i.e. DeepSpeed-Ulysses and Ring-Attention, and proposes a unified SP approach, which is more robust to transformer model architectures and network hardware topology. This paper compares the communication and memory cost of SP and existing parallelism, including data/tensor/zero/pipeline parallelism, and discusses the best practices for designing hybrid 4D parallelism involving SP. We achieved 47% MFU on two 8xA800 nodes using SP for the LLAMA3-8B model training using sequence length 208K. Our code is publicly available at https://github.com/feifeibear/long-context-attention.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-13T13:08:02Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jiarui Fang</name>
+    </author>
+    <author>
+      <name>Shangchun Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01801v4</id>
+    <title>Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs</title>
+    <updated>2024-10-29T18:26:09Z</updated>
+    <link href="https://arxiv.org/abs/2310.01801v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01801v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this study, we introduce adaptive KV cache compression, a plug-and-play method that reduces the memory footprint of generative inference for Large Language Models (LLMs). Different from the conventional KV cache that retains key and value vectors for all context tokens, we conduct targeted profiling to discern the intrinsic structure of attention modules. Based on the recognized structure, we then construct the KV cache in an adaptive manner: evicting long-range contexts on attention heads emphasizing local contexts, discarding non-special tokens on attention heads centered on special tokens, and only employing the standard KV cache for attention heads that broadly attend to all tokens. Moreover, with the lightweight attention profiling used to guide the construction of the adaptive KV cache, FastGen can be deployed without resource-intensive fine-tuning or re-training. In our experiments across various asks, FastGen demonstrates substantial reduction on GPU memory consumption with negligible generation quality loss. We will release our code and the compatible CUDA kernel for reproducibility.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-03T05:17:08Z</published>
+    <arxiv:comment>ICLR 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Suyu Ge</name>
+    </author>
+    <author>
+      <name>Yunan Zhang</name>
+    </author>
+    <author>
+      <name>Liyuan Liu</name>
+    </author>
+    <author>
+      <name>Minjia Zhang</name>
+    </author>
+    <author>
+      <name>Jiawei Han</name>
+    </author>
+    <author>
+      <name>Jianfeng Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.05109v2</id>
+    <title>Hydra: Sequentially-Dependent Draft Heads for Medusa Decoding</title>
+    <updated>2024-10-07T16:21:29Z</updated>
+    <link href="https://arxiv.org/abs/2402.05109v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.05109v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To combat the memory bandwidth-bound nature of autoregressive LLM inference, previous research has proposed the speculative decoding frame-work. To perform speculative decoding, a small draft model proposes candidate continuations of the input sequence that are then verified in parallel by the base model. One way to specify the draft model, as used in the recent Medusa decoding framework, is as a collection of lightweight heads, called draft heads, that operate on the base model's hidden states. To date, all existing draft heads have been sequentially independent, meaning that they speculate tokens in the candidate continuation independently of any preceding tokens in the candidate continuation. In this work, we propose Hydra heads: a sequentially-dependent drop-in replacement for standard draft heads that significantly improves the accuracy of draft head speculation. We further explore the design space of Hydra head training objectives and architectures, and propose a carefully tuned Hydra head recipe, which we call Hydra++, that improves decoding throughput by up to 1.31x and 2.70x compared to Medusa decoding and autoregressive de-coding respectively. Overall, Hydra heads are a simple and well-motivated intervention on standard draft heads that significantly improve the end-to-end speed of draft head-based speculative decoding. We make our code publicly available at https://github.com/zankner/Hydra.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-07T18:58:50Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zachary Ankner</name>
+    </author>
+    <author>
+      <name>Rishab Parthasarathy</name>
+    </author>
+    <author>
+      <name>Aniruddha Nrusimha</name>
+    </author>
+    <author>
+      <name>Christopher Rinard</name>
+    </author>
+    <author>
+      <name>Jonathan Ragan-Kelley</name>
+    </author>
+    <author>
+      <name>William Brandon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.10480v2</id>
+    <title>Lean Attention: Hardware-Aware Scalable Attention Mechanism for the Decode-Phase of Transformers</title>
+    <updated>2025-01-14T05:00:34Z</updated>
+    <link href="https://arxiv.org/abs/2405.10480v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.10480v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based models have emerged as one of the most widely used architectures for natural language processing, natural language generation, and image generation. The size of the state-of-the-art models has increased steadily reaching billions of parameters. These huge models are memory hungry and incur significant inference latency even on cutting edge AI-accelerators, such as GPUs. Specifically, the time and memory complexity of the attention operation is quadratic in terms of the total context length, i.e., prompt and output tokens. Thus, several optimizations such as key-value tensor caching and FlashAttention computation have been proposed to deliver the low latency demands of applications relying on such large models. However, these techniques do not cater to the computationally distinct nature of different phases during inference.
+  To that end, we propose LeanAttention, a scalable technique of computing self-attention for the token-generation phase (decode-phase) of decoder-only transformer models. LeanAttention enables scaling the attention mechanism implementation for the challenging case of long context lengths by re-designing the execution flow for the decode-phase. We identify that the associative property of online softmax can be treated as a reduction operation thus allowing us to parallelize the attention computation over these large context lengths. We extend the "stream-K" style reduction of tiled calculation to self-attention to enable parallel computation resulting in an average of 2.6x attention execution speedup over FlashAttention-2 and up to 8.33x speedup for 512k context lengths.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-17T00:52:39Z</published>
+    <arxiv:comment>13 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Rya Sanovar</name>
+    </author>
+    <author>
+      <name>Srikant Bharadwaj</name>
+    </author>
+    <author>
+      <name>Renee St. Amant</name>
+    </author>
+    <author>
+      <name>Victor Rühle</name>
+    </author>
+    <author>
+      <name>Saravan Rajmohan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.01814v2</id>
+    <title>Efficient Heterogeneous Large Language Model Decoding with Model-Attention Disaggregation</title>
+    <updated>2025-04-10T14:56:01Z</updated>
+    <link href="https://arxiv.org/abs/2405.01814v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.01814v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based large language models (LLMs) exhibit impressive performance in generative tasks but also introduce significant challenges in real-world serving due to inefficient use of the expensive, computation-optimized accelerators. Although disaggregated serving architectures have been proposed to split different phases of LLM inference, the efficiency of decoding phase is still low. This is caused by the varying resource demands of different operators in the transformer-based LLMs. Specifically, the attention operator is memory-intensive, exhibiting a memory access pattern that clashes with the strengths of modern accelerators, especially for long context requests. To enhance the efficiency of LLM decoding, we introduce model-attention disaggregation. This approach leverages a collection of cheap, memory-optimized devices for the attention operator while still utilizing high-end accelerators for other parts of the model. This heterogeneous setup ensures that each component is tailored to its specific workload, maximizing overall performance and cost efficiency. Our comprehensive analysis and experiments confirm the viability of splitting the attention computation over multiple devices. Also, the communication bandwidth required between heterogeneous devices proves to be manageable with prevalent networking technologies. To further validate our theory, we develop and deploy Lamina, an LLM inference system that incorporates model-attention disaggregation in a distributed heterogeneous cluster. Experimental results indicate that Lamina can provide 16.1 ~ 90.1% higher estimated throughput than existing solutions with similar costs.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-03T02:15:15Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shaoyuan Chen</name>
+    </author>
+    <author>
+      <name>Wencong Xiao</name>
+    </author>
+    <author>
+      <name>Yutong Lin</name>
+    </author>
+    <author>
+      <name>Mingxing Zhang</name>
+    </author>
+    <author>
+      <name>Yingdi Shan</name>
+    </author>
+    <author>
+      <name>Jinlei Jiang</name>
+    </author>
+    <author>
+      <name>Kang Chen</name>
+    </author>
+    <author>
+      <name>Yongwei Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.12374v3</id>
+    <title>Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding</title>
+    <updated>2025-07-05T03:31:01Z</updated>
+    <link href="https://arxiv.org/abs/2402.12374v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.12374v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As the usage of large language models (LLMs) grows, performing efficient inference with these models becomes increasingly important. While speculative decoding has recently emerged as a promising direction for speeding up inference, existing methods are limited in their ability to scale to larger speculation budgets, and adapt to different hyperparameters and hardware. This paper introduces Sequoia, a scalable, robust, and hardware-aware algorithm for speculative decoding. To attain better scalability, Sequoia introduces a dynamic programming algorithm to find the optimal tree structure for the speculated tokens. To achieve robust speculative performance, Sequoia uses a novel sampling and verification method that outperforms prior work across different decoding temperatures. Finally, Sequoia introduces a hardware-aware tree optimizer that maximizes speculative performance by automatically selecting the token tree size and depth for a given hardware platform. Evaluation shows that Sequoia improves the decoding speed of Llama2-7B, Llama2-13B, and Vicuna-33B on an A100 by up to $4.04\times$, $3.73\times$, and $2.27\times$. For offloading setting on L40, Sequoia achieves as low as 0.56 s/token for exact Llama2-70B inference latency, which is $9.96\times$ on our optimized offloading system (5.6 s/token), $9.7\times$ than DeepSpeed-Zero-Inference, $19.5\times$ than Huggingface Accelerate.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-19T18:58:32Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhuoming Chen</name>
+    </author>
+    <author>
+      <name>Avner May</name>
+    </author>
+    <author>
+      <name>Ruslan Svirschevski</name>
+    </author>
+    <author>
+      <name>Yuhsun Huang</name>
+    </author>
+    <author>
+      <name>Max Ryabinin</name>
+    </author>
+    <author>
+      <name>Zhihao Jia</name>
+    </author>
+    <author>
+      <name>Beidi Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.19325v3</id>
+    <title>Nearest Neighbor Speculative Decoding for LLM Generation and Attribution</title>
+    <updated>2025-04-25T01:08:35Z</updated>
+    <link href="https://arxiv.org/abs/2405.19325v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.19325v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) often hallucinate and lack the ability to provide attribution for their generations. Semi-parametric LMs, such as kNN-LM, approach these limitations by refining the output of an LM for a given prompt using its nearest neighbor matches in a non-parametric data store. However, these models often exhibit slow inference speeds and produce non-fluent texts. In this paper, we introduce Nearest Neighbor Speculative Decoding (NEST), a novel semi-parametric language modeling approach that is capable of incorporating real-world text spans of arbitrary length into the LM generations and providing attribution to their sources. NEST performs token-level retrieval at each inference step to compute a semi-parametric mixture distribution and identify promising span continuations in a corpus. It then uses an approximate speculative decoding procedure that accepts a prefix of the retrieved span or generates a new token. NEST significantly enhances the generation quality and attribution rate of the base LM across a variety of knowledge-intensive tasks, surpassing the conventional kNN-LM method and performing competitively with in-context retrieval augmentation. In addition, NEST substantially improves the generation speed, achieving a 1.8x speedup in inference time when applied to Llama-2-Chat 70B. Code will be released at https://github.com/facebookresearch/NEST/tree/main.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-29T17:55:03Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>Advances in Neural Information Processing Systems (2024), vol. 37, page 80987-81015</arxiv:journal_ref>
+    <author>
+      <name>Minghan Li</name>
+    </author>
+    <author>
+      <name>Xilun Chen</name>
+    </author>
+    <author>
+      <name>Ari Holtzman</name>
+    </author>
+    <author>
+      <name>Beidi Chen</name>
+    </author>
+    <author>
+      <name>Jimmy Lin</name>
+    </author>
+    <author>
+      <name>Wen-tau Yih</name>
+    </author>
+    <author>
+      <name>Xi Victoria Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.14808v3</id>
+    <title>RelayAttention for Efficient Large Language Model Serving with Long System Prompts</title>
+    <updated>2024-05-30T05:09:25Z</updated>
+    <link href="https://arxiv.org/abs/2402.14808v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.14808v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A practical large language model (LLM) service may involve a long system prompt, which specifies the instructions, examples, and knowledge documents of the task and is reused across requests. However, the long system prompt causes throughput/latency bottlenecks as the cost of generating the next token grows w.r.t. the sequence length. This paper aims to improve the efficiency of LLM services that involve long system prompts. Our key observation is that handling these system prompts requires heavily redundant memory accesses in existing causal attention computation algorithms. Specifically, for batched requests, the cached hidden states (\ie, key-value pairs) of system prompts are transferred from off-chip DRAM to on-chip SRAM multiple times, each corresponding to an individual request. To eliminate such a redundancy, we propose RelayAttention, an attention algorithm that allows reading these hidden states from DRAM exactly once for a batch of input tokens. RelayAttention is a free lunch: it maintains the generation quality while requiring no model retraining, as it is based on a mathematical reformulation of causal attention. We have observed significant performance improvements to a production-level system, vLLM, through integration with RelayAttention. The improvements are even more profound with longer system prompts.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-22T18:58:28Z</published>
+    <arxiv:comment>accepted by the ACL 2024 main conference</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Lei Zhu</name>
+    </author>
+    <author>
+      <name>Xinjiang Wang</name>
+    </author>
+    <author>
+      <name>Wayne Zhang</name>
+    </author>
+    <author>
+      <name>Rynson W. H. Lau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.12072v2</id>
+    <title>SPEED: Speculative Pipelined Execution for Efficient Decoding</title>
+    <updated>2024-01-03T00:32:43Z</updated>
+    <link href="https://arxiv.org/abs/2310.12072v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.12072v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generative Large Language Models (LLMs) based on the Transformer architecture have recently emerged as a dominant foundation model for a wide range of Natural Language Processing tasks. Nevertheless, their application in real-time scenarios has been highly restricted due to the significant inference latency associated with these models. This is particularly pronounced due to the autoregressive nature of generative LLM inference, where tokens are generated sequentially since each token depends on all previous output tokens. It is therefore challenging to achieve any token-level parallelism, making inference extremely memory-bound. In this work, we propose SPEED, which improves inference efficiency by speculatively executing multiple future tokens in parallel with the current token using predicted values based on early-layer hidden states. For Transformer decoders that employ parameter sharing, the memory operations for the tokens executing in parallel can be amortized, which allows us to accelerate generative LLM inference. We demonstrate the efficiency of our method in terms of latency reduction relative to model accuracy and demonstrate how speculation allows for training deeper decoders with parameter sharing with minimal runtime overhead.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-18T16:07:01Z</published>
+    <arxiv:comment>NeurIPS Workshop on Efficient Natural Language and Speech Processing (2023)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Coleman Hooper</name>
+    </author>
+    <author>
+      <name>Sehoon Kim</name>
+    </author>
+    <author>
+      <name>Hiva Mohammadzadeh</name>
+    </author>
+    <author>
+      <name>Hasan Genc</name>
+    </author>
+    <author>
+      <name>Kurt Keutzer</name>
+    </author>
+    <author>
+      <name>Amir Gholami</name>
+    </author>
+    <author>
+      <name>Sophia Shao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.15141v2</id>
+    <title>SpecTr: Fast Speculative Decoding via Optimal Transport</title>
+    <updated>2024-01-18T04:42:34Z</updated>
+    <link href="https://arxiv.org/abs/2310.15141v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.15141v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autoregressive sampling from large language models has led to state-of-the-art results in several natural language tasks. However, autoregressive sampling generates tokens one at a time making it slow, and even prohibitive in certain tasks. One way to speed up sampling is $\textit{speculative decoding}$: use a small model to sample a $\textit{draft}$ (block or sequence of tokens), and then score all tokens in the draft by the large language model in parallel. A subset of the tokens in the draft are accepted (and the rest rejected) based on a statistical method to guarantee that the final output follows the distribution of the large model. In this work, we provide a principled understanding of speculative decoding through the lens of optimal transport (OT) with $\textit{membership cost}$. This framework can be viewed as an extension of the well-known $\textit{maximal-coupling}$ problem. This new formulation enables us to generalize the speculative decoding method to allow for a set of $k$ candidates at the token-level, which leads to an improved optimal membership cost. We show that the optimal draft selection algorithm (transport plan) can be computed via linear programming, whose best-known runtime is exponential in $k$. We then propose a valid draft selection algorithm whose acceptance probability is $(1-1/e)$-optimal multiplicatively. Moreover, it can be computed in time almost linear with size of domain of a single token. Using this $new draft selection$ algorithm, we develop a new autoregressive sampling algorithm called $\textit{SpecTr}$, which provides speedup in decoding while ensuring that there is no quality degradation in the decoded output. We experimentally demonstrate that for state-of-the-art large language models, the proposed approach achieves a wall clock speedup of 2.13X, a further 1.37X speedup over speculative decoding on standard benchmarks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-23T17:47:34Z</published>
+    <arxiv:comment>NeurIPS 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ziteng Sun</name>
+    </author>
+    <author>
+      <name>Ananda Theertha Suresh</name>
+    </author>
+    <author>
+      <name>Jae Hun Ro</name>
+    </author>
+    <author>
+      <name>Ahmad Beirami</name>
+    </author>
+    <author>
+      <name>Himanshu Jain</name>
+    </author>
+    <author>
+      <name>Felix Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.07851v3</id>
+    <title>Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding</title>
+    <updated>2024-06-04T17:08:37Z</updated>
+    <link href="https://arxiv.org/abs/2401.07851v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.07851v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To mitigate the high inference latency stemming from autoregressive decoding in Large Language Models (LLMs), Speculative Decoding has emerged as a novel decoding paradigm for LLM inference. In each decoding step, this method first drafts several future tokens efficiently and then verifies them in parallel. Unlike autoregressive decoding, Speculative Decoding facilitates the simultaneous decoding of multiple tokens per step, thereby accelerating inference. This paper presents a comprehensive overview and analysis of this promising decoding paradigm. We begin by providing a formal definition and formulation of Speculative Decoding. Then, we organize in-depth discussions on its key facets, such as drafter selection and verification strategies. Furthermore, we present a comparative analysis of leading methods under third-party testing environments. We aim for this work to serve as a catalyst for further research on Speculative Decoding, ultimately contributing to more efficient LLM inference.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-15T17:26:50Z</published>
+    <arxiv:comment>ACL 2024 Findings (Long Paper), camera-ready version</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Heming Xia</name>
+    </author>
+    <author>
+      <name>Zhe Yang</name>
+    </author>
+    <author>
+      <name>Qingxiu Dong</name>
+    </author>
+    <author>
+      <name>Peiyi Wang</name>
+    </author>
+    <author>
+      <name>Yongqi Li</name>
+    </author>
+    <author>
+      <name>Tao Ge</name>
+    </author>
+    <author>
+      <name>Tianyu Liu</name>
+    </author>
+    <author>
+      <name>Wenjie Li</name>
+    </author>
+    <author>
+      <name>Zhifang Sui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.14256v1</id>
+    <title>ZipCache: Accurate and Efficient KV Cache Quantization with Salient Token Identification</title>
+    <updated>2024-05-23T07:37:16Z</updated>
+    <link href="https://arxiv.org/abs/2405.14256v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.14256v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>KV cache stores key and value states from previous tokens to avoid re-computation, yet it demands substantial storage space, especially for long sequences. Adaptive KV cache compression seeks to discern the saliency of tokens, preserving vital information while aggressively compressing those of less importance. However, previous methods of this approach exhibit significant performance degradation at high compression ratios due to inaccuracies in identifying salient tokens. In this paper, we present ZipCache, an accurate and efficient KV cache quantization method for LLMs. First, we construct a strong baseline for quantizing KV cache. Through the proposed channel-separable tokenwise quantization scheme, the memory overhead of quantization parameters are substantially reduced compared to fine-grained groupwise quantization. To enhance the compression ratio, we propose normalized attention score as an effective metric for identifying salient tokens by considering the lower triangle characteristics of the attention matrix. Moreover, we develop an efficient approximation method that decouples the saliency metric from full attention scores, enabling compatibility with fast attention implementations like FlashAttention. Extensive experiments demonstrate that ZipCache achieves superior compression ratios, fast generation speed and minimal performance losses compared with previous KV cache compression methods. For instance, when evaluating Mistral-7B model on GSM8k dataset, ZipCache is capable of compressing the KV cache by $4.98\times$, with only a $0.38\%$ drop in accuracy. In terms of efficiency, ZipCache also showcases a $37.3\%$ reduction in prefill-phase latency, a $56.9\%$ reduction in decoding-phase latency, and a $19.8\%$ reduction in GPU memory usage when evaluating LLaMA3-8B model with a input length of $4096$.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-23T07:37:16Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yefei He</name>
+    </author>
+    <author>
+      <name>Luoming Zhang</name>
+    </author>
+    <author>
+      <name>Weijia Wu</name>
+    </author>
+    <author>
+      <name>Jing Liu</name>
+    </author>
+    <author>
+      <name>Hong Zhou</name>
+    </author>
+    <author>
+      <name>Bohan Zhuang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.12528v1</id>
+    <title>SirLLM: Streaming Infinite Retentive LLM</title>
+    <updated>2024-05-21T06:37:03Z</updated>
+    <link href="https://arxiv.org/abs/2405.12528v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.12528v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As Large Language Models (LLMs) become increasingly prevalent in various domains, their ability to process inputs of any length and maintain a degree of memory becomes essential. However, the one-off input of overly long texts is limited, as studies have shown that when input lengths exceed the LLMs' pre-trained text length, there is a dramatic decline in text generation capabilities. Moreover, simply extending the length of pre-training texts is impractical due to the difficulty in obtaining long text data and the substantial memory consumption costs this would entail for LLMs. Recent efforts have employed streaming inputs to alleviate the pressure of excessively long text inputs, but this approach can significantly impair the model's long-term memory capabilities.
+  Motivated by this challenge, we introduce Streaming Infinite Retentive LLM (SirLLM), which allows LLMs to maintain longer memory during infinite-length dialogues without the need for fine-tuning. SirLLM utilizes the Token Entropy metric and a memory decay mechanism to filter key phrases, endowing LLMs with both long-lasting and flexible memory. We designed three distinct tasks and constructed three datasets to measure the effectiveness of SirLLM from various angles: (1) DailyDialog; (2) Grocery Shopping; (3) Rock-Paper-Scissors. Our experimental results robustly demonstrate that SirLLM can achieve stable and significant improvements across different LLMs and tasks, compellingly proving its effectiveness. When having a coversation, "A sir could forget himself," but SirLLM never does! Our code is publicly available at https://github.com/Zoeyyao27/SirLLM</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-21T06:37:03Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yao Yao</name>
+    </author>
+    <author>
+      <name>Zuchao Li</name>
+    </author>
+    <author>
+      <name>Hai Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.15220v4</id>
+    <title>ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition</title>
+    <updated>2024-08-01T07:51:25Z</updated>
+    <link href="https://arxiv.org/abs/2402.15220v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.15220v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-attention is an essential component of large language models (LLM) but a significant source of inference latency for long sequences. In multi-tenant LLM serving scenarios, the compute and memory operation cost of self-attention can be optimized by using the probability that multiple LLM requests have shared system prompts in prefixes. In this paper, we introduce ChunkAttention, a prefix-aware self-attention module that can detect matching prompt prefixes across multiple requests and share their key/value tensors in memory at runtime to improve the memory utilization of KV cache. This is achieved by breaking monolithic key/value tensors into smaller chunks and structuring them into the auxiliary prefix tree. Consequently, on top of the prefix-tree based KV cache, we design an efficient self-attention kernel, where a two-phase partition algorithm is implemented to improve the data locality during self-attention computation in the presence of shared system prompts. Experiments show that ChunkAttention can speed up the self-attention kernel by 3.2-4.8$\times$ compared to the state-of-the-art implementation, with the length of the system prompt ranging from 1024 to 4096.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-23T09:29:19Z</published>
+    <arxiv:comment>ACL 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lu Ye</name>
+    </author>
+    <author>
+      <name>Ze Tao</name>
+    </author>
+    <author>
+      <name>Yong Huang</name>
+    </author>
+    <author>
+      <name>Yang Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.12335v2</id>
+    <title>Attention Score is not All You Need for Token Importance Indicator in KV Cache Reduction: Value Also Matters</title>
+    <updated>2024-10-02T00:19:13Z</updated>
+    <link href="https://arxiv.org/abs/2406.12335v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.12335v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scaling the context size of large language models (LLMs) enables them to perform various new tasks, e.g., book summarization. However, the memory cost of the Key and Value (KV) cache in attention significantly limits the practical applications of LLMs. Recent works have explored token pruning for KV cache reduction in LLMs, relying solely on attention scores as a token importance indicator. However, our investigation into value vector norms revealed a notably non-uniform pattern questioning their reliance only on attention scores. Inspired by this, we propose a new method: Value-Aware Token Pruning (VATP) which uses both attention scores and the $ \ell_{1} $ norm of value vectors to evaluate token importance. Extensive experiments on LLaMA2-7B-chat and Vicuna-v1.5-7B across 16 LongBench tasks demonstrate that VATP outperforms attention-score-only baselines in over 12 tasks, confirming the effectiveness of incorporating value vector norms into token importance evaluation of LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-18T07:01:11Z</published>
+    <arxiv:comment>Accepted at EMNLP 2024 (Main)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhiyu Guo</name>
+    </author>
+    <author>
+      <name>Hidetaka Kamigaito</name>
+    </author>
+    <author>
+      <name>Taro Watanabe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.05908v2</id>
+    <title>Predictive Pipelined Decoding: A Compute-Latency Trade-off for Exact LLM Decoding</title>
+    <updated>2024-07-29T04:03:22Z</updated>
+    <link href="https://arxiv.org/abs/2307.05908v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.05908v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents "Predictive Pipelined Decoding (PPD)," an approach that speeds up greedy decoding in Large Language Models (LLMs) while maintaining the exact same output as the original decoding. Unlike conventional strategies, PPD employs additional compute resources to parallelize the initiation of subsequent token decoding during the current token decoding. This method reduces decoding latency and reshapes the understanding of trade-offs in LLM decoding strategies. We have developed a theoretical framework that allows us to analyze the trade-off between computation and latency. Using this framework, we can analytically estimate the potential reduction in latency associated with our proposed method, achieved through the assessment of the match rate, represented as p_correct. The results demonstrate that the use of extra computational resources has the potential to accelerate LLM decoding. Additionally, we implement PPD and conduct preliminary experiments to empirically validate its efficacy, addressing potential practical overheads not covered by theoretical analysis.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-12T04:28:41Z</published>
+    <arxiv:comment>ES-FoMo Workshop at ICML 2023 / Published in TMLR</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Seongjun Yang</name>
+    </author>
+    <author>
+      <name>Gibbeum Lee</name>
+    </author>
+    <author>
+      <name>Jaewoong Cho</name>
+    </author>
+    <author>
+      <name>Dimitris Papailiopoulos</name>
+    </author>
+    <author>
+      <name>Kangwook Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.02532v3</id>
+    <title>SpecExec: Massively Parallel Speculative Decoding for Interactive LLM Inference on Consumer Devices</title>
+    <updated>2024-11-30T21:33:59Z</updated>
+    <link href="https://arxiv.org/abs/2406.02532v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.02532v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models gain widespread adoption, running them efficiently becomes crucial. Recent works on LLM inference use speculative decoding to achieve extreme speedups. However, most of these works implicitly design their algorithms for high-end datacenter hardware. In this work, we ask the opposite question: how fast can we run LLMs on consumer machines? Consumer GPUs can no longer fit the largest available models (50B+ parameters) and must offload them to RAM or SSD. When running with offloaded parameters, the inference engine can process batches of hundreds or thousands of tokens at the same time as just one token, making it a natural fit for speculative decoding. We propose SpecExec (Speculative Execution), a simple parallel decoding method that can generate up to 20 tokens per target model iteration for popular LLM families. It utilizes the high spikiness of the token probabilities distribution in modern LLMs and a high degree of alignment between model output probabilities. SpecExec takes the most probable tokens continuation from the draft model to build a "cache" tree for the target model, which then gets validated in a single pass. Using SpecExec, we demonstrate inference of 50B+ parameter LLMs on consumer GPUs with RAM offloading at 4-6 tokens per second with 4-bit quantization or 2-3 tokens per second with 16-bit weights.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-04T17:53:36Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ruslan Svirschevski</name>
+    </author>
+    <author>
+      <name>Avner May</name>
+    </author>
+    <author>
+      <name>Zhuoming Chen</name>
+    </author>
+    <author>
+      <name>Beidi Chen</name>
+    </author>
+    <author>
+      <name>Zhihao Jia</name>
+    </author>
+    <author>
+      <name>Max Ryabinin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.11430v4</id>
+    <title>A Simple and Effective $L_2$ Norm-Based Strategy for KV Cache Compression</title>
+    <updated>2024-11-03T09:42:35Z</updated>
+    <link href="https://arxiv.org/abs/2406.11430v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.11430v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The deployment of large language models (LLMs) is often hindered by the extensive memory requirements of the Key-Value (KV) cache, especially as context lengths increase. Existing approaches to reduce the KV cache size involve either fine-tuning the model to learn a compression strategy or leveraging attention scores to reduce the sequence length. We analyse the attention distributions in decoder-only Transformers-based models and observe that attention allocation patterns stay consistent across most layers. Surprisingly, we find a clear correlation between the $L_2$ and the attention scores over cached KV pairs, where a low $L_2$ of a key embedding usually leads to a high attention score during decoding. This finding indicates that the influence of a KV pair is potentially determined by the key embedding itself before being queried. Based on this observation, we compress the KV cache based on the $L_2$ of key embeddings. Our experimental results show that this simple strategy can reduce the KV cache size by 50% on language modelling and needle-in-a-haystack tasks and 90% on passkey retrieval tasks without losing accuracy. Moreover, without relying on the attention scores, this approach remains compatible with FlashAttention, enabling broader applicability.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-17T11:35:16Z</published>
+    <arxiv:comment>This is an extended version of a paper published in the proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP 2024); this version was presented at the 4th NeurIPS Workshop on Efficient Natural Language and Speech Processing (ENLSP-IV)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Alessio Devoto</name>
+    </author>
+    <author>
+      <name>Yu Zhao</name>
+    </author>
+    <author>
+      <name>Simone Scardapane</name>
+    </author>
+    <author>
+      <name>Pasquale Minervini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.20399v1</id>
+    <title>ThunderKittens: Simple, Fast, and Adorable AI Kernels</title>
+    <updated>2024-10-27T10:07:16Z</updated>
+    <link href="https://arxiv.org/abs/2410.20399v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.20399v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The challenge of mapping AI architectures to GPU hardware is creating a critical bottleneck in AI progress. Despite substantial efforts, hand-written custom kernels fail to meet their theoretical performance thresholds, even on well-established operations like linear attention. The diverse hardware capabilities of GPUs might suggest that we need a wide variety of techniques to achieve high performance. However, our work explores whether a small number of key abstractions can drastically simplify the process. We present ThunderKittens (TK), a framework for writing performant AI kernels while remaining easy to use and maintain. Our abstractions map to the three levels of the GPU hierarchy: (1) at the warp-level, we provide 16x16 matrix tiles as basic data structures and PyTorch-like parallel compute operations over tiles, (2) at the thread-block level, we provide a template for overlapping asynchronous operations across parallel warps, and (3) at the grid-level, we provide support to help hide the block launch and tear-down, and memory costs. We show the value of TK by providing kernels that match or outperform prior kernels for a range of AI operations. We match CuBLAS and FlashAttention-3 on GEMM and attention inference performance and outperform the strongest baselines by $10-40\%$ on attention backwards, $8\times$ on state space models, and $14\times$ on linear attention.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-27T10:07:16Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Benjamin F. Spector</name>
+    </author>
+    <author>
+      <name>Simran Arora</name>
+    </author>
+    <author>
+      <name>Aaryan Singhal</name>
+    </author>
+    <author>
+      <name>Daniel Y. Fu</name>
+    </author>
+    <author>
+      <name>Christopher Ré</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.10444v3</id>
+    <title>Block Verification Accelerates Speculative Decoding</title>
+    <updated>2025-04-10T18:06:39Z</updated>
+    <link href="https://arxiv.org/abs/2403.10444v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.10444v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding is an effective method for lossless acceleration of large language models during inference. It uses a fast model to draft a block of tokens which are then verified in parallel by the target model, and provides a guarantee that the output is distributed identically to a sample from the target model. In prior works, draft verification is performed independently token-by-token. Surprisingly, we show that this approach is not optimal. We propose Block Verification, a simple draft verification algorithm that verifies the entire block jointly and provides additional wall-clock speedup. We prove that the proposed mechanism is optimal in the expected number of tokens produced each iteration and specifically is never worse than the standard token-level verification. Empirically, block verification provides modest but consistent wall-clock speedups over the standard token verification algorithm of 5%-8% in a range of tasks and datasets. Given that block verification does not increase code complexity, maintains the strong lossless guarantee of the standard speculative decoding verification algorithm, cannot deteriorate performance, and, in fact, consistently improves it, it can be used as a good default in speculative decoding implementations.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-15T16:28:22Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ziteng Sun</name>
+    </author>
+    <author>
+      <name>Uri Mendlovic</name>
+    </author>
+    <author>
+      <name>Yaniv Leviathan</name>
+    </author>
+    <author>
+      <name>Asaf Aharoni</name>
+    </author>
+    <author>
+      <name>Jae Hun Ro</name>
+    </author>
+    <author>
+      <name>Ahmad Beirami</name>
+    </author>
+    <author>
+      <name>Ananda Theertha Suresh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.10774v2</id>
+    <title>Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference</title>
+    <updated>2024-08-26T21:01:02Z</updated>
+    <link href="https://arxiv.org/abs/2406.10774v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.10774v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As the demand for long-context large language models (LLMs) increases, models with context windows of up to 128K or 1M tokens are becoming increasingly prevalent. However, long-context LLM inference is challenging since the inference speed decreases significantly as the sequence length grows. This slowdown is primarily caused by loading a large KV cache during self-attention. Previous works have shown that a small portion of critical tokens will dominate the attention outcomes. However, we observe the criticality of a token highly depends on the query. To this end, we propose Quest, a query-aware KV cache selection algorithm. Quest keeps track of the minimal and maximal Key values in KV cache pages and estimates the criticality of a given page using Query vectors. By only loading the Top-K critical KV cache pages for attention, Quest significantly speeds up self-attention without sacrificing accuracy. We show that Quest can achieve up to 2.23x self-attention speedup, which reduces inference latency by 7.03x while performing well on tasks with long dependencies with negligible accuracy loss. Code is available at http://github.com/mit-han-lab/Quest .</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-16T01:33:02Z</published>
+    <arxiv:comment>ICML 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jiaming Tang</name>
+    </author>
+    <author>
+      <name>Yilong Zhao</name>
+    </author>
+    <author>
+      <name>Kan Zhu</name>
+    </author>
+    <author>
+      <name>Guangxuan Xiao</name>
+    </author>
+    <author>
+      <name>Baris Kasikci</name>
+    </author>
+    <author>
+      <name>Song Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.04437v3</id>
+    <title>vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention</title>
+    <updated>2025-01-29T04:10:41Z</updated>
+    <link href="https://arxiv.org/abs/2405.04437v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.04437v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>PagedAttention is a popular approach for dynamic memory allocation in LLM serving systems. It enables on-demand allocation of GPU memory to mitigate KV cache fragmentation -- a phenomenon that crippled the batch size (and consequently throughput) in prior systems. However, in trying to allocate physical memory at runtime, PagedAttention ends up changing the virtual memory layout of the KV cache from contiguous to non-contiguous. Such a design leads to non-trivial programming and performance overheads.
+  We present vAttention -- an approach that mitigates fragmentation in physical memory while retaining the contiguity of KV cache in virtual memory. We achieve this by decoupling the allocation of virtual and physical memory using CUDA virtual memory management APIs. We also introduce various LLM-specific optimizations to address the limitations of CUDA virtual memory support. Overall, vAttention is a simpler, portable, and performant alternative to PagedAttention: it supports various attention kernels out-of-the-box and improves LLM serving throughput by up to 1.23x compared to the use of PagedAttention-based kernels of FlashAttention and FlashInfer.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.OS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-07T16:00:32Z</published>
+    <arxiv:comment>To appear in ASPLOS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ramya Prabhu</name>
+    </author>
+    <author>
+      <name>Ajay Nayak</name>
+    </author>
+    <author>
+      <name>Jayashree Mohan</name>
+    </author>
+    <author>
+      <name>Ramachandran Ramjee</name>
+    </author>
+    <author>
+      <name>Ashish Panwar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.11809v3</id>
+    <title>Generation Meets Verification: Accelerating Large Language Model Inference with Smart Parallel Auto-Correct Decoding</title>
+    <updated>2024-05-20T01:48:18Z</updated>
+    <link href="https://arxiv.org/abs/2402.11809v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.11809v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This research aims to accelerate the inference speed of large language models (LLMs) with billions of parameters. We propose \textbf{S}mart \textbf{P}arallel \textbf{A}uto-\textbf{C}orrect d\textbf{E}coding (SPACE), an innovative approach designed for achieving lossless acceleration of LLMs. By integrating semi-autoregressive inference and speculative decoding capabilities, SPACE uniquely enables autoregressive LLMs to parallelize token generation and verification. This is realized through a specialized semi-autoregressive supervised fine-tuning process that equips existing LLMs with the ability to simultaneously predict multiple tokens. Additionally, an auto-correct decoding algorithm facilitates the simultaneous generation and verification of token sequences within a single model invocation. Through extensive experiments on a range of LLMs, SPACE has demonstrated inference speedup ranging from 2.7x-4.0x on HumanEval-X while maintaining output quality.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-19T03:39:10Z</published>
+    <arxiv:comment>Accepted by ACL 2024 Findings</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hanling Yi</name>
+    </author>
+    <author>
+      <name>Feng Lin</name>
+    </author>
+    <author>
+      <name>Hongbin Li</name>
+    </author>
+    <author>
+      <name>Peiyang Ning</name>
+    </author>
+    <author>
+      <name>Xiaotian Yu</name>
+    </author>
+    <author>
+      <name>Rong Xiao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.12757v2</id>
+    <title>NanoFlow: Towards Optimal Large Language Model Serving Throughput</title>
+    <updated>2025-05-25T14:08:01Z</updated>
+    <link href="https://arxiv.org/abs/2408.12757v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.12757v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have resulted in a surging demand for planet-scale serving systems, where tens of thousands of GPUs continuously serve hundreds of millions of users. Consequently, throughput has emerged as a key metric that determines serving systems' performance. Due to large model sizes and memory-intensive self-attention, LLM serving has been commonly assumed to be memory-bound. Through a detailed analysis, we show that despite having memory-intensive components, end-to-end LLM serving is compute bound for most common workloads and LLMs. Alas, most existing serving engines fall short from optimal compute utilization, because the heterogeneous operations that comprise LLM serving--compute, memory, networking--are executed sequentially within a device.
+  We propose NanoFlow, a novel serving framework that exploits intra-device parallelism, which overlaps the usage of heterogeneous resources within a single device. NanoFlow splits inputs into smaller nano-batches and duplicates operations to operate on each portion independently, enabling overlapping. NanoFlow automatically identifies the number, size, ordering, and GPU resource allocation of nano-batches to minimize the execution time, while considering the interference of concurrent operations. We evaluate NanoFlow's end-to-end serving throughput on several popular models such as LLaMA-2-70B, Mixtral 8x7B, LLaMA-3-8B, etc. With practical workloads, NanoFlow provides 1.91x throughput boost compared to state-of-the-art serving systems achieving 50% to 72% of optimal throughput across popular models.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-22T23:00:40Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Kan Zhu</name>
+    </author>
+    <author>
+      <name>Yufei Gao</name>
+    </author>
+    <author>
+      <name>Yilong Zhao</name>
+    </author>
+    <author>
+      <name>Liangyu Zhao</name>
+    </author>
+    <author>
+      <name>Gefei Zuo</name>
+    </author>
+    <author>
+      <name>Yile Gu</name>
+    </author>
+    <author>
+      <name>Dedong Xie</name>
+    </author>
+    <author>
+      <name>Tian Tang</name>
+    </author>
+    <author>
+      <name>Qinyu Xu</name>
+    </author>
+    <author>
+      <name>Zihao Ye</name>
+    </author>
+    <author>
+      <name>Keisuke Kamahori</name>
+    </author>
+    <author>
+      <name>Chien-Yu Lin</name>
+    </author>
+    <author>
+      <name>Ziren Wang</name>
+    </author>
+    <author>
+      <name>Stephanie Wang</name>
+    </author>
+    <author>
+      <name>Arvind Krishnamurthy</name>
+    </author>
+    <author>
+      <name>Baris Kasikci</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.01869v2</id>
+    <title>InferCept: Efficient Intercept Support for Augmented Large Language Model Inference</title>
+    <updated>2024-05-30T04:18:03Z</updated>
+    <link href="https://arxiv.org/abs/2402.01869v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.01869v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models are increasingly integrated with external environments, tools, and agents like ChatGPT plugins to extend their capability beyond language-centric tasks. However, today's LLM inference systems are designed for standalone LLMs. They treat each external interaction as the end of LLM generation and form a new request when the interaction finishes, causing unnecessary recomputation of already computed contexts, which accounts for 37-40% of total model forwarding time. This paper presents InferCept, the first LLM inference framework targeting augmented LLMs and supporting the efficient interception of LLM generation. InferCept minimizes the GPU resource waste caused by LLM interceptions and dedicates saved memory for serving more requests. InferCept improves the overall serving throughput by 1.6x-2x and completes 2x more requests per second compared to the state-of-the-art LLM inference systems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-02T19:47:57Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Reyna Abhyankar</name>
+    </author>
+    <author>
+      <name>Zijian He</name>
+    </author>
+    <author>
+      <name>Vikranth Srivatsa</name>
+    </author>
+    <author>
+      <name>Hao Zhang</name>
+    </author>
+    <author>
+      <name>Yiying Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.02082v1</id>
+    <title>GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding</title>
+    <updated>2024-02-03T08:44:11Z</updated>
+    <link href="https://arxiv.org/abs/2402.02082v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.02082v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding is a relatively new decoding framework that leverages small and efficient draft models to reduce the latency of LLMs. In this study, we introduce GliDe and CaPE, two low-hassle modifications to vanilla speculative decoding to further improve the decoding speed of a frozen LLM. Specifically, GliDe is a modified draft model architecture that reuses the cached keys and values from the target LLM, while CaPE is a proposal expansion method that uses the draft model's confidence scores to help select additional candidate tokens for verification. Extensive experiments on different benchmarks demonstrate that our proposed GliDe draft model significantly reduces the expected decoding latency. Additional evaluation using walltime reveals that GliDe can accelerate Vicuna models up to 2.17x and further extend the improvement to 2.61x with CaPE. We will release our code, data, and the trained draft models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-03T08:44:11Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Cunxiao Du</name>
+    </author>
+    <author>
+      <name>Jing Jiang</name>
+    </author>
+    <author>
+      <name>Xu Yuanchen</name>
+    </author>
+    <author>
+      <name>Jiawei Wu</name>
+    </author>
+    <author>
+      <name>Sicheng Yu</name>
+    </author>
+    <author>
+      <name>Yongqi Li</name>
+    </author>
+    <author>
+      <name>Shenggui Li</name>
+    </author>
+    <author>
+      <name>Kai Xu</name>
+    </author>
+    <author>
+      <name>Liqiang Nie</name>
+    </author>
+    <author>
+      <name>Zhaopeng Tu</name>
+    </author>
+    <author>
+      <name>Yang You</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.01889v4</id>
+    <title>Ring Attention with Blockwise Transformers for Near-Infinite Context</title>
+    <updated>2023-11-27T06:38:47Z</updated>
+    <link href="https://arxiv.org/abs/2310.01889v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.01889v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers have emerged as the architecture of choice for many state-of-the-art AI models, showcasing exceptional performance across a wide range of AI applications. However, the memory demands imposed by Transformers limit their ability to handle long sequences, thereby posing challenges in utilizing videos, actions, and other long-form sequences and modalities in complex environments. We present a novel approach, Ring Attention with Blockwise Transformers (Ring Attention), which leverages blockwise computation of self-attention and feedforward to distribute long sequences across multiple devices while fully overlapping the communication of key-value blocks with the computation of blockwise attention. Our approach enables training and inference of sequences that are up to device count times longer than those achievable by prior memory-efficient Transformers, without resorting to approximations or incurring additional communication and computation overheads. Extensive experiments on language modeling and reinforcement learning tasks demonstrate the effectiveness of our approach in allowing millions of tokens context size and improving performance.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-03T08:44:50Z</published>
+    <arxiv:comment>Code: https://github.com/lhao499/llm_large_context</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hao Liu</name>
+    </author>
+    <author>
+      <name>Matei Zaharia</name>
+    </author>
+    <author>
+      <name>Pieter Abbeel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.01876v1</id>
+    <title>DéjàVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving</title>
+    <updated>2024-03-04T09:32:05Z</updated>
+    <link href="https://arxiv.org/abs/2403.01876v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.01876v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed LLM serving is costly and often underutilizes hardware accelerators due to three key challenges: bubbles in pipeline-parallel deployments caused by the bimodal latency of prompt and token processing, GPU memory overprovisioning, and long recovery times in case of failures. In this paper, we propose DéjàVu, a system to address all these challenges using a versatile and efficient KV cache streaming library (DéjàVuLib). Using DéjàVuLib, we propose and implement efficient prompt-token disaggregation to reduce pipeline bubbles, microbatch swapping for efficient GPU memory management, and state replication for fault-tolerance. We highlight the efficacy of these solutions on a range of large models across cloud deployments.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-04T09:32:05Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Foteini Strati</name>
+    </author>
+    <author>
+      <name>Sara Mcallister</name>
+    </author>
+    <author>
+      <name>Amar Phanishayee</name>
+    </author>
+    <author>
+      <name>Jakub Tarnawski</name>
+    </author>
+    <author>
+      <name>Ana Klimovic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.03052v4</id>
+    <title>ByteTransformer: A High-Performance Transformer Boosted for Variable-Length Inputs</title>
+    <updated>2023-02-20T01:23:52Z</updated>
+    <link href="https://arxiv.org/abs/2210.03052v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.03052v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers have become keystone models in natural language processing over the past decade. They have achieved great popularity in deep learning applications, but the increasing sizes of the parameter spaces required by transformer models generate a commensurate need to accelerate performance. Natural language processing problems are also routinely faced with variable-length sequences, as word counts commonly vary among sentences. Existing deep learning frameworks pad variable-length sequences to a maximal length, which adds significant memory and computational overhead. In this paper, we present ByteTransformer, a high-performance transformer boosted for variable-length inputs. We propose a padding-free algorithm that liberates the entire transformer from redundant computations on zero padded tokens. In addition to algorithmic-level optimization, we provide architecture-aware optimizations for transformer functional modules, especially the performance-critical algorithm Multi-Head Attention (MHA). Experimental results on an NVIDIA A100 GPU with variable-length sequence inputs validate that our fused MHA outperforms PyTorch by 6.13x. The end-to-end performance of ByteTransformer for a forward BERT transformer surpasses state-of-the-art transformer frameworks, such as PyTorch JIT, TensorFlow XLA, Tencent TurboTransformer, Microsoft DeepSpeed-Inference and NVIDIA FasterTransformer, by 87\%, 131\%, 138\%, 74\% and 55\%, respectively. We also demonstrate the general applicability of our optimization methods to other BERT-like models, including ALBERT, DistilBERT, and DeBERTa.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-06T16:57:23Z</published>
+    <arxiv:comment>Accepted at IPDPS 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yujia Zhai</name>
+    </author>
+    <author>
+      <name>Chengquan Jiang</name>
+    </author>
+    <author>
+      <name>Leyuan Wang</name>
+    </author>
+    <author>
+      <name>Xiaoying Jia</name>
+    </author>
+    <author>
+      <name>Shang Zhang</name>
+    </author>
+    <author>
+      <name>Zizhong Chen</name>
+    </author>
+    <author>
+      <name>Xin Liu</name>
+    </author>
+    <author>
+      <name>Yibo Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.06182v2</id>
+    <title>Towards MoE Deployment: Mitigating Inefficiencies in Mixture-of-Expert (MoE) Inference</title>
+    <updated>2023-06-18T01:33:19Z</updated>
+    <link href="https://arxiv.org/abs/2303.06182v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.06182v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mixture-of-Experts (MoE) models have gained popularity in achieving state-of-the-art performance in a wide range of tasks in computer vision and natural language processing. They effectively expand the model capacity while incurring a minimal increase in computation cost during training. However, deploying such models for inference is difficult due to their large size and complex communication pattern. In this work, we provide a characterization of two MoE workloads, namely Language Modeling (LM) and Machine Translation (MT) and identify their sources of inefficiencies at deployment. We propose three optimization techniques to mitigate sources of inefficiencies, namely (1) Dynamic gating, (2) Expert Buffering, and (3) Expert load balancing. We show that dynamic gating improves maximum throughput by 6.21-11.23$\times$ for LM, 5.75-10.98$\times$ for MT Encoder and 2.58-5.71$\times$ for MT Decoder. It also reduces memory usage by up to 1.36$\times$ for LM and up to 1.1$\times$ for MT. We further propose Expert Buffering, a new caching mechanism that only keeps hot, active experts in GPU memory while buffering the rest in CPU memory. This reduces static memory allocation by up to 1.47$\times$. We finally propose a load balancing methodology that provides additional scalability to the workload.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-10T19:30:15Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Haiyang Huang</name>
+    </author>
+    <author>
+      <name>Newsha Ardalani</name>
+    </author>
+    <author>
+      <name>Anna Sun</name>
+    </author>
+    <author>
+      <name>Liu Ke</name>
+    </author>
+    <author>
+      <name>Hsien-Hsin S. Lee</name>
+    </author>
+    <author>
+      <name>Anjali Sridhar</name>
+    </author>
+    <author>
+      <name>Shruti Bhosale</name>
+    </author>
+    <author>
+      <name>Carole-Jean Wu</name>
+    </author>
+    <author>
+      <name>Benjamin Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.16487v6</id>
+    <title>Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation</title>
+    <updated>2023-10-30T01:36:06Z</updated>
+    <link href="https://arxiv.org/abs/2203.16487v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.16487v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose Speculative Decoding (SpecDec), for the first time ever, to formally study exploiting the idea of speculative execution to accelerate autoregressive (AR) decoding. Speculative Decoding has two innovations: Spec-Drafter -- an independent model specially optimized for efficient and accurate drafting -- and Spec-Verification -- a reliable method for verifying the drafted tokens efficiently in the decoding paradigm. Experimental results on various seq2seq tasks including machine translation and abstractive summarization show our approach can achieve around $5\times$ speedup for the popular Transformer architectures with comparable generation quality to beam search decoding, refreshing the impression that the draft-then-verify paradigm introduces only $1.4\times$$\sim$$2\times$ speedup. In addition to the remarkable speedup, we also demonstrate 3 additional advantages of SpecDec, revealing its practical value for accelerating generative models in real-world applications. Our models and codes are available at https://github.com/hemingkx/SpecDec.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-30T17:27:09Z</published>
+    <arxiv:comment>$\textbf{v1-v4}$ (Early 2022): Initially announced with the name "Generalized Aggressive Decoding"; $\textbf{v5}$ (September 2022): Renamed to "Speculative Decoding" as the ICLR'23 submission (https://openreview.net/pdf?id=H-VlwsYvVi), marking $\textbf{the first time}$ "Speculative Decoding" has been publicly proposed. $\textbf{v6}$: EMNLP'23 Findings camera ready</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Heming Xia</name>
+    </author>
+    <author>
+      <name>Tao Ge</name>
+    </author>
+    <author>
+      <name>Peiyi Wang</name>
+    </author>
+    <author>
+      <name>Si-Qing Chen</name>
+    </author>
+    <author>
+      <name>Furu Wei</name>
+    </author>
+    <author>
+      <name>Zhifang Sui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.12639v3</id>
+    <title>Falcon: Faster and Parallel Inference of Large Language Models through Enhanced Semi-Autoregressive Drafting and Custom-Designed Decoding Tree</title>
+    <updated>2025-04-22T07:32:21Z</updated>
+    <link href="https://arxiv.org/abs/2412.12639v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.12639v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Striking an optimal balance between minimal drafting latency and high speculation accuracy to enhance the inference speed of Large Language Models remains a significant challenge in speculative decoding. In this paper, we introduce Falcon, an innovative semi-autoregressive speculative decoding framework fashioned to augment both the drafter's parallelism and output quality. Falcon incorporates the Coupled Sequential Glancing Distillation technique, which fortifies inter-token dependencies within the same block, leading to increased speculation accuracy. We offer a comprehensive theoretical analysis to illuminate the underlying mechanisms. Additionally, we introduce a Custom-Designed Decoding Tree, which permits the drafter to generate multiple tokens in a single forward pass and accommodates multiple forward passes as needed, thereby boosting the number of drafted tokens and significantly improving the overall acceptance rate. Comprehensive evaluations on benchmark datasets such as MT-Bench, HumanEval, and GSM8K demonstrate Falcon's superior acceleration capabilities. The framework achieves a lossless speedup ratio ranging from 2.91x to 3.51x when tested on the Vicuna and LLaMA2-Chat model series. These results outstrip existing speculative decoding methods for LLMs, including Eagle, Medusa, Lookahead, SPS, and PLD, while maintaining a compact drafter architecture equivalent to merely two Transformer layers.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-17T08:02:08Z</published>
+    <arxiv:comment>AAAI 2025 Accepted</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xiangxiang Gao</name>
+    </author>
+    <author>
+      <name>Weisheng Xie</name>
+    </author>
+    <author>
+      <name>Yiwei Xiang</name>
+    </author>
+    <author>
+      <name>Feng Ji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.09526v2</id>
+    <title>LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism</title>
+    <updated>2024-10-29T13:04:42Z</updated>
+    <link href="https://arxiv.org/abs/2404.09526v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.09526v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The context window of large language models (LLMs) is rapidly increasing, leading to a huge variance in resource usage between different requests as well as between different phases of the same request. Restricted by static parallelism strategies, existing LLM serving systems cannot efficiently utilize the underlying resources to serve variable-length requests in different phases. To address this problem, we propose a new parallelism paradigm, elastic sequence parallelism (ESP), to elastically adapt to the variance between different requests and phases. Based on ESP, we design and build LoongServe, an LLM serving system that (1) improves computation efficiency by elastically adjusting the degree of parallelism in real-time, (2) improves communication efficiency by reducing key-value cache migration overhead and overlapping partial decoding communication with computation, and (3) improves GPU memory efficiency by reducing key-value cache fragmentation across instances. Our evaluation under diverse real-world datasets shows that LoongServe improves the maximum throughput by up to 3.85$\times$ compared to the chunked prefill and 5.81$\times$ compared to the prefill-decoding disaggregation.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-15T07:45:04Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Bingyang Wu</name>
+    </author>
+    <author>
+      <name>Shengyu Liu</name>
+    </author>
+    <author>
+      <name>Yinmin Zhong</name>
+    </author>
+    <author>
+      <name>Peng Sun</name>
+    </author>
+    <author>
+      <name>Xuanzhe Liu</name>
+    </author>
+    <author>
+      <name>Xin Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.16710v4</id>
+    <title>LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding</title>
+    <updated>2024-10-18T04:02:31Z</updated>
+    <link href="https://arxiv.org/abs/2404.16710v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.16710v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present LayerSkip, an end-to-end solution to speed-up inference of large language models (LLMs). First, during training we apply layer dropout, with low dropout rates for earlier layers and higher dropout rates for later layers, and an early exit loss where all transformer layers share the same exit. Second, during inference, we show that this training recipe increases the accuracy of early exit at earlier layers, without adding any auxiliary layers or modules to the model. Third, we present a novel self-speculative decoding solution where we exit at early layers and verify and correct with remaining layers of the model. Our proposed self-speculative decoding approach has less memory footprint than other speculative decoding approaches and benefits from shared compute and activations of the draft and verification stages. We run experiments on different Llama model sizes on different types of training: pretraining from scratch, continual pretraining, finetuning on specific data domain, and finetuning on specific task. We implement our inference solution and show speedups of up to 2.16x on summarization for CNN/DM documents, 1.82x on coding, and 2.0x on TOPv2 semantic parsing task. We open source our code and checkpoints at https://github.com/facebookresearch/LayerSkip.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-25T16:20:23Z</published>
+    <arxiv:comment>ACL 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Mostafa Elhoushi</name>
+    </author>
+    <author>
+      <name>Akshat Shrivastava</name>
+    </author>
+    <author>
+      <name>Diana Liskovich</name>
+    </author>
+    <author>
+      <name>Basil Hosmer</name>
+    </author>
+    <author>
+      <name>Bram Wasti</name>
+    </author>
+    <author>
+      <name>Liangzhen Lai</name>
+    </author>
+    <author>
+      <name>Anas Mahmoud</name>
+    </author>
+    <author>
+      <name>Bilge Acun</name>
+    </author>
+    <author>
+      <name>Saurabh Agarwal</name>
+    </author>
+    <author>
+      <name>Ahmed Roman</name>
+    </author>
+    <author>
+      <name>Ahmed A Aly</name>
+    </author>
+    <author>
+      <name>Beidi Chen</name>
+    </author>
+    <author>
+      <name>Carole-Jean Wu</name>
+    </author>
+    <arxiv:doi>10.18653/v1/2024.acl-long.681</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.18653/v1/2024.acl-long.681" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.10637v2</id>
+    <title>Layer-Condensed KV Cache for Efficient Inference of Large Language Models</title>
+    <updated>2024-06-04T00:08:10Z</updated>
+    <link href="https://arxiv.org/abs/2405.10637v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.10637v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Huge memory consumption has been a major bottleneck for deploying high-throughput large language models in real-world applications. In addition to the large number of parameters, the key-value (KV) cache for the attention mechanism in the transformer architecture consumes a significant amount of memory, especially when the number of layers is large for deep language models. In this paper, we propose a novel method that only computes and caches the KVs of a small number of layers, thus significantly saving memory consumption and improving inference throughput. Our experiments on large language models show that our method achieves up to 26$\times$ higher throughput than standard transformers and competitive performance in language modeling and downstream tasks. In addition, our method is orthogonal to existing transformer memory-saving techniques, so it is straightforward to integrate them with our model, achieving further improvement in inference efficiency. Our code is available at https://github.com/whyNLP/LCKV.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-17T08:59:46Z</published>
+    <arxiv:comment>Accepted to ACL2024 main conference</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Haoyi Wu</name>
+    </author>
+    <author>
+      <name>Kewei Tu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.12532v2</id>
+    <title>PyramidInfer: Pyramid KV Cache Compression for High-throughput LLM Inference</title>
+    <updated>2024-06-05T09:01:24Z</updated>
+    <link href="https://arxiv.org/abs/2405.12532v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.12532v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have shown remarkable comprehension abilities but face challenges in GPU memory usage during inference, hindering their scalability for real-time applications like chatbots. To accelerate inference, we store computed keys and values (KV cache) in the GPU memory. Existing methods study the KV cache compression to reduce memory by pruning the pre-computed KV cache. However, they neglect the inter-layer dependency between layers and huge memory consumption in pre-computation. To explore these deficiencies, we find that the number of crucial keys and values that influence future generations decreases layer by layer and we can extract them by the consistency in attention weights. Based on the findings, we propose PyramidInfer, a method that compresses the KV cache by layer-wise retaining crucial context. PyramidInfer saves significant memory by computing fewer keys and values without sacrificing performance. Experimental results show PyramidInfer improves 2.2x throughput compared to Accelerate with over 54% GPU memory reduction in KV cache.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-21T06:46:37Z</published>
+    <arxiv:comment>Accepted by ACL 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Dongjie Yang</name>
+    </author>
+    <author>
+      <name>XiaoDong Han</name>
+    </author>
+    <author>
+      <name>Yan Gao</name>
+    </author>
+    <author>
+      <name>Yao Hu</name>
+    </author>
+    <author>
+      <name>Shilin Zhang</name>
+    </author>
+    <author>
+      <name>Hai Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.18038v2</id>
+    <title>POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference</title>
+    <updated>2025-02-16T18:09:25Z</updated>
+    <link href="https://arxiv.org/abs/2410.18038v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.18038v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Each request in LLM inference goes through two phases: compute-bound prefill and memory-bandwidth-bound decode. To improve GPU utilization, recent systems use hybrid batching that combines the prefill and decode phases of different requests into the same batch. This approach optimizes linear operations but remains inefficient for attention computation because existing attention kernels specialize execution independently for the prefill and decode phases.
+  In this paper, we present POD-Attention - the first GPU kernel that efficiently computes attention for hybrid batches. POD-Attention aims to maximize the utilization of both compute and memory bandwidth by carefully allocating the GPU's resources such that prefill and decode operations happen concurrently on the same multiprocessor. POD-Attention speeds up attention computation by up to $59\%$ (mean $28\%$), enabling higher throughput and lower latency LLM inference compared to the use of independently optimized prefill and decode attention kernels.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-23T17:06:56Z</published>
+    <arxiv:comment>Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS '25), March 30 - April 3, 2025, Rotterdam, Netherlands</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Aditya K Kamath</name>
+    </author>
+    <author>
+      <name>Ramya Prabhu</name>
+    </author>
+    <author>
+      <name>Jayashree Mohan</name>
+    </author>
+    <author>
+      <name>Simon Peter</name>
+    </author>
+    <author>
+      <name>Ramachandran Ramjee</name>
+    </author>
+    <author>
+      <name>Ashish Panwar</name>
+    </author>
+    <arxiv:doi>10.1145/3676641.3715996</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3676641.3715996" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.00032v1</id>
+    <title>DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale</title>
+    <updated>2022-06-30T18:01:08Z</updated>
+    <link href="https://arxiv.org/abs/2207.00032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.00032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The past several years have witnessed the success of transformer-based models, and their scale and application scenarios continue to grow aggressively. The current landscape of transformer models is increasingly diverse: the model size varies drastically with the largest being of hundred-billion parameters; the model characteristics differ due to the sparsity introduced by the Mixture-of-Experts; the target application scenarios can be latency-critical or throughput-oriented; the deployment hardware could be single- or multi-GPU systems with different types of memory and storage, etc. With such increasing diversity and the fast-evolving pace of transformer models, designing a highly performant and efficient inference system is extremely challenging. In this paper, we present DeepSpeed Inference, a comprehensive system solution for transformer model inference to address the above-mentioned challenges. DeepSpeed Inference consists of (1) a multi-GPU inference solution to minimize latency while maximizing the throughput of both dense and sparse transformer models when they fit in aggregate GPU memory, and (2) a heterogeneous inference solution that leverages CPU and NVMe memory in addition to the GPU memory and compute to enable high inference throughput with large models which do not fit in aggregate GPU memory. DeepSpeed Inference reduces latency by up to 7.3X over the state-of-the-art for latency-oriented scenarios and increases throughput by over 1.5x for throughput-oriented scenarios. Moreover, it enables trillion parameter scale inference under real-time latency constraints by leveraging hundreds of GPUs, an unprecedented scale for inference. It can inference 25x larger models than with GPU-only solutions, while delivering a high throughput of 84 TFLOPS (over $50\%$ of A6000 peak).</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-30T18:01:08Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Reza Yazdani Aminabadi</name>
+    </author>
+    <author>
+      <name>Samyam Rajbhandari</name>
+    </author>
+    <author>
+      <name>Minjia Zhang</name>
+    </author>
+    <author>
+      <name>Ammar Ahmad Awan</name>
+    </author>
+    <author>
+      <name>Cheng Li</name>
+    </author>
+    <author>
+      <name>Du Li</name>
+    </author>
+    <author>
+      <name>Elton Zheng</name>
+    </author>
+    <author>
+      <name>Jeff Rasley</name>
+    </author>
+    <author>
+      <name>Shaden Smith</name>
+    </author>
+    <author>
+      <name>Olatunji Ruwase</name>
+    </author>
+    <author>
+      <name>Yuxiong He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.09431v1</id>
+    <title>Striped Attention: Faster Ring Attention for Causal Transformers</title>
+    <updated>2023-11-15T23:01:02Z</updated>
+    <link href="https://arxiv.org/abs/2311.09431v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.09431v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To help address the growing demand for ever-longer sequence lengths in transformer models, Liu et al. recently proposed Ring Attention, an exact attention algorithm capable of overcoming per-device memory bottle- necks by distributing self-attention across multiple devices. In this paper, we study the performance characteristics of Ring Attention in the important special case of causal transformer models, and identify a key workload imbal- ance due to triangular structure of causal attention computations. We propose a simple extension to Ring Attention, which we call Striped Attention to fix this imbalance. Instead of devices having contiguous subsequences, each device has a subset of tokens distributed uniformly throughout the sequence, which we demonstrate leads to more even workloads. In experiments running Striped Attention on A100 GPUs and TPUv4s, we are able to achieve up to 1.45x end-to-end throughput improvements over the original Ring Attention algorithm on causal transformer training at a sequence length of 256k. Furthermore, on 16 TPUv4 chips, we were able to achieve 1.65x speedups at sequence lengths of 786k. We release the code for our experiments as open source</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-15T23:01:02Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>William Brandon</name>
+    </author>
+    <author>
+      <name>Aniruddha Nrusimha</name>
+    </author>
+    <author>
+      <name>Kevin Qian</name>
+    </author>
+    <author>
+      <name>Zachary Ankner</name>
+    </author>
+    <author>
+      <name>Tian Jin</name>
+    </author>
+    <author>
+      <name>Zhiye Song</name>
+    </author>
+    <author>
+      <name>Jonathan Ragan-Kelley</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.11181v1</id>
+    <title>Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads</title>
+    <updated>2024-01-20T09:43:36Z</updated>
+    <link href="https://arxiv.org/abs/2401.11181v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.11181v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based large language model (LLM) inference serving is now the backbone of many cloud services. LLM inference consists of a prefill phase and a decode phase. However, existing LLM deployment practices often overlook the distinct characteristics of these phases, leading to significant interference. To mitigate interference, our insight is to carefully schedule and group inference requests based on their characteristics. We realize this idea in TetriInfer through three pillars. First, it partitions prompts into fixed-size chunks so that the accelerator always runs close to its computationsaturated limit. Second, it disaggregates prefill and decode instances so each can run independently. Finally, it uses a smart two-level scheduling algorithm augmented with predicted resource usage to avoid decode scheduling hotspots. Results show that TetriInfer improves time-to-first-token (TTFT), job completion time (JCT), and inference efficiency in turns of performance per dollar by a large margin, e.g., it uses 38% less resources all the while lowering average TTFT and average JCT by 97% and 47%, respectively.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-20T09:43:36Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Cunchen Hu</name>
+    </author>
+    <author>
+      <name>Heyang Huang</name>
+    </author>
+    <author>
+      <name>Liangliang Xu</name>
+    </author>
+    <author>
+      <name>Xusheng Chen</name>
+    </author>
+    <author>
+      <name>Jiang Xu</name>
+    </author>
+    <author>
+      <name>Shuang Chen</name>
+    </author>
+    <author>
+      <name>Hao Feng</name>
+    </author>
+    <author>
+      <name>Chenxi Wang</name>
+    </author>
+    <author>
+      <name>Sa Wang</name>
+    </author>
+    <author>
+      <name>Yungang Bao</name>
+    </author>
+    <author>
+      <name>Ninghui Sun</name>
+    </author>
+    <author>
+      <name>Yizhou Shan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.09054v2</id>
+    <title>Keyformer: KV Cache Reduction through Key Tokens Selection for Efficient Generative Inference</title>
+    <updated>2024-04-06T00:22:37Z</updated>
+    <link href="https://arxiv.org/abs/2403.09054v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.09054v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformers have emerged as the underpinning architecture for Large Language Models (LLMs). In generative language models, the inference process involves two primary phases: prompt processing and token generation. Token generation, which constitutes the majority of the computational workload, primarily entails vector-matrix multiplications and interactions with the Key-Value (KV) Cache. This phase is constrained by memory bandwidth due to the overhead of transferring weights and KV cache values from the memory system to the computing units. This memory bottleneck becomes particularly pronounced in applications that require long-context and extensive text generation, both of which are increasingly crucial for LLMs.
+  This paper introduces "Keyformer", an innovative inference-time approach, to mitigate the challenges associated with KV cache size and memory bandwidth utilization. Keyformer leverages the observation that approximately 90% of the attention weight in generative inference focuses on a specific subset of tokens, referred to as "key" tokens. Keyformer retains only the key tokens in the KV cache by identifying these crucial tokens using a novel score function. This approach effectively reduces both the KV cache size and memory bandwidth usage without compromising model accuracy. We evaluate Keyformer's performance across three foundational models: GPT-J, Cerebras-GPT, and MPT, which employ various positional embedding algorithms. Our assessment encompasses a variety of tasks, with a particular emphasis on summarization and conversation tasks involving extended contexts. Keyformer's reduction of KV cache reduces inference latency by 2.1x and improves token generation throughput by 2.4x, while preserving the model's accuracy.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-14T02:42:42Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Proceedings of the 7th Annual Conference on Machine Learning and Systems (MLSys), 2024</arxiv:journal_ref>
+    <author>
+      <name>Muhammad Adnan</name>
+    </author>
+    <author>
+      <name>Akhil Arunkumar</name>
+    </author>
+    <author>
+      <name>Gaurav Jain</name>
+    </author>
+    <author>
+      <name>Prashant J. Nair</name>
+    </author>
+    <author>
+      <name>Ilya Soloveychik</name>
+    </author>
+    <author>
+      <name>Purushotham Kamath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.03115v1</id>
+    <title>Blockwise Parallel Decoding for Deep Autoregressive Models</title>
+    <updated>2018-11-07T19:09:40Z</updated>
+    <link href="https://arxiv.org/abs/1811.03115v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.03115v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep autoregressive sequence-to-sequence models have demonstrated impressive performance across a wide variety of tasks in recent years. While common architecture classes such as recurrent, convolutional, and self-attention networks make different trade-offs between the amount of computation needed per layer and the length of the critical path at training time, generation still remains an inherently sequential process. To overcome this limitation, we propose a novel blockwise parallel decoding scheme in which we make predictions for multiple time steps in parallel then back off to the longest prefix validated by a scoring model. This allows for substantial theoretical improvements in generation speed when applied to architectures that can process output sequences in parallel. We verify our approach empirically through a series of experiments using state-of-the-art self-attention models for machine translation and image super-resolution, achieving iteration reductions of up to 2x over a baseline greedy decoder with no loss in quality, or up to 7x in exchange for a slight decrease in performance. In terms of wall-clock time, our fastest models exhibit real-time speedups of up to 4x over standard greedy decoding.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-07T19:09:40Z</published>
+    <arxiv:comment>NIPS 2018</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mitchell Stern</name>
+    </author>
+    <author>
+      <name>Noam Shazeer</name>
+    </author>
+    <author>
+      <name>Jakob Uszkoreit</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.05680v4</id>
+    <title>TurboTransformers: An Efficient GPU Serving System For Transformer Models</title>
+    <updated>2021-02-20T08:54:32Z</updated>
+    <link href="https://arxiv.org/abs/2010.05680v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.05680v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The transformer is the most critical algorithm innovation of the Nature Language Processing (NLP) field in recent years. Unlike the Recurrent Neural Network (RNN) models, Transformers can process on dimensions of sequence lengths in parallel, therefore leading to better accuracy on long sequences. However, efficient deployments of them for online services in data centers equipped with GPUs are not easy. First, more computation introduced by transformer structures makes it more challenging to meet the latency and throughput constraints of serving. Second, NLP tasks take in sentences of variable length. The variability of input dimensions brings a severe problem to efficient memory management and serving optimization.
+  This paper designed a transformer serving system called TurboTransformers, which consists of a computing runtime and a serving framework to solve the above challenges. Three innovative features make it stand out from other similar works. An efficient parallel algorithm is proposed for GPU-based batch reduction operations, like Softmax and LayerNorm, major hot spots besides BLAS routines. A memory allocation algorithm, which better balances the memory footprint and allocation/free efficiency, is designed for variable-length input situations. A serving framework equipped with a new batch scheduler using dynamic programming achieves the optimal throughput on variable-length requests. The system can achieve the state-of-the-art transformer model serving performance on GPU platforms and can be seamlessly integrated into your PyTorch code with a few lines of code.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-09T07:28:38Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Jiarui Fang</name>
+    </author>
+    <author>
+      <name>Yang Yu</name>
+    </author>
+    <author>
+      <name>Chengduo Zhao</name>
+    </author>
+    <author>
+      <name>Jie Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.05254v2</id>
+    <title>You Only Cache Once: Decoder-Decoder Architectures for Language Models</title>
+    <updated>2024-05-09T14:12:45Z</updated>
+    <link href="https://arxiv.org/abs/2405.05254v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.05254v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a decoder-decoder architecture, YOCO, for large language models, which only caches key-value pairs once. It consists of two components, i.e., a cross-decoder stacked upon a self-decoder. The self-decoder efficiently encodes global key-value (KV) caches that are reused by the cross-decoder via cross-attention. The overall model behaves like a decoder-only Transformer, although YOCO only caches once. The design substantially reduces GPU memory demands, yet retains global attention capability. Additionally, the computation flow enables prefilling to early exit without changing the final output, thereby significantly speeding up the prefill stage. Experimental results demonstrate that YOCO achieves favorable performance compared to Transformer in various settings of scaling up model size and number of training tokens. We also extend YOCO to 1M context length with near-perfect needle retrieval accuracy. The profiling results show that YOCO improves inference memory, prefill latency, and throughput by orders of magnitude across context lengths and model sizes. Code is available at https://aka.ms/YOCO.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-08T17:57:39Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yutao Sun</name>
+    </author>
+    <author>
+      <name>Li Dong</name>
+    </author>
+    <author>
+      <name>Yi Zhu</name>
+    </author>
+    <author>
+      <name>Shaohan Huang</name>
+    </author>
+    <author>
+      <name>Wenhui Wang</name>
+    </author>
+    <author>
+      <name>Shuming Ma</name>
+    </author>
+    <author>
+      <name>Quanlu Zhang</name>
+    </author>
+    <author>
+      <name>Jianyong Wang</name>
+    </author>
+    <author>
+      <name>Furu Wei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15664v1</id>
+    <title>Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts</title>
+    <updated>2024-08-28T09:31:09Z</updated>
+    <link href="https://arxiv.org/abs/2408.15664v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15664v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For Mixture-of-Experts (MoE) models, an unbalanced expert load will lead to routing collapse or increased computational overhead. Existing methods commonly employ an auxiliary loss to encourage load balance, but a large auxiliary loss will introduce non-negligible interference gradients into training and thus impair the model performance. In order to control load balance while not producing undesired gradients during training, we propose Loss-Free Balancing, featured by an auxiliary-loss-free load balancing strategy. To be specific, before the top-K routing decision, Loss-Free Balancing will first apply an expert-wise bias to the routing scores of each expert. By dynamically updating the bias of each expert according to its recent load, Loss-Free Balancing can consistently maintain a balanced distribution of expert load. In addition, since Loss-Free Balancing does not produce any interference gradients, it also elevates the upper bound of model performance gained from MoE training. We validate the performance of Loss-Free Balancing on MoE models with up to 3B parameters trained on up to 200B tokens. Experimental results show that Loss-Free Balancing achieves both better performance and better load balance compared with traditional auxiliary-loss-controlled load balancing strategies.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-28T09:31:09Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lean Wang</name>
+    </author>
+    <author>
+      <name>Huazuo Gao</name>
+    </author>
+    <author>
+      <name>Chenggang Zhao</name>
+    </author>
+    <author>
+      <name>Xu Sun</name>
+    </author>
+    <author>
+      <name>Damai Dai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.18911v1</id>
+    <title>Kangaroo: Lossless Self-Speculative Decoding via Double Early Exiting</title>
+    <updated>2024-04-29T17:53:54Z</updated>
+    <link href="https://arxiv.org/abs/2404.18911v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.18911v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding has demonstrated its effectiveness in accelerating the inference of large language models while maintaining a consistent sampling distribution. However, the conventional approach of training a separate draft model to achieve a satisfactory token acceptance rate can be costly. Drawing inspiration from early exiting, we propose a novel self-speculative decoding framework \emph{Kangaroo}, which uses a fixed shallow sub-network as a self-draft model, with the remaining layers serving as the larger target model. We train a lightweight and efficient adapter module on top of the sub-network to bridge the gap between the sub-network and the full model's representation ability. It is noteworthy that the inference latency of the self-draft model may no longer be negligible compared to the large model, necessitating strategies to increase the token acceptance rate while minimizing the drafting steps of the small model. To address this challenge, we introduce an additional early exiting mechanism for generating draft tokens. Specifically, we halt the small model's subsequent prediction during the drafting phase once the confidence level for the current token falls below a certain threshold. Extensive experiments on the Spec-Bench demonstrate the effectiveness of Kangaroo. Under single-sequence verification, Kangaroo achieves speedups up to $1.68\times$ on Spec-Bench, outperforming Medusa-1 with 88.7\% fewer additional parameters (67M compared to 591M). The code for Kangaroo is available at https://github.com/Equationliu/Kangaroo.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-29T17:53:54Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Fangcheng Liu</name>
+    </author>
+    <author>
+      <name>Yehui Tang</name>
+    </author>
+    <author>
+      <name>Zhenhua Liu</name>
+    </author>
+    <author>
+      <name>Yunsheng Ni</name>
+    </author>
+    <author>
+      <name>Kai Han</name>
+    </author>
+    <author>
+      <name>Yunhe Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.19102v3</id>
+    <title>Atom: Low-bit Quantization for Efficient and Accurate LLM Serving</title>
+    <updated>2024-04-16T06:08:05Z</updated>
+    <link href="https://arxiv.org/abs/2310.19102v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.19102v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The growing demand for Large Language Models (LLMs) in applications such as content generation, intelligent chatbots, and sentiment analysis poses considerable challenges for LLM service providers. To efficiently use GPU resources and boost throughput, batching multiple requests has emerged as a popular paradigm; to further speed up batching, LLM quantization techniques reduce memory consumption and increase computing capacity. However, prevalent quantization schemes (e.g., 8-bit weight-activation quantization) cannot fully leverage the capabilities of modern GPUs, such as 4-bit integer operators, resulting in sub-optimal performance.
+  To maximize LLMs' serving throughput, we introduce Atom, a low-bit quantization method that achieves high throughput improvements with negligible accuracy loss. Atom significantly boosts serving throughput by using low-bit operators and considerably reduces memory consumption via low-bit quantization. It attains high accuracy by applying a novel mixed-precision and fine-grained quantization process. We evaluate Atom on 4-bit weight-activation quantization in the serving context. Atom improves end-to-end throughput (token/s) by up to $7.7\times$ compared to the FP16 and by $2.5\times$ compared to INT8 quantization, while maintaining the same latency target.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-29T18:33:05Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yilong Zhao</name>
+    </author>
+    <author>
+      <name>Chien-Yu Lin</name>
+    </author>
+    <author>
+      <name>Kan Zhu</name>
+    </author>
+    <author>
+      <name>Zihao Ye</name>
+    </author>
+    <author>
+      <name>Lequn Chen</name>
+    </author>
+    <author>
+      <name>Size Zheng</name>
+    </author>
+    <author>
+      <name>Luis Ceze</name>
+    </author>
+    <author>
+      <name>Arvind Krishnamurthy</name>
+    </author>
+    <author>
+      <name>Tianqi Chen</name>
+    </author>
+    <author>
+      <name>Baris Kasikci</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.12456v2</id>
+    <title>PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU</title>
+    <updated>2024-12-12T12:38:12Z</updated>
+    <link href="https://arxiv.org/abs/2312.12456v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.12456v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces PowerInfer, a high-speed Large Language Model (LLM) inference engine on a personal computer (PC) equipped with a single consumer-grade GPU. The key principle underlying the design of PowerInfer is exploiting the high locality inherent in LLM inference, characterized by a power-law distribution in neuron activation. This distribution indicates that a small subset of neurons, termed hot neurons, are consistently activated across inputs, while the majority, cold neurons, vary based on specific inputs. PowerInfer exploits such an insight to design a GPU-CPU hybrid inference engine: hot-activated neurons are preloaded onto the GPU for fast access, while cold-activated neurons are computed on the CPU, thus significantly reducing GPU memory demands and CPU-GPU data transfers. PowerInfer further integrates adaptive predictors and neuron-aware sparse operators, optimizing the efficiency of neuron activation and computational sparsity. The evaluation shows that PowerInfer significantly outperforms llama.cpp by up to 11.69x while retaining model accuracy across various LLMs (including OPT-175B) on a single NVIDIA RTX 4090 GPU. For the OPT-30B model, PowerInfer achieves performance comparable to that of a high-end server-grade A100 GPU, reaching 82% of its token generation rate on a single consumer-grade RTX 4090 GPU.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.OS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-16T02:27:00Z</published>
+    <arxiv:comment>SOSP 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yixin Song</name>
+    </author>
+    <author>
+      <name>Zeyu Mi</name>
+    </author>
+    <author>
+      <name>Haotong Xie</name>
+    </author>
+    <author>
+      <name>Haibo Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15766v3</id>
+    <title>Learning Harmonized Representations for Speculative Sampling</title>
+    <updated>2025-02-26T11:47:58Z</updated>
+    <link href="https://arxiv.org/abs/2408.15766v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15766v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative sampling is a promising approach to accelerate the decoding stage for Large Language Models (LLMs). Recent advancements that leverage target LLM's contextual information, such as hidden states and KV cache, have shown significant practical improvements. However, these approaches suffer from inconsistent context between training and decoding. We also observe another discrepancy between the training and decoding objectives in existing speculative sampling methods. In this work, we propose a solution named HArmonized Speculative Sampling (HASS) that learns harmonized representations to address these issues. HASS accelerates the decoding stage without adding inference overhead through harmonized objective distillation and harmonized context alignment. Experiments on four LLaMA models demonstrate that HASS achieves 2.81x-4.05x wall-clock time speedup ratio averaging across three datasets, surpassing EAGLE-2 by 8%-20%. The code is available at https://github.com/HArmonizedSS/HASS.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-28T12:59:12Z</published>
+    <arxiv:comment>Published as a conference paper at ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lefan Zhang</name>
+    </author>
+    <author>
+      <name>Xiaodan Wang</name>
+    </author>
+    <author>
+      <name>Yanhua Huang</name>
+    </author>
+    <author>
+      <name>Ruiwen Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.05465v2</id>
+    <title>Vidur: A Large-Scale Simulation Framework For LLM Inference</title>
+    <updated>2024-05-21T05:17:29Z</updated>
+    <link href="https://arxiv.org/abs/2405.05465v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.05465v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimizing the deployment of Large language models (LLMs) is expensive today since it requires experimentally running an application workload against an LLM implementation while exploring large configuration space formed by system knobs such as parallelization strategies, batching techniques, and scheduling policies. To address this challenge, we present Vidur - a large-scale, high-fidelity, easily-extensible simulation framework for LLM inference performance. Vidur models the performance of LLM operators using a combination of experimental profiling and predictive modeling, and evaluates the end-to-end inference performance for different workloads by estimating several metrics of interest such as latency and throughput. We validate the fidelity of Vidur on several LLMs and show that it estimates inference latency with less than 9% error across the range. Further, we present Vidur-Search, a configuration search tool that helps optimize LLM deployment. Vidur-Search uses Vidur to automatically identify the most cost-effective deployment configuration that meets application performance constraints. For example, Vidur-Search finds the best deployment configuration for LLaMA2-70B in one hour on a CPU machine, in contrast to a deployment-based exploration which would require 42K GPU hours - costing ~218K dollars. Source code for Vidur is available at https://github.com/microsoft/vidur.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-08T23:42:13Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Amey Agrawal</name>
+    </author>
+    <author>
+      <name>Nitin Kedia</name>
+    </author>
+    <author>
+      <name>Jayashree Mohan</name>
+    </author>
+    <author>
+      <name>Ashish Panwar</name>
+    </author>
+    <author>
+      <name>Nipun Kwatra</name>
+    </author>
+    <author>
+      <name>Bhargav Gulavani</name>
+    </author>
+    <author>
+      <name>Ramachandran Ramjee</name>
+    </author>
+    <author>
+      <name>Alexey Tumanov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.05099v2</id>
+    <title>Hydragen: High-Throughput LLM Inference with Shared Prefixes</title>
+    <updated>2024-05-13T08:49:44Z</updated>
+    <link href="https://arxiv.org/abs/2402.05099v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.05099v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer-based large language models (LLMs) are now deployed to hundreds of millions of users. LLM inference is commonly performed on batches of sequences that share a prefix, such as few-shot examples or a chatbot system prompt. Decoding in this large-batch setting can be bottlenecked by the attention operation, which reads large key-value (KV) caches from memory and computes inefficient matrix-vector products for every sequence in the batch. In this work, we introduce Hydragen, a hardware-aware exact implementation of attention with shared prefixes. Hydragen computes attention over the shared prefix and unique suffixes separately. This decomposition enables efficient prefix attention by batching queries together across sequences, reducing redundant memory reads and enabling the use of hardware-friendly matrix multiplications. Our method can improve end-to-end CodeLlama-13b throughput by up to 32x against competitive baselines, with speedup growing with the batch size and shared prefix length. Hydragen also enables the use of very long shared contexts: with a large batch size, increasing the prefix length from 1K to 16K tokens decreases Hydragen throughput by less than 15%, while the throughput of baselines drops by over 90%. Hydragen generalizes beyond simple prefix-suffix decomposition and can be applied to tree-based prompt sharing patterns, allowing us to further reduce inference time on competitive programming problems by 55%.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-07T18:53:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jordan Juravsky</name>
+    </author>
+    <author>
+      <name>Bradley Brown</name>
+    </author>
+    <author>
+      <name>Ryan Ehrlich</name>
+    </author>
+    <author>
+      <name>Daniel Y. Fu</name>
+    </author>
+    <author>
+      <name>Christopher Ré</name>
+    </author>
+    <author>
+      <name>Azalia Mirhoseini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.09297v3</id>
+    <title>MLKV: Multi-Layer Key-Value Heads for Memory Efficient Transformer Decoding</title>
+    <updated>2024-10-15T08:45:18Z</updated>
+    <link href="https://arxiv.org/abs/2406.09297v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.09297v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Auto-regressive inference of transformers benefit greatly from Key-Value (KV) caching, but can lead to major memory bottlenecks as model size, batch size, and sequence length grow at scale. We introduce Multi-Layer Key-Value (MLKV) sharing, a novel approach extending KV sharing across transformer layers to reduce memory usage beyond what was possible with Multi-Query Attention (MQA) and Grouped-Query Attention (GQA). Evaluations on various NLP benchmarks and inference metrics using uptrained Pythia-160M variants demonstrate that MLKV significantly reduces memory usage with minimal performance loss, reducing KV cache size down to a factor of 6x compared to MQA. These results highlight MLKV's potential for efficient deployment of transformer models at scale. We provide code at https://github.com/zaydzuhri/pythia-mlkv</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-13T16:33:44Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Zayd Muhammad Kawakibi Zuhri</name>
+    </author>
+    <author>
+      <name>Muhammad Farid Adilazuarda</name>
+    </author>
+    <author>
+      <name>Ayu Purwarianti</name>
+    </author>
+    <author>
+      <name>Alham Fikri Aji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.05527v4</id>
+    <title>GEAR: An Efficient KV Cache Compression Recipe for Near-Lossless Generative Inference of LLM</title>
+    <updated>2024-09-30T22:44:58Z</updated>
+    <link href="https://arxiv.org/abs/2403.05527v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.05527v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Key-value (KV) caching has become the de-facto to accelerate generation speed for large language models (LLMs) inference. However, the growing cache demand with increasing sequence length has transformed LLM inference to be a memory bound problem, significantly constraining the system throughput. Existing methods rely on dropping unimportant tokens or quantizing all entries uniformly. Such methods, however, often incur high approximation errors to represent the compressed matrices. The autoregressive decoding process further compounds the error of each step, resulting in critical deviation in model generation and deterioration of performance. To tackle this challenge, we propose GEAR, an efficient KV cache compression framework that achieves near-lossless high-ratio compression. GEAR first applies quantization to majority of entries of similar magnitudes to ultra-low precision. It then employs a low rank matrix to approximate the quantization error, and a sparse matrix to remedy individual errors from outlier entries. By adeptly integrating three techniques, GEAR is able to fully exploit their synergistic potentials. Our experiments demonstrate that compared to alternatives, GEAR achieves near-lossless 4-bit KV cache compression with up to 2.38x throughput improvement, while reducing peak-memory size up to 2.29x. Our code is publicly available at https://github.com/HaoKang-Timmy/GEAR.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-08T18:48:30Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hao Kang</name>
+    </author>
+    <author>
+      <name>Qingru Zhang</name>
+    </author>
+    <author>
+      <name>Souvik Kundu</name>
+    </author>
+    <author>
+      <name>Geonhwa Jeong</name>
+    </author>
+    <author>
+      <name>Zaoxing Liu</name>
+    </author>
+    <author>
+      <name>Tushar Krishna</name>
+    </author>
+    <author>
+      <name>Tuo Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.04934v2</id>
+    <title>Prompt Cache: Modular Attention Reuse for Low-Latency Inference</title>
+    <updated>2024-04-25T15:45:19Z</updated>
+    <link href="https://arxiv.org/abs/2311.04934v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.04934v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present Prompt Cache, an approach for accelerating inference for large language models (LLM) by reusing attention states across different LLM prompts. Many input prompts have overlapping text segments, such as system messages, prompt templates, and documents provided for context. Our key insight is that by precomputing and storing the attention states of these frequently occurring text segments on the inference server, we can efficiently reuse them when these segments appear in user prompts. Prompt Cache employs a schema to explicitly define such reusable text segments, called prompt modules. The schema ensures positional accuracy during attention state reuse and provides users with an interface to access cached states in their prompt. Using a prototype implementation, we evaluate Prompt Cache across several LLMs. We show that Prompt Cache significantly reduce latency in time-to-first-token, especially for longer prompts such as document-based question answering and recommendations. The improvements range from 8x for GPU-based inference to 60x for CPU-based inference, all while maintaining output accuracy and without the need for model parameter modifications.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-07T18:17:05Z</published>
+    <arxiv:comment>To appear at MLSys 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>In Gim</name>
+    </author>
+    <author>
+      <name>Guojun Chen</name>
+    </author>
+    <author>
+      <name>Seung-seob Lee</name>
+    </author>
+    <author>
+      <name>Nikhil Sarda</name>
+    </author>
+    <author>
+      <name>Anurag Khandelwal</name>
+    </author>
+    <author>
+      <name>Lin Zhong</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/yHfGLXjh379wmZptwl4OsiYQoj8</id>
+  <title>arXiv Query: search_query=(ti:"speculative decoding" AND (ti:inference OR ti:serving OR ti:speculative) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:24Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:%22speculative+decoding%22+AND+(ti:inference+OR+(ti:serving+OR+ti:speculative)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>537</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2503.05330v1</id>
+    <title>Speculative Decoding for Multi-Sample Inference</title>
+    <updated>2025-03-07T11:15:36Z</updated>
+    <link href="https://arxiv.org/abs/2503.05330v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.05330v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a novel speculative decoding method tailored for multi-sample reasoning scenarios, such as self-consistency and Best-of-N sampling. Our method exploits the intrinsic consensus of parallel generation paths to synthesize high-quality draft tokens without requiring auxiliary models or external databases. By dynamically analyzing structural patterns across parallel reasoning paths through a probabilistic aggregation mechanism, it identifies consensus token sequences that align with the decoding distribution. Evaluations on mathematical reasoning benchmarks demonstrate a substantial improvement in draft acceptance rates over baselines, while reducing the latency in draft token construction. This work establishes a paradigm shift for efficient multi-sample inference, enabling seamless integration of speculative decoding with sampling-based reasoning techniques.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-07T11:15:36Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yiwei Li</name>
+    </author>
+    <author>
+      <name>Jiayi Shi</name>
+    </author>
+    <author>
+      <name>Shaoxiong Feng</name>
+    </author>
+    <author>
+      <name>Peiwen Yuan</name>
+    </author>
+    <author>
+      <name>Xinglin Wang</name>
+    </author>
+    <author>
+      <name>Yueqi Zhang</name>
+    </author>
+    <author>
+      <name>Ji Zhang</name>
+    </author>
+    <author>
+      <name>Chuyi Tan</name>
+    </author>
+    <author>
+      <name>Boyuan Pan</name>
+    </author>
+    <author>
+      <name>Yao Hu</name>
+    </author>
+    <author>
+      <name>Kan Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.03251v3</id>
+    <title>Speculative Speculative Decoding</title>
+    <updated>2026-05-04T21:06:36Z</updated>
+    <link href="https://arxiv.org/abs/2603.03251v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.03251v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autoregressive decoding is bottlenecked by its sequential nature. Speculative decoding has become a standard way to accelerate inference by using a fast draft model to predict upcoming tokens from a slower target model, and then verifying them in parallel with a single target model forward pass. However, speculative decoding itself relies on a sequential dependence between speculation and verification. We introduce speculative speculative decoding (SSD) to parallelize these operations. While a verification is ongoing, the draft model predicts likely verification outcomes and prepares speculations pre-emptively for them. If the actual verification outcome is then in the predicted set, a speculation can be returned immediately, eliminating drafting overhead entirely. We identify three key challenges presented by speculative speculative decoding, and suggest principled methods to solve each. The result is Saguaro, an optimized SSD algorithm. Our implementation is on average 30% faster than optimized speculative decoding baselines and up to 5x faster than autoregressive decoding with open source inference engines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-03T18:41:32Z</published>
+    <arxiv:comment>ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tanishq Kumar</name>
+    </author>
+    <author>
+      <name>Tri Dao</name>
+    </author>
+    <author>
+      <name>Avner May</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.19705v2</id>
+    <title>Fast Inference via Hierarchical Speculative Decoding</title>
+    <updated>2025-10-23T14:15:48Z</updated>
+    <link href="https://arxiv.org/abs/2510.19705v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.19705v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer language models generate text autoregressively, making inference latency proportional to the number of tokens generated. Speculative decoding reduces this latency without sacrificing output quality, by leveraging a small draft model to propose tokens that the larger target model verifies in parallel. In practice, however, there may exist a set of potential draft models- ranging from faster but less inaccurate, to slower yet more reliable. We introduce Hierarchical Speculative Decoding (HSD), an algorithm that stacks these draft models into a hierarchy, where each model proposes tokens, and the next larger model verifies them in a single forward pass, until finally the target model verifies tokens. We derive an expression for the expected latency of any such hierarchy and show that selecting the latency-optimal hierarchy can be done in polynomial time. Empirically, HSD gives up to 1.2x speed-up over the best single-draft baseline, demonstrating the practicality of our algorithm in reducing generation latency beyond previous techniques.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-22T15:56:19Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Clara Mohri</name>
+    </author>
+    <author>
+      <name>Haim Kaplan</name>
+    </author>
+    <author>
+      <name>Tal Schuster</name>
+    </author>
+    <author>
+      <name>Yishay Mansour</name>
+    </author>
+    <author>
+      <name>Amir Globerson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.33184v1</id>
+    <title>Resource-Efficient Speculative Decoding for Long-Context LLM Serving</title>
+    <updated>2026-09-27T04:01:42Z</updated>
+    <link href="https://arxiv.org/abs/2609.33184v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.33184v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding reduces sequential Target model calls by verifying multiple tokens from the Draft model in parallel. Yet KV Cache growth limits long-context serving under constrained GPU memory. Offloading KV to CPU memory relieves this pressure. However, existing offloading schemes restore the full KV history before attention and fail to fully exploit the benefits of KV sharing across queries within a verification round. Existing parallel speculative decoding methods also overlook idle GPU compute capacity while memory-bandwidth-bound Target verification waits for historical KV. We present SpecStream, a speculative decoding system that begins verification without waiting for the full KV history to be restored and exploits compute bubbles during KV transfers for concurrent drafting on the same GPUs. It offloads only Target-committed history, keeping candidate rollback local to the GPUs. Each streamed KV chunk serves all queries in the round, with online softmax preserving full attention. Target-priority scheduling controls Draft concurrent execution under resource limits to constrain interference with Target verification. Experiments show that SpecStream maintains task quality close to SGLang speculative decoding while supporting more concurrent requests under limited GPU memory. Across different datasets, it achieves average throughput speedups of 1.41$\times$ and 1.32$\times$ over the offloading baseline for Qwen3 and InternLM2.5, respectively. Compared with parallel speculative decoding on separate Target and Draft GPUs, SpecStream improves output throughput per GPU by an average of 55.4%.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-27T04:01:42Z</published>
+    <arxiv:comment>14 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Fei Li</name>
+    </author>
+    <author>
+      <name>Song Liu</name>
+    </author>
+    <author>
+      <name>Shiqiang Nie</name>
+    </author>
+    <author>
+      <name>Jinyu Wang</name>
+    </author>
+    <author>
+      <name>Weiguo Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.07177v4</id>
+    <title>Online Speculative Decoding</title>
+    <updated>2024-06-10T01:36:31Z</updated>
+    <link href="https://arxiv.org/abs/2310.07177v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.07177v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding is a pivotal technique to accelerate the inference of large language models (LLMs) by employing a smaller draft model to predict the target model's outputs. However, its efficacy can be limited due to the low predictive accuracy of the draft model, particularly when faced with diverse text inputs and a significant capability gap between the draft and target models. We introduce online speculative decoding to address this challenge. The main idea is to continuously update the (multiple) draft model(s) on observed user query data. Adapting to query distribution mitigates the shifts between the training distribution of the draft model and the query distribution, enabling the draft model to more accurately predict the target model's outputs. We develop a prototype of online speculative decoding based on knowledge distillation and evaluate it using both synthetic and real query data. The results show a substantial increase in the token acceptance rate by 0.1 to 0.65, bringing 1.42x to 2.17x latency reduction. Our code is available at https://github.com/LiuXiaoxuanPKU/OSD.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-11T04:03:42Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xiaoxuan Liu</name>
+    </author>
+    <author>
+      <name>Lanxiang Hu</name>
+    </author>
+    <author>
+      <name>Peter Bailis</name>
+    </author>
+    <author>
+      <name>Alvin Cheung</name>
+    </author>
+    <author>
+      <name>Zhijie Deng</name>
+    </author>
+    <author>
+      <name>Ion Stoica</name>
+    </author>
+    <author>
+      <name>Hao Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.04623v1</id>
+    <title>Accelerating LLM Inference with Staged Speculative Decoding</title>
+    <updated>2023-08-08T23:29:55Z</updated>
+    <link href="https://arxiv.org/abs/2308.04623v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.04623v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances with large language models (LLM) illustrate their diverse capabilities. We propose a novel algorithm, staged speculative decoding, to accelerate LLM inference in small-batch, on-device scenarios. We address the low arithmetic intensity of small-batch inference by improving upon previous work in speculative decoding. First, we restructure the speculative batch as a tree, which reduces generation costs and increases the expected tokens per batch. Second, we add a second stage of speculative decoding. Taken together, we reduce single-batch decoding latency by 3.16x with a 762M parameter GPT-2-L model while perfectly preserving output quality.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-08T23:29:55Z</published>
+    <arxiv:comment>Published at ES-FOMO at ICML 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Benjamin Spector</name>
+    </author>
+    <author>
+      <name>Chris Re</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.01528v4</id>
+    <title>Decoding Speculative Decoding</title>
+    <updated>2025-02-05T03:17:28Z</updated>
+    <link href="https://arxiv.org/abs/2402.01528v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.01528v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative Decoding is a widely used technique to speed up inference for Large Language Models (LLMs) without sacrificing quality. When performing inference, speculative decoding uses a smaller draft model to generate speculative tokens and then uses the target LLM to verify those draft tokens. The speedup provided by speculative decoding heavily depends on the choice of the draft model. In this work, we perform a detailed study comprising over 350 experiments with LLaMA-65B and OPT-66B using speculative decoding and delineate the factors that affect the performance gain provided by speculative decoding. Our experiments indicate that the performance of speculative decoding depends heavily on the latency of the draft model, and the draft model's capability in language modeling does not correlate strongly with its performance in speculative decoding. Based on these insights we explore a new design space for draft models and design hardware-efficient draft models for speculative decoding. Our newly designed draft model can provide 111% higher throughput than existing draft models and our approach generalizes further to all LLaMA models (1/2/3.1) and supervised fine-tuned models.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-02T16:15:24Z</published>
+    <arxiv:comment>Proceedings of the 2025 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Minghao Yan</name>
+    </author>
+    <author>
+      <name>Saurabh Agarwal</name>
+    </author>
+    <author>
+      <name>Shivaram Venkataraman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.03447v3</id>
+    <title>Approximate Speculative Decoding</title>
+    <updated>2026-08-30T16:55:25Z</updated>
+    <link href="https://arxiv.org/abs/2608.03447v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.03447v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token that differs from the target argmax, discarding the remaining target-scored suffix. Although accepting such a mismatch changes the decoding trajectory, it can make a contiguous suffix reusable when its tokens remain target-greedy under the realized prefix. In this paper, we introduce \textbf{Approximate Speculative Decoding (ASD)}, a training-free verifier that replaces binary first-mismatch truncation with budgeted longest-prefix selection. ASD accepts selected mismatches subject to a local target-logit regret gate, a per-block exception cap, and a persistent request-level regret budget, then reuses the contiguous target-greedy suffix without additional approximate decisions or target-model forward passes. ASD requires neither a new draft model nor fine-tuning, and exactly reduces to standard greedy verification when the budget is zero. Experiments show that ASD improves fixed-workload throughput by $3.05\%$--$15.26\%$ over matched strict verification and averages a $7.78\%$ gain across seven Qwen3-14B + DSpark-14B tasks. On DeepSeek-V4-Flash (284B) with DSpark it also raises verifier-side acceptance by roughly $10\%$--$16\%$ on GSM8K and MATH-500 in an FP4-to-FP8 compatibility setting. The source code is publicly available at: https://github.com/Kissmetothemoon/ASD</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-04T10:45:24Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yuannuo Feng</name>
+    </author>
+    <author>
+      <name>Zegang Peng</name>
+    </author>
+    <author>
+      <name>Yuxin Xie</name>
+    </author>
+    <author>
+      <name>Yubing Ye</name>
+    </author>
+    <author>
+      <name>Yizhe Chen</name>
+    </author>
+    <author>
+      <name>Wenshuai Yao</name>
+    </author>
+    <author>
+      <name>Wenyong Zhou</name>
+    </author>
+    <author>
+      <name>Wang Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.15051v1</id>
+    <title>An Interpretable Latency Model for Speculative Decoding in LLM Serving</title>
+    <updated>2026-05-14T16:45:28Z</updated>
+    <link href="https://arxiv.org/abs/2605.15051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.15051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Speculative decoding (SD) accelerates large language model (LLM) inference by using a smaller draft model to propose multiple tokens that are verified by a larger target model in parallel. While prior work demonstrates substantial speedups in isolated or fixed-batch settings, the behavior of SD in production serving systems remains poorly understood: request load varies over time, and effective batch size emerges from the serving system rather than being directly controlled or observed. In this work, we develop a simple and interpretable latency model for SD in LLM serving. We infer effective batch size from request rate using Little's Law and decompose per-request demand into load-independent and load-dependent components for prefill, drafting, and verification. We validate our model using extensive measurements from vLLM across verifier and drafter model sizes, prefill and decode lengths, request rates, draft lengths, and acceptance probabilities. The model accurately describes observed latency, explains why speedups often diminish as server load increases, and characterizes how draft length, acceptance rate, and verifier-drafter size shape latency across serving conditions, with implications for configuring SD in deployed systems. We further show how the framework extends to mixture of experts models, where sparse expert activation changes the effective service costs across load regimes. Together, our results provide a structured framework for understanding SD in real LLM serving systems.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-14T16:45:28Z</published>
+    <arxiv:comment>10 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Linghao Kong</name>
+    </author>
+    <author>
+      <name>Megan Flynn</name>
+    </author>
+    <author>
+      <name>Michael Peng</name>
+    </author>
+    <author>
+      <name>Nir Shavit</name>
+    </author>
+    <author>
+      <name>Mark Kurtz</name>
+    </author>
+    <author>
+      <name>Alexandre Marques</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2211.17192v2</id>
+    <title>Fast Inference from Transformers via Speculative Decoding</title>
+    <updated>2023-05-18T20:28:20Z</updated>
+    <link href="https://arxiv.org/abs/2211.17192v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2211.17192v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs, by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-11-30T17:33:28Z</published>
+    <arxiv:comment>ICML 2023 Oral</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yaniv Leviathan</name>
+    </author>
+    <author>
+      <name>Matan Kalman</name>
+    </author>
+    <author>
+      <name>Yossi Matias</name>
+    </author>
+  </entry>
+</feed>

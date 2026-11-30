@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/+Hmod+j1HJktINiewqYJpbHRyWc</id>
+  <title>arXiv Query: search_query=(ti:disaggregated AND (ti:"LLM serving" OR ti:"prefill" OR ti:"KV cache") ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:disaggregated+AND+(ti:%22LLM+serving%22+OR+(ti:%22prefill%22+OR+ti:%22KV+cache%22)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>67</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.08635v1</id>
+    <title>SpectrumKV: Per-Token Mixed-Precision KV Cache Transfer for Prefill-Decode Disaggregated LLM Serving</title>
+    <updated>2026-06-07T13:57:05Z</updated>
+    <link href="https://arxiv.org/abs/2606.08635v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.08635v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prefill-decode (PD) disaggregation decouples prompt processing from token generation, but it also turns the key-value (KV) cache into a network payload. Existing PD-side KV reduction methods are mostly binary: selected tokens are transmitted at full precision and the rest are not transmitted. This paper argues that binary selection leaves a useful design space unused. SpectrumKV assigns a precision level to each token instead: attention sinks and other high-importance tokens are protected at FP16, medium-importance tokens are sent at INT8, and low-importance tokens are sent at INT4 when the model can tolerate it. The main practical complication is that INT4 tolerance is model-dependent. Qwen2.5-7B catastrophically fails under INT4 KV quantization, while Mistral-7B and Gemma-2-9B remain stable. SpectrumKV therefore runs a lightweight deployment-time probe: three aggressive NIAH trials under a 3-tier policy. Models that pass use FP16+INT8+INT4; models that fail fall back to FP16+INT8. Across Qwen2.5-7B-Instruct, Mistral-7B-Instruct-v0.3, and Gemma-2-9B-it, SpectrumKV improves quality at the same transfer budget. At a 50% normalized KV budget on WikiText-2, SpectrumKV changes perplexity by +1.97%,-0.06%, and-0.44%, respectively, compared with PDTrim's +25.85%, +22.07%, and +35.63%. On NIAH retrieval at 4096 tokens, the adaptive policy reaches 52.6% on Qwen at the aggressive b=0.3 budget versus 26.3% for PDTrim, and reaches 100% by b=0.5; Mistral and Gemma preserve retrieval under the 3-tier policy. End-to-end GPU timing of the transfer path shows 50-62% TTFT reductions at b=0.5. These results suggest that PD KV transfer should be treated as a precision-allocation problem, not only as token pruning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-07T13:57:05Z</published>
+    <arxiv:comment>28 pages,13 figures,8 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yang Pengju</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.18444v2</id>
+    <title>An Optical KV Cache Network for Disaggregated LLM Serving</title>
+    <updated>2026-10-18T15:22:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.18444v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.18444v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In disaggregated LLM serving, each request's KV cache moves from a prefill GPU to a decode GPU before the response begins, and a coding-agent turn often moves the KV cache of its whole long context. Behind an oversubscribed packet fabric, this transfer adds to the time to first token (TTFT). An optical circuit switch (OCS) can give every transfer a full-rate circuit for less than an oversubscribed packet fabric costs, but a mechanical OCS needs tens of milliseconds to reconfigure. We hide this delay inside the prefill. A reservation scheduler commits each circuit while the prefill is still computing, so the circuit is ready when the KV cache is, and each GPU reaches the OCS through its own wavelength-multiplexed (WDM) optics on one fiber pair. In simulations of GPU clusters on real serving traces with prefill times measured on H100 GPUs, this optical KV cache network matches 400G packet fabrics with adaptive routing at 0.55 to 0.78 times the cost of a 2:1 fabric and tolerates the 50 ms reconfiguration delay of a 384-port mechanical OCS.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T14:16:48Z</published>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Seongwon Yoon</name>
+    </author>
+    <author>
+      <name>Shimeng Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.02281v1</id>
+    <title>Trinity: Disaggregating Vector Search from Prefill-Decode Disaggregation in LLM Serving</title>
+    <updated>2025-12-01T23:53:42Z</updated>
+    <link href="https://arxiv.org/abs/2512.02281v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.02281v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prefill and decode (PD) disaggregation separates prompt prefill and token-by-token decode stages into distinct GPU pools and has become the dominant architecture for large-scale LLM serving in industry. Also, retrieval tasks via vector search remains entangled with the model inference process, like heterogeneous RAG requests and prompt answer caches, inflating tail latency. We are motivated to investigate how vector search should be orchestrated along with PD disaggregation with a dedicated deployment architecture without violating SLOs in various retrieval workloads. We present Trinity, a practical framework that consolidates all retrieval into a single, shared vector-search GPU pool and make it work with PD disaggregated LLM serving in match. Trinity introduces (1) a novel architecture for deploying GPU-based vector search service in PD disaggregation. (2) Continuous batching for vector search that make full used of GPUs under heterogeneous queries; (3) Stage-aware scheduling that preempts vector search requests between both decode and prefill tasks.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-01T23:53:42Z</published>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Yi Liu</name>
+    </author>
+    <author>
+      <name>Chen Qian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.13734v1</id>
+    <title>KVServe: Service-Aware KV Cache Compression for Communication-Efficient Disaggregated LLM Serving</title>
+    <updated>2026-05-13T16:12:33Z</updated>
+    <link href="https://arxiv.org/abs/2605.13734v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.13734v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLMs are widely adopted in production, pushing inference systems to their limits. Disaggregated LLM serving (e.g., PD separation and KV state disaggregation) improves scalability and cost efficiency, but it also turns KV into an explicit payload crossing network and storage boundaries, making KV a dominant end-to-end bottleneck. Existing KV compression are typically static runtime configurations, despite production service context varies over time in workload mix, bandwidth, and SLO/quality budgets. As a result, a fixed choice can be suboptimal or even increase latency. We present \emph{KVServe}, the first service-aware and adaptive KV communication compression framework for disaggregated LLM serving: KVServe (1) unifies KV compression into a modular strategy space with new components and cross-method recomposition; (2) introduces Bayesian Profiling Engine that efficiently searches this space and distills a 3D Pareto candidate set, reducing $50\times$ offline search overhead; and (3) deploys a Service-Aware Online Controller that combines an analytical latency model with a lightweight bandit to select profiles under constraints and correct offline-to-online mismatch. Integrated into vLLM and evaluated across datasets, models, GPUs and networks, KVServe achieves up to $9.13\times$ JCT speedup in PD-separated serving and up to $32.8\times$ TTFT reduction in KV-disaggregated serving.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-13T16:12:33Z</published>
+    <arxiv:comment>Accepted by SIGCOMM 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zedong Liu</name>
+    </author>
+    <author>
+      <name>Xinyang Ma</name>
+    </author>
+    <author>
+      <name>Dejun Luo</name>
+    </author>
+    <author>
+      <name>Hairui Zhao</name>
+    </author>
+    <author>
+      <name>Bing Lu</name>
+    </author>
+    <author>
+      <name>Wenjing Huang</name>
+    </author>
+    <author>
+      <name>Yida Gu</name>
+    </author>
+    <author>
+      <name>Xingchen Liu</name>
+    </author>
+    <author>
+      <name>Zheng Wei</name>
+    </author>
+    <author>
+      <name>Jinyang Liu</name>
+    </author>
+    <author>
+      <name>Dingwen Tao</name>
+    </author>
+    <author>
+      <name>Guangming Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.11920v1</id>
+    <title>CXL-SpecKV: A Disaggregated FPGA Speculative KV-Cache for Datacenter LLM Serving</title>
+    <updated>2025-12-11T15:40:36Z</updated>
+    <link href="https://arxiv.org/abs/2512.11920v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.11920v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have revolutionized natural language processing tasks, but their deployment in datacenter environments faces significant challenges due to the massive memory requirements of key-value (KV) caches. During the autoregressive decoding process, KV caches consume substantial GPU memory, limiting batch sizes and overall system throughput. To address these challenges, we propose \textbf{CXL-SpecKV}, a novel disaggregated KV-cache architecture that leverages Compute Express Link (CXL) interconnects and FPGA accelerators to enable efficient speculative execution and memory disaggregation. Our approach introduces three key innovations: (i) a CXL-based memory disaggregation framework that offloads KV-caches to remote FPGA memory with low latency, (ii) a speculative KV-cache prefetching mechanism that predicts and preloads future tokens' cache entries, and (iii) an FPGA-accelerated KV-cache compression and decompression engine that reduces memory bandwidth requirements by up to 4$\times$. When evaluated on state-of-the-art LLM models, CXL-SpecKV achieves up to 3.2$\times$ higher throughput compared to GPU-only baselines, while reducing memory costs by 2.8$\times$ and maintaining accuracy. Our system demonstrates that intelligent memory disaggregation combined with speculative execution can effectively address the memory wall challenge in large-scale LLM serving. Our code implementation has been open-sourced at https://github.com/FastLM/CXL-SpecKV.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-11T15:40:36Z</published>
+    <arxiv:comment>Accepted to FPGA'26 Oral</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Dong Liu</name>
+    </author>
+    <author>
+      <name>Yanxuan Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.18194v1</id>
+    <title>TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack-Scale</title>
+    <updated>2025-12-20T03:42:19Z</updated>
+    <link href="https://arxiv.org/abs/2512.18194v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.18194v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Disaggregated LLM serving improves resource efficiency by separating the compute-intensive prefill phase from the latency-critical decode phase. However, this architecture introduces a fundamental bottleneck: key/value (KV) tensors generated during prefill must be transferred to decode workers, and existing systems rely on RDMA-based network paths for this exchange. As model sizes and context lengths increase, KV transfer dominates both time-to-first-token (TTFT) and peak throughput, and remains highly sensitive to network contention even when prefix reuse is high. This paper presents TraCT, a rack-scale LLM serving system that uses CXL shared memory as both a KV-transfer substrate and a rack-wide prefix-aware KV cache. TraCT enables GPUs to write and read KV blocks directly through CXL load/store and DMA operations, eliminating the NIC hop that constrains existing disaggregated pipelines. However, to realize this design, multiple new challenges such as synchronization, consistency, and data management on non-coherent CXL memory need to be addressed. TraCT proposes various software solutions such as the two-tier inter-node synchronization mechanism to address these challenges. We implement TraCT on the Dynamo LLM inference framework and show that, across static and synthetic workloads, TraCT reduces average TTFT by up to 9.8x, lowers P99 latency by up to 6.2x, and improves peak throughput by up to 1.6x compared to RDMA and DRAM-based caching baselines.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-20T03:42:19Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Dongha Yoon</name>
+    </author>
+    <author>
+      <name>Younghoon Min</name>
+    </author>
+    <author>
+      <name>Hoshik Kim</name>
+    </author>
+    <author>
+      <name>Sam H. Noh</name>
+    </author>
+    <author>
+      <name>Jongryool Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.02043v1</id>
+    <title>Towards Load-Aware Prefill Deflection for Disaggregated LLM Serving</title>
+    <updated>2026-07-02T11:10:05Z</updated>
+    <link href="https://arxiv.org/abs/2607.02043v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.02043v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Disaggregated LLM serving runs prefill and decode on separate GPU pools to keep the two phases from interfering. In practice, this creates a new asymmetry: under bursty, heavy-tailed workloads prefill nodes saturate while decode nodes have compute underutilized, and on a production-style A100 cluster with 2 prefill and 2 decode nodes (2P2D), we find that prefill execution accounts for only 2-23% of P95 Time-to-First-Token (TTFT). Queuing and inter-node GPU-GPU KV-cache transfer account for the rest. We present a proactive prefill-deflecting scheduler that lets decode nodes serve prefill phase of requests as chunked-prefill steps interleaved with their in-flight decode batches. For each queued request, we estimate the TTFT it would see on the prefill node, and on every decode node, search for the largest chunk schedule that keeps in-flight decodes within their Time-Between-Tokens (TBT) SLO and deflect when the decode path helps tail latency. Because the prefill phase of deflected requests runs in place on the decode node, the inter-node KV transfer is eliminated. Implemented on vLLM and evaluated on production-style traces with DeepSeek-V2-Lite, our approach reduces P95 TTFT by upto 81% and raises SLO attainment by upto 79% over state-of-the-art disaggregated schedulers, at sub-millisecond per-request routing cost.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-02T11:10:05Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Shrikara Arun</name>
+    </author>
+    <author>
+      <name>Anjaly Parayil</name>
+    </author>
+    <author>
+      <name>Srikant Bharadwaj</name>
+    </author>
+    <author>
+      <name>Renee St. Amant</name>
+    </author>
+    <author>
+      <name>Victor Rühle</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28637v1</id>
+    <title>To Keep or Not to Keep: Learning KV Cache Retention in Disaggregated LLM Serving Systems</title>
+    <updated>2026-08-10T10:46:26Z</updated>
+    <link href="https://arxiv.org/abs/2610.28637v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28637v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Disaggregated \textsc{LLM} serving separates prefill and decode across node pools, placing a network fabric between \textsc{KV}-cache computation and consumption. This breaks a key assumption of classical cache policies: a miss no longer incurs only local recomputation, but also network transfer to the decode node. Likewise, admitting a block to the global cache requires an additional transfer, so poor retention decisions waste both memory and bandwidth. We present \textbf{KVLearn}, a learning-based framework for cost-aware \textsc{KV}-cache retention in disaggregated serving. KVLearn includes: (i) a lightweight Prefix Reuse Predictor (\textsc{PRP}) that estimates reuse probability from structural and temporal prefix features without modifying model weights; (ii) a Cost-Aware Retention Score (\textsc{CARS}) that converts reuse probability into keep/admit decisions using recomputation, transfer, and storage costs; and (iii) an Adaptive Threshold Controller (\textsc{ATC}) that adjusts admission thresholds online from observed hit rates and memory pressure. We integrate KVLearn into a globally disaggregated serving topology and evaluate it on text and multimodal workloads, including large image/video-derived \textsc{KV} blocks with heterogeneous reuse patterns. KVLearn reduces end-to-end time-to-first-token by up to 56% versus No-Cache, 38% versus LRU-Pool, and 33% versus Mooncake-style baselines, while cutting inter-node \textsc{KV} transfer volume by up to 53% versus LRU-Pool. On MM-Session, throughput remains within ${\sim}5%$ of oracle. Code is available at https://github.com/FastLM/KVLearn.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-10T10:46:26Z</published>
+    <arxiv:comment>Accepted to ACM SYSTOR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Dong Liu</name>
+    </author>
+    <author>
+      <name>Yanxuan Yu</name>
+    </author>
+    <author>
+      <name>Eric Jiang</name>
+    </author>
+    <author>
+      <name>Shu Wang</name>
+    </author>
+    <author>
+      <name>Ying Nian Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.06608v5</id>
+    <title>Nexus:Proactive Intra-GPU Disaggregation of Prefill and Decode in LLM Serving</title>
+    <updated>2025-08-07T12:26:15Z</updated>
+    <link href="https://arxiv.org/abs/2507.06608v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.06608v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Monolithic serving with chunked prefill improves GPU utilization by batching prefill and decode together, but suffers from fine-grained phase interference. Engine-level prefill-decode (PD) disaggregation avoids interference but incurs higher hardware and coordination overhead. Prior intra-GPU disaggregation approaches multiplex prefill and decode within a single GPU, using SLO-based tuning guided by heuristics from offline profiling or reactive feedback loops. However, these methods respond reactively to performance issues rather than anticipating them, limiting adaptability under dynamic workloads.
+  We ask: can we achieve proactive intra-GPU disaggregation that adapts effectively to dynamic workloads? The key challenge lies in managing the conflicting resource demands of prefill and decode under varying conditions. We first show that GPU resources exhibit diminishing returns -- beyond a saturation point, more allocation yields minimal latency benefit. Second, we observe that memory bandwidth contention becomes a critical bottleneck. These insights motivate a design that dynamically partitions GPU resources across prefill and decode phases, while jointly considering compute capacity, memory footprint, and bandwidth contention.
+  Evaluated on diverse LLMs and workloads, our system Nexus achieves up to 2.2x higher throughput, 20x lower TTFT, and 2.5x lower TBT than vLLM; outperforms SGLang by up to 2x; and matches or exceeds disaggregated vLLM.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-09T07:27:18Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Xiaoxiang Shi</name>
+    </author>
+    <author>
+      <name>Colin Cai</name>
+    </author>
+    <author>
+      <name>Junjia Du</name>
+    </author>
+    <author>
+      <name>Zhihao Jia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.24506v2</id>
+    <title>CrossPool: Efficient Multi-LLM Serving for Cold MoE Models through KV-Cache and Weight Disaggregation</title>
+    <updated>2026-06-26T08:52:25Z</updated>
+    <link href="https://arxiv.org/abs/2606.24506v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.24506v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Emerging LLM services increasingly host many sparse MoE models, yet most models receive sparse requests and remain cold. This creates a GPU memory problem: model weights are stable and model-determined, while KV-cache is transient and demand-determined. Because cold models rarely reach peak KV-cache demand at the same time, reserving worst-case KV capacity per model wastes memory; a shared KV-cache pool can instead provision aggregate active demand. However, KV-cache sharing is not sufficient when weights and KV-cache remain in a monolithic GPU memory pool. Static weights compete with dynamic KV-cache, and KV-head-limited attention under cold, low-concurrency traffic exposes only a fraction of replicated KV capacity, leading to low GPU memory utilization and weak long-context support. We present CrossPool, a serving engine for cold MoE models that separates FFN weights and KV-cache into two GPU memory pools: a weights pool that consolidates FFN weights across cold models, and a KV-cache pool that dynamically serves active requests while keeping attention local to KV-cache. CrossPool combines a KV-cache planner and virtualizer, a layer-wise pipeline scheduler that hides hidden-state transfers, and persistent kernels with control lowering to reduce CPU-GPU control overhead. With efficient GPU memory pooling, CrossPool underpins bursty long-context requests and outperforms the state-of-the-art kvcached-based multi-LLM serving system, reducing P99 TBT by up to 10.4x.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-23T12:34:09Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zhuoren Ye</name>
+    </author>
+    <author>
+      <name>Tianyu Wo</name>
+    </author>
+    <author>
+      <name>Dinghao Xue</name>
+    </author>
+    <author>
+      <name>Mingming Zhang</name>
+    </author>
+    <author>
+      <name>Yuchen Teng</name>
+    </author>
+    <author>
+      <name>Chunming Hu</name>
+    </author>
+    <author>
+      <name>Renyu Yang</name>
+    </author>
+  </entry>
+</feed>

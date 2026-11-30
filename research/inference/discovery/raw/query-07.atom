@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Q8JDaEpRCpPnUQbeDGp/0OIMNT8</id>
+  <title>arXiv Query: search_query=( (ti:"MoE inference" OR ti:"expert parallelism" OR ti:"mixture-of-experts inference") AND (abs:LLM OR abs:language) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=((ti:%22MoE+inference%22+OR+(ti:%22expert+parallelism%22+OR+ti:%22mixture-of-experts+inference%22))+AND+(abs:LLM+OR+abs:language))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>66</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.16849v1</id>
+    <title>SpaceMoE: Towards Orbital General Intelligence with Distributed Mixture-of-Experts Inference</title>
+    <updated>2026-05-16T07:15:47Z</updated>
+    <link href="https://arxiv.org/abs/2605.16849v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.16849v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As satellite networks evolve to support increasingly diverse services and artificial general intelligence (AGI), large language models (LLMs) are emerging as a critical foundation for future space systems. However, deploying LLMs on satellites is hindered by stringent constraints on onboard memory, computation, and energy. In this context, the mixture-of-experts (MoE) architecture emerges as a promising solution, leveraging sparse expert activation to enable scalable model inference. By harnessing the architectural advantages of MoE, this article provides a comprehensive overview of SpaceMoE, a new paradigm for distributed MoE inference in satellite networks. We first review recent industrial progress and emerging standardization trends that motivate the evolution toward space AGI systems. Then, we introduce the fundamentals and architectural evolution of SpaceMoE. Subsequently, we discuss three fundamental design problems in SpaceMoE, namely expert placement, expert selection, and hidden-state transmission and routing, highlighting how satellite-specific factors such as dynamic topology, battery degradation, and thermal limits fundamentally reshape their solutions. Finally, we outline promising research directions for realizing scalable, efficient, and sustainable on-orbit MoE inference in future satellite networks.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-16T07:15:47Z</published>
+    <arxiv:comment>7 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Qian Chen</name>
+    </author>
+    <author>
+      <name>Xianhao Chen</name>
+    </author>
+    <author>
+      <name>Min Sheng</name>
+    </author>
+    <author>
+      <name>Kaibin Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.00515v2</id>
+    <title>SpaceMoE: Realizing Distributed Mixture-of-Experts Inference over Space Networks</title>
+    <updated>2026-05-21T12:32:36Z</updated>
+    <link href="https://arxiv.org/abs/2605.00515v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.00515v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Leveraging continuous solar energy harvesting at high efficiency, space data centers are envisioned as a promising platform for executing energy-intensive large language models (LLMs). Recognizing this advantage, space and AI conglomerates (e.g., SpaceX, Google) are actively investing in this vision. One key challenge, however, is the efficient distributed deployment of a large-scale LLM in a satellite network due to the limited onboard computing and communication resources. This gives rise to a placement problem that involves partitioning and mapping model components to satellites such that the fundamentally different model architecture and network topology can be reconciled to ensure low-latency token generation. To address this problem, we present the Space Network of Mixture-of-Experts (SpaceMoE) framework targeting the distributed execution of a popular mixture-of-experts (MoE) model in space. The proposed placement strategies are two-level: (1) layer placement, which assigns MoE layers to satellite subnets; and (2) intra-layer expert placement, which assigns individual experts to satellites associated with the same layer/subnet. For layer placement, we exploit the ring-like communication pattern of autoregressive inference to partition the satellite constellation along the orbiting direction into subnets arranged on a ring, each hosting one MoE layer. Based on this architecture, we formulate and solve an optimization problem for intra-layer expert placement to map experts with heterogeneous activation probabilities onto satellites. The derived strategy reveals an intuitive principle: a frequently activated expert should be mapped to a satellite on a routing path with low expected latency. Experiments over a thousand-satellite constellation show that SpaceMoE achieves at least a threefold latency reduction compared with conventional random and ablation-based placement strategies.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-01T08:40:31Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zhanwei Wang</name>
+    </author>
+    <author>
+      <name>Huiling Yang</name>
+    </author>
+    <author>
+      <name>Min Sheng</name>
+    </author>
+    <author>
+      <name>Khaled B. Letaief</name>
+    </author>
+    <author>
+      <name>Kaibin Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.08342v1</id>
+    <title>Accelerating Mixture-of-Expert Inference with Adaptive Expert Split Mechanism</title>
+    <updated>2025-09-10T07:28:24Z</updated>
+    <link href="https://arxiv.org/abs/2509.08342v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08342v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mixture-of-Experts (MoE) has emerged as a promising architecture for modern large language models (LLMs). However, massive parameters impose heavy GPU memory (i.e., VRAM) demands, hindering the widespread adoption of MoE LLMs. Offloading the expert parameters to CPU RAM offers an effective way to alleviate the VRAM requirements for MoE inference. Existing approaches typically cache a small subset of experts in VRAM and dynamically prefetch experts from RAM during inference, leading to significant degradation in inference speed due to the poor cache hit rate and substantial expert loading latency. In this work, we propose MoEpic, an efficient MoE inference system with a novel expert split mechanism. Specifically, each expert is vertically divided into two segments: top and bottom. MoEpic caches the top segment of hot experts, so that more experts will be stored under the limited VRAM budget, thereby improving the cache hit rate. During each layer's inference, MoEpic predicts and prefetches the activated experts for the next layer. Since the top segments of cached experts are exempt from fetching, the loading time is reduced, which allows efficient transfer-computation overlap. Nevertheless, the performance of MoEpic critically depends on the cache configuration (i.e., each layer's VRAM budget and expert split ratio). To this end, we propose a divide-and-conquer algorithm based on fixed-point iteration for adaptive cache configuration. Extensive experiments on popular MoE LLMs demonstrate that MoEpic can save about half of the GPU cost, while lowering the inference latency by about 37.51%-65.73% compared to the baselines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-10T07:28:24Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jiaming Yan</name>
+    </author>
+    <author>
+      <name>Jianchun Liu</name>
+    </author>
+    <author>
+      <name>Hongli Xu</name>
+    </author>
+    <author>
+      <name>Liusheng Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.01197v3</id>
+    <title>CryptoMoE: Privacy-Preserving and Scalable Mixture of Experts Inference via Balanced Expert Routing</title>
+    <updated>2025-11-11T12:04:37Z</updated>
+    <link href="https://arxiv.org/abs/2511.01197v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.01197v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Private large language model (LLM) inference based on cryptographic primitives offers a promising path towards privacy-preserving deep learning. However, existing frameworks only support dense LLMs like LLaMA-1 and struggle to scale to mixture-of-experts (MoE) architectures. The key challenge comes from securely evaluating the dynamic routing mechanism in MoE layers, which may reveal sensitive input information if not fully protected. In this paper, we propose CryptoMoE, the first framework that enables private, efficient, and accurate inference for MoE-based models. CryptoMoE balances expert loads to protect expert routing information and proposes novel protocols for secure expert dispatch and combine. CryptoMoE also develops a confidence-aware token selection strategy and a batch matrix multiplication protocol to improve accuracy and efficiency further. Extensive experiments on DeepSeekMoE-16.4B, OLMoE-6.9B, and QWenMoE-14.3B show that CryptoMoE achieves $2.8\sim3.5\times$ end-to-end latency reduction and $2.9\sim4.3\times$ communication reduction over a dense baseline with minimum accuracy loss. We also adapt CipherPrune (ICLR'25) for MoE inference and demonstrate CryptoMoE can reduce the communication by up to $4.3 \times$. Code is available at: https://github.com/PKU-SEC-Lab/CryptoMoE.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-03T03:45:08Z</published>
+    <arxiv:comment>NeurIPS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Yifan Zhou</name>
+    </author>
+    <author>
+      <name>Tianshi Xu</name>
+    </author>
+    <author>
+      <name>Jue Hong</name>
+    </author>
+    <author>
+      <name>Ye Wu</name>
+    </author>
+    <author>
+      <name>Meng Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.23150v1</id>
+    <title>Scaling Multi-Node Mixture-of-Experts Inference Using Expert Activation Patterns</title>
+    <updated>2026-04-25T05:33:03Z</updated>
+    <link href="https://arxiv.org/abs/2604.23150v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.23150v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Most recent state-of-the-art (SOTA) large language models (LLMs) use Mixture-of-Experts (MoE) architectures to scale model capacity without proportional per-token compute, enabling higher-quality outputs at manageable serving costs. However, MoE inference at scale is fundamentally bottlenecked by expert load imbalance and inefficient token routing, especially in multi-node deployments where tokens are not guaranteed to be routed to local experts, resulting in significant inter-node all-to-all communication overhead.
+  To systematically characterize these challenges, we profile SOTA open-source MoE models, including Llama 4 Maverick, DeepSeek V3-671B, and Qwen3-230B-A22B, on various datasets and collected over 100k real expert activation traces. Upon studying the expert activation patterns, we uncover various persistent properties across all the frontier MoE models: variable expert load imbalance, domain-specific expert activation where expert popularity shifts across task families (code, math, chat, general), and a strong correlation between prefill and decode expert activations. Motivated by these findings, we propose workload-aware micro-batch grouping and an expert placement strategy to maximize token locality to the destination expert, thereby reducing inter-node communication. Across models and datasets, these optimizations help reduce all2all communication data up to 20, resulting in lower MoE decode latency and better accelerator utilization.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-25T05:33:03Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Abhimanyu Bambhaniya</name>
+    </author>
+    <author>
+      <name>Geonhwa Jeong</name>
+    </author>
+    <author>
+      <name>Jason Park</name>
+    </author>
+    <author>
+      <name>Jiecao Yu</name>
+    </author>
+    <author>
+      <name>Jaewon Lee</name>
+    </author>
+    <author>
+      <name>Pengchao Wang</name>
+    </author>
+    <author>
+      <name>Changkyu Kim</name>
+    </author>
+    <author>
+      <name>Chunqiang Tang</name>
+    </author>
+    <author>
+      <name>Tushar Krishna</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.12066v3</id>
+    <title>Pre-gated MoE: An Algorithm-System Co-Design for Fast and Scalable Mixture-of-Expert Inference</title>
+    <updated>2024-04-27T09:11:44Z</updated>
+    <link href="https://arxiv.org/abs/2308.12066v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.12066v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) based on transformers have made significant strides in recent years, the success of which is driven by scaling up their model size. Despite their high algorithmic performance, the computational and memory requirements of LLMs present unprecedented challenges. To tackle the high compute requirements of LLMs, the Mixture-of-Experts (MoE) architecture was introduced which is able to scale its model size without proportionally scaling up its computational requirements. Unfortunately, MoE's high memory demands and dynamic activation of sparse experts restrict its applicability to real-world problems. Previous solutions that offload MoE's memory-hungry expert parameters to CPU memory fall short because the latency to migrate activated experts from CPU to GPU incurs high performance overhead. Our proposed Pre-gated MoE system effectively tackles the compute and memory challenges of conventional MoE architectures using our algorithm-system co-design. Pre-gated MoE employs our novel pre-gating function which alleviates the dynamic nature of sparse expert activation, allowing our proposed system to address the large memory footprint of MoEs while also achieving high performance. We demonstrate that Pre-gated MoE is able to improve performance, reduce GPU memory consumption, while also maintaining the same level of model quality. These features allow our Pre-gated MoE system to cost-effectively deploy large-scale LLMs using just a single GPU with high performance.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-23T11:25:37Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ranggi Hwang</name>
+    </author>
+    <author>
+      <name>Jianyu Wei</name>
+    </author>
+    <author>
+      <name>Shijie Cao</name>
+    </author>
+    <author>
+      <name>Changho Hwang</name>
+    </author>
+    <author>
+      <name>Xiaohu Tang</name>
+    </author>
+    <author>
+      <name>Ting Cao</name>
+    </author>
+    <author>
+      <name>Mao Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.10152v1</id>
+    <title>SpecMoE: A Fast and Efficient Mixture-of-Experts Inference via Self-Assisted Speculative Decoding</title>
+    <updated>2026-04-11T10:52:17Z</updated>
+    <link href="https://arxiv.org/abs/2604.10152v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10152v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Mixture-of-Experts (MoE) architecture has emerged as a promising approach to mitigate the rising computational costs of large language models (LLMs) by selectively activating parameters. However, its high memory requirements and sub-optimal parameter efficiency pose significant challenges for efficient deployment. Although CPU-offloaded MoE inference systems have been proposed in the literature, they offer limited efficiency, particularly for large batch sizes. In this work, we propose SpecMoE, a memory-efficient MoE inference system based on our self-assisted speculative decoding algorithm. SpecMoE demonstrates the effectiveness of applying speculative decoding to MoE inference without requiring additional model training or fine-tuning. Our system improves inference throughput by up to $4.30\times$, while significantly reducing bandwidth requirements of both memory and interconnect on memory-constrained systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-11T10:52:17Z</published>
+    <arxiv:comment>This is an extended version of our work, which is accepted for publication at the 63rd ACM/IEEE Design Automation Conference (DAC), 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jehyeon Bang</name>
+    </author>
+    <author>
+      <name>Eunyeong Cho</name>
+    </author>
+    <author>
+      <name>Ranggi Hwang</name>
+    </author>
+    <author>
+      <name>Jinha Chung</name>
+    </author>
+    <author>
+      <name>Minsoo Rhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.22215v1</id>
+    <title>Communicate the Change: Efficient Expert Parallelism via Activation Compression</title>
+    <updated>2026-11-17T04:52:41Z</updated>
+    <link href="https://arxiv.org/abs/2611.22215v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.22215v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scaling has driven the success of large language models (LLM), with sparse mixture-of-experts (MoE) architectures enabling greater parameter capacity without a proportional increase in computation. At large scales, MoE models rely on expert parallelism to distribute experts across devices. Each MoE layer requires two synchronous collective communication steps during inference: dispatching hidden states to the activated experts and combining the resulting expert outputs. As compute throughput has outpaced interconnect bandwidth, these synchronous collectives have become a major bottleneck to MoE scaling and efficiency. We address this challenge with EchoMoE, a lightweight architecture modification that retrofits existing MoE models, requiring approximately 8,500x fewer training tokens than full pretraining. Motivated by the observation that transformer blocks update the residual stream incrementally, we use a hidden state from an earlier layer as a reference and communicate only the compressed difference between it and the current state, rather than communicating each hidden state in full. EchoMoE periodically refreshes these reference states and transmits only the compressed differences synchronously, reducing the traffic on latency-critical paths without significant computational overhead. EchoMoE reduces inter-node communication volume by 58% and improves throughput by 22.6%, while preserving average performance within 3.8 percentage points across 18 benchmarks. EchoMoE further improves inference throughput by up to 2.38x over bandwidth-constrained Ethernet, paving the way for wide-area distributed inference. EchoMoE also tolerates quantization of the communicated representations without measurable quality loss. We release an efficient implementation for applying EchoMoE to pretrained MoE models, together with an inference integration for vLLM.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-17T04:52:41Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Fengyuan Liu</name>
+    </author>
+    <author>
+      <name>Jay Gala</name>
+    </author>
+    <author>
+      <name>Siva Reddy</name>
+    </author>
+    <author>
+      <name>Dzmitry Bahdanau</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.15015v4</id>
+    <title>Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference</title>
+    <updated>2026-09-10T20:36:39Z</updated>
+    <link href="https://arxiv.org/abs/2511.15015v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.15015v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mixture-of-Experts (MoE) has become a practical architecture for scaling LLM capacity while keeping per-token compute modest, but deploying MoE models on a single, memory-limited GPU remains difficult because expert weights dominate the HBM footprint. Existing expert offloading and prefetching systems reduce the resident set, yet they often pay expert-loading costs on the critical path when activation becomes dense. Post-training quantization (PTQ) lowers the footprint without transfers, but prevailing pipelines fix expert bit-widths offline and assume routing remains stable, even though MoE expert utilization is heavy-tailed and the hot set can shift across workloads.
+  We present DynaExq, a runtime-aware mixed-precision serving system that treats single-GPU MoE inference under a hard HBM envelope as an online, budget-constrained precision allocation problem. The key insight is to keep the experts that dominate runtime traffic resident at higher precision, while maintaining a low-precision fallback for the remaining experts, so the system can reduce transfer volume and avoid the waiting latency that limits offloading and prefetching under dense activation. DynaExq estimates long-horizon expert hotness from router traces, selects a per-layer high-precision resident set via a budget-feasible top-$n$ rule, and applies promotions and demotions asynchronously through stable expert handles so the forward pass always executes on a fully materialized expert version. Across Qwen3-MoE-30B/80B and six benchmarks, DynaExq improves accuracy over static PTQ on Qwen3-80B (73.09% to 77.57%) under comparable device-memory budgets and achieves up to 2.73x higher throughput than offloading/prefetch baselines at batch size 32.</summary>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-19T01:27:54Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.PF"/>
+    <author>
+      <name>Kexin Chu</name>
+    </author>
+    <author>
+      <name>Dawei Xiang</name>
+    </author>
+    <author>
+      <name>Zixu Shen</name>
+    </author>
+    <author>
+      <name>Yiwei Yang</name>
+    </author>
+    <author>
+      <name>Zecheng Liu</name>
+    </author>
+    <author>
+      <name>Wei Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.11537v1</id>
+    <title>Fast MoE Inference via Predictive Prefetching and Expert Replication</title>
+    <updated>2026-05-12T05:03:53Z</updated>
+    <link href="https://arxiv.org/abs/2605.11537v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.11537v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Mixture of Experts (MoE) architecture has become a fundamental building block in state-of-the-art large language models (LLMs), improving domain-specific expertise in LLMs and scaling model capacity without proportionally increasing their computational overhead. However, MoE inference often suffers from suboptimal GPU utilization, load imbalance, and elevated latency arising from multiple tokens waiting on the same experts for their computation which arises from sparsity of expert activation. To address these challenges, we propose a dynamic expert replication strategy that predicts which experts are likely to be overloaded and replicates them for upcoming batches of tokens. The replicated experts process batch tokens concurrently across layers, which leads to improved parallelism, shorter GPU idle time, and significantly faster inference. Experimental evaluations conducted on large-scale MoE models, including Switch-base-128 and Switch-base-256, demonstrate that our method achieves near-complete GPU utilization (approx 100%), leading to upto 3x improvement in inference speed while preserving approximately 90-95% of the performance of baseline architectures</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-12T05:03:53Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ankit Jyothish</name>
+    </author>
+    <author>
+      <name>Ali Jannesari</name>
+    </author>
+    <author>
+      <name>Aishwarya Sarkar</name>
+    </author>
+    <author>
+      <name>Joseph Zuber</name>
+    </author>
+  </entry>
+</feed>

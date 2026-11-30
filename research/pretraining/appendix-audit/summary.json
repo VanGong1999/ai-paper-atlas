@@ -1,0 +1,349 @@
+{
+  "date": "2026-11-30",
+  "expectedPapers": 33,
+  "reviewedPapers": 33,
+  "absent": [],
+  "details": 157,
+  "takeaways": 38,
+  "charts": 15,
+  "chartMetrics": 42,
+  "lessonSections": 16,
+  "units": 700,
+  "addedUnits": 197,
+  "alreadyCoveredUnits": 109,
+  "excludedUnits": 394,
+  "beforePaperDetails": 412,
+  "afterPaperDetails": 569,
+  "bySource": [
+    {
+      "sourceId": "deepseek-llm",
+      "details": 5,
+      "takeaways": 1,
+      "units": 12,
+      "remaining": [
+        "公开材料未给出各语言去重召回率，因而不能将全局删除率当作各数据域的阈值。"
+      ],
+      "coverageNote": "核对 §2–3、表 5 与附录 A.2–A.6。表 18–40 是评测输入格式，另记复现口径。"
+    },
+    {
+      "sourceId": "deepseek-moe",
+      "details": 8,
+      "takeaways": 1,
+      "units": 10,
+      "remaining": [
+        "表 8–10 没有给出各配置的端到端训练秒数与重复实验方差。"
+      ],
+      "coverageNote": "核对 §4 结构验证、§5–6 放大实验、附录 A–C 表 7–10 和训练曲线。"
+    },
+    {
+      "sourceId": "deepseek-v2",
+      "details": 6,
+      "takeaways": 1,
+      "units": 10,
+      "remaining": [
+        "附录 D 的代理对照没有复现实测延迟和训练墙钟，附录 E 没有公开可隔离过滤作用的同配方对照。"
+      ],
+      "coverageNote": "核对主报告表 1–2 与长窗实验、附录 B–G；分列 Lite、注意力代理、历史 Chat 评测三类检查点。"
+    },
+    {
+      "sourceId": "deepseek-v3",
+      "details": 4,
+      "takeaways": 1,
+      "units": 7,
+      "remaining": [
+        "表 4–5 没有给出每个代理对照的重复种子方差或等墙钟训练结果；附录 C 未提供逐 token 路由原始日志。"
+      ],
+      "coverageNote": "核对系统表 1–2、基座表 3、消融表 4–5、附录 B 精度验证和附录 C 的全层负载图；不把 Chat 蒸馏成绩写入底座。"
+    },
+    {
+      "sourceId": "deepseek-nsa",
+      "details": 5,
+      "takeaways": 1,
+      "units": 7,
+      "remaining": [
+        "解码表仅给等价访问量及预期加速。完整训练的墙钟与实际服务吞吐还需要相应工作负载测量。"
+      ],
+      "coverageNote": "核对 §3–6、表 1–4、图 3–8；附录 A 是经过 SFT 的数学作答样例。"
+    },
+    {
+      "sourceId": "deepseek-mhc",
+      "details": 4,
+      "takeaways": 1,
+      "units": 5,
+      "remaining": [
+        "未公开各个 HC 部件组合的多种子方差，也未给出跨互连与流水线配置的同条件墙钟复现。"
+      ],
+      "coverageNote": "核对原始 HC 部件消融、mHC 残差读写和重算、27B 的稳定性与任务结果、附录 A 的跨规模表。"
+    },
+    {
+      "sourceId": "deepseek-engram",
+      "details": 5,
+      "takeaways": 1,
+      "units": 7,
+      "remaining": [
+        "100B 卸载实验的稠密骨干结果不能给出 MoE 集群中 PCIe 与专家通信并发的吞吐。"
+      ],
+      "coverageNote": "核对图 3–8、表 1–6 与附录 A–C，区分同起始 loss 的扩窗、结构消融、推理关模块和主存卸载基准。"
+    },
+    {
+      "sourceId": "deepseek-v3-insights",
+      "details": 4,
+      "takeaways": 1,
+      "units": 5,
+      "remaining": [
+        "表 3 是拓扑成本估计，表 5 为 64 字节的 CPU 端到端试验；两者都缺少目标集群真实采购或整步性能数据。"
+      ],
+      "coverageNote": "核对双栏报告表 1–5、图 2–8。分别记录 BF16 缓存、4K 训练计算、拓扑成本模型、端到端训练与小包测试。该文没有独立附录。"
+    },
+    {
+      "sourceId": "deepseek-v32",
+      "details": 4,
+      "takeaways": 1,
+      "units": 6,
+      "remaining": [
+        "短预填充切换 masked MHA 的具体长度阈值及调度细节未在图 3 给出。"
+      ],
+      "coverageNote": "核对 §2、图 2–3、附录 A 图 7，区分继续预训练、公开偏好评估和推理价格。附录 B–D 分别是后训练模板、Agent 成绩和竞赛评测方法。"
+    },
+    {
+      "sourceId": "deepseek-v4",
+      "details": 5,
+      "takeaways": 1,
+      "units": 7,
+      "remaining": [
+        "未公开各代理复跑的方差或 V4-Pro 稠密起始阶段的确切 token 数。"
+      ],
+      "coverageNote": "核对 §2–4、专家波次图、训练基础模型表 1 与附录目录。附录 B 的搜索、写作和指令遵循属于对齐后功能评测。"
+    },
+    {
+      "sourceId": "deepseek-v41",
+      "details": 5,
+      "takeaways": 1,
+      "units": 7,
+      "remaining": [
+        "报告未把长序列预训练、视觉数据、骨干结构对 held-out BPB 的贡献逐项消融；不同命中位置的局部回放误差分布亦未给出。"
+      ],
+      "coverageNote": "核对 §2–4 的系统、数据和基座结果，图 2–6；查验附录 B–C 的脚手架和推理控制实验所属阶段。"
+    },
+    {
+      "sourceId": "qwen2-audio",
+      "details": 4,
+      "takeaways": 1,
+      "units": 13,
+      "remaining": [
+        "报告未给出三类时长对应的文本目标数、各任务采样率，以及 AIR-Bench 所有系统都成功响应的共同子集得分。"
+      ],
+      "coverageNote": "逐项核对第 3–6 页的训练和评估、图 1–10、表 1–2。第 7–13 页为交互案例，第 14–16 页为致谢与参考文献。"
+    },
+    {
+      "sourceId": "qwen1",
+      "details": 5,
+      "takeaways": 2,
+      "units": 27,
+      "remaining": [
+        "未分别披露代码继续预训练的语言配比、各模型实际更新次数及其独立通用能力保留对照。"
+      ],
+      "coverageNote": "核对第 4–20 页的基座、专用模型与工具实验，附录 A.1–A.3（第 36–59 页）及图 1–5、表 1–17。"
+    },
+    {
+      "sourceId": "qwen2",
+      "details": 4,
+      "takeaways": 1,
+      "units": 18,
+      "remaining": [
+        "严格过滤会改变测试集构成；表 15 没有逐条标记、各子集的难度匹配结果或重复实验置信区间。"
+      ],
+      "coverageNote": "复核第 3–20 页的训练、长窗与污染分析，包括图 1 和表 1–15。第 21–26 页为文献。"
+    },
+    {
+      "sourceId": "qwen25",
+      "details": 5,
+      "takeaways": 1,
+      "units": 22,
+      "remaining": [
+        "稠密/MoE 缩放搜索范围与 Turbo 的训练长度公开，但最终各基座批量和优化器配置、稀疏内核对端到端成本的拆分未列出。"
+      ],
+      "coverageNote": "核对第 3–18 页方法、奖励模型、长上下文实验，覆盖图 1–3 和表 1–17。报告未设独立实验附录。"
+    },
+    {
+      "sourceId": "qwen3",
+      "details": 6,
+      "takeaways": 2,
+      "units": 43,
+      "remaining": [
+        "8B 蒸馏分支提供增量 GPU 时，但表 21 未列共同起点、教师训练或端到端管线成本；119 种语言与方言也无逐语预训练 token。"
+      ],
+      "coverageNote": "核对第 3–22 页基座与后训练，附录 A.1.1–A.1.2、表 23–37（第 23–30 页）及正文表 1–22、图 1–2。"
+    },
+    {
+      "sourceId": "qwen25-omni",
+      "details": 4,
+      "takeaways": 1,
+      "units": 15,
+      "remaining": [
+        "报告没有给出每个 DiT 块对应的固定毫秒数、DPO 两项奖励的权重和各音色适配的样本量。"
+      ],
+      "coverageNote": "核对第 3–13 页的时间交织、语音解码、Thinker 与 Talker 训练和输出评测，登记图 1–4、表 1–10。"
+    },
+    {
+      "sourceId": "qwen3-omni",
+      "details": 5,
+      "takeaways": 2,
+      "units": 24,
+      "remaining": [
+        "表 16 未报告多随机种子方差或其他规模的等算力对照；附录也未量化思考模式中转写幻觉的频度。"
+      ],
+      "coverageNote": "复核第 3–16 页的组件、三个预训练阶段和基座受控实验，以及第 17–20 页附录 §9.1–9.2 的音频评测及实例，登记图 1–3、表 1–18。"
+    },
+    {
+      "sourceId": "qwen25-vl",
+      "details": 4,
+      "takeaways": 2,
+      "units": 13,
+      "remaining": [
+        "没有给不同视频长度、分辨率、采帧率在预训练中的联合分布；第 14 页测试上限不能反推训练平均开销。"
+      ],
+      "coverageNote": "复核第 3–10 页的图文、视频和 GUI 数据及预训练/SFT，第 11–15 页评估，覆盖图 1、表 1–9。"
+    },
+    {
+      "sourceId": "qwen3-vl",
+      "details": 6,
+      "takeaways": 2,
+      "units": 30,
+      "remaining": [
+        "视觉针测试只覆盖显著单帧；缺少细小短时动作、多跳视频推理在 1M 的对照。SFT 的长/短重采样比例及各模态有效监督 token 未给。"
+      ],
+      "coverageNote": "核对第 3–13 页方法、14–25 页实验，附录 A（第 33 页）和 B.1–B.11（34–42 页）。阅读表 1–12、图 1–3，核对长视频热图、消融表及推理提示的坐标与时间格式。"
+    },
+    {
+      "sourceId": "qwen35-omni",
+      "details": 6,
+      "takeaways": 1,
+      "units": 21,
+      "remaining": [
+        "AuT 动态窗口训练未给该代窗口尺寸/采样频率；报告也未逐语言给配对训练量或 Plus 与 Flash 等部署资源的实测时延。"
+      ],
+      "coverageNote": "复核第 3–9 页组件、预训练和后训练，第 10–16 页结果，以及附录 §8.1 与逐语言表 13–15（第 25–28 页）；核对正文表 1–12、图 1–3。"
+    },
+    {
+      "sourceId": "glm-infilling",
+      "details": 5,
+      "takeaways": 1,
+      "units": 25,
+      "remaining": [
+        "表 6 没有逐任务的多随机种子区间，不能判断细小分差是否稳定。"
+      ],
+      "coverageNote": "复核正文第 5–8 页与附录 A–D（第 11–16 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "glm-130b-paper",
+      "details": 6,
+      "takeaways": 1,
+      "units": 95,
+      "remaining": [
+        "论文没有从同一随机初始化重训两套 130B 来隔离 MIP 的贡献。"
+      ],
+      "coverageNote": "复核正文第 3–9 页与附录 A–H（第 20–56 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "chatglm-paper",
+      "details": 4,
+      "takeaways": 1,
+      "units": 15,
+      "remaining": [
+        "LongBench-Chat 没有逐题公开多次模型评判的离散程度。"
+      ],
+      "coverageNote": "复核正文第 4–12 页；无独立技术附录。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "glm-45-paper",
+      "details": 5,
+      "takeaways": 1,
+      "units": 26,
+      "remaining": [
+        "图 5 的第二阶段同时调整题目与采样数，没有两因素完全交叉的方差估计。"
+      ],
+      "coverageNote": "复核正文第 3–21 页；报告未单列实验附录。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "glm-5-paper",
+      "details": 4,
+      "takeaways": 1,
+      "units": 34,
+      "remaining": [
+        "表 5 未给各变体同精度、同硬件下的端到端训练耗时。"
+      ],
+      "coverageNote": "复核正文第 4–9、22–28 页与附录 A–B（第 36–40 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "minimax-01-paper",
+      "details": 5,
+      "takeaways": 1,
+      "units": 51,
+      "remaining": [
+        "表 4 没有给各个局部窗口 NIAH 结果的多种子波动。"
+      ],
+      "coverageNote": "复核正文第 4–39 页与附录 A–D（第 49–68 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "minimax-m1-paper",
+      "details": 4,
+      "takeaways": 1,
+      "units": 10,
+      "remaining": [
+        "报告没有给出进入下一档输出窗口时困惑度收敛的数值阈值。"
+      ],
+      "coverageNote": "复核正文第 3–15 页与附录 A（第 22 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。持续预训练的扩窗和分层衰减解释已由原课覆盖。本轮四条补充均为 RL 工程条件。"
+    },
+    {
+      "sourceId": "minimax-m2-paper",
+      "details": 4,
+      "takeaways": 1,
+      "units": 16,
+      "remaining": [
+        "衰减期天然长文、拼接代码与同主题打包的 token 比例没有逐项列出。"
+      ],
+      "coverageNote": "复核正文第 3–30 页与附录 A（第 35 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "moonlight-muon",
+      "details": 5,
+      "takeaways": 1,
+      "units": 26,
+      "remaining": [
+        "优化器交叉试验未报告多个 SFT 随机种子的置信区间。"
+      ],
+      "coverageNote": "复核正文第 4–10 页与附录 A–F（第 14–19 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "kimi-k2-paper",
+      "details": 4,
+      "takeaways": 1,
+      "units": 29,
+      "remaining": [
+        "小模型稀疏度拟合没有给出相对于稀疏度 48 的生产集群墙钟或能耗倍数。"
+      ],
+      "coverageNote": "复核正文第 4–19 页与附录 A–G（第 25–32 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    },
+    {
+      "sourceId": "kimi-k25-paper",
+      "details": 4,
+      "takeaways": 1,
+      "units": 37,
+      "remaining": [
+        "表 2 缺少相同步数的纯文本 RL 控制组，视觉 RL 的独立贡献尚不确定。"
+      ],
+      "coverageNote": "复核正文第 3–15 页与附录 A–F（第 20–31 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。附录 B 的数据与融合曲线归入联合预训练，视觉 RL 和群体智能体步数另属后训练与推理。"
+    },
+    {
+      "sourceId": "kimi-k3-paper",
+      "details": 3,
+      "takeaways": 1,
+      "units": 27,
+      "remaining": [
+        "附录的最优规划存在性证明未给生产线上各批实际冗余专家数的分布。"
+      ],
+      "coverageNote": "复核正文第 3–34 页与附录 A–F（第 41–47 页）。下列逐表、逐图和附录的处置记录注明了新增实验、既有课程出处或排除理由。"
+    }
+  ]
+}

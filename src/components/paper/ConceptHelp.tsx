@@ -173,7 +173,7 @@ export function ConceptHelpScope({ children }: { children: ReactNode }) {
               <span>Esc 关闭</span>
             </footer>
           </aside>,
-          document.body,
+          document.fullscreenElement ?? document.body,
         )}
     </HelpContext.Provider>
   );

@@ -1,0 +1,344 @@
+{
+  "searchExclude": {
+    "2602.02157": "研究神经控制微分方程与核平滑，未涉及 LLM 注意力核或服务基础设施。",
+    "2610.39853": "专门研究扩散语言模型的可变缓存语义，超出本轮自回归服务范围。",
+    "2602.21144": "针对状态空间模型的并行递归状态，超出本轮 Transformer Tensor Parallel 执行范围。",
+    "2605.16849": "轨道卫星系统面向星间链路；本课程的 MoE 部署范围为数据中心和常规多 GPU 集群。",
+    "2605.00515": "面向太空网络的部署与星间链路；本课程的 MoE 部署范围为数据中心和常规多 GPU 集群。",
+    "2511.01197": "主贡献为基于密码协议的私有推理；常规 GPU 专家并行容量与通信不在其主要技术范围。",
+    "2507.08523": "针对单一日志解析工作流的上下文构造，泛化的复用与路由机制由其他候选覆盖。",
+    "2608.01126": "使用无线接入随机几何和排队模型，超出本轮数据中心 GPU 服务范围。",
+    "2611.08566": "主贡献在内容推荐的业务级重排和模型层级配置，未提出通用 LLM 服务机制。",
+    "2602.20595": "主贡献为重构其他租户的提示内容。课程相关的隔离措施由防御系统候选覆盖。",
+    "2606.11562": "这里的推理 benchmark 衡量图上问题求解能力，测试对象不是模型服务性能。"
+  },
+  "referenceOverrides": {
+    "sglang:50": {
+      "decision": "unresolved",
+      "reason": "引文仅给作者及标题，未找到可对应的正式论文或作者原文链接。保留待核。"
+    },
+    "distserve:3": {
+      "decision": "non-paper",
+      "reason": "DeepSpeed-MII 开源推理库。DeepSpeed Inference 论文是独立条目。",
+      "url": "https://github.com/deepspeedai/DeepSpeed-MII"
+    },
+    "distserve:7": {
+      "decision": "non-paper",
+      "reason": "TorchServe 项目入口。",
+      "url": "https://github.com/pytorch/serve"
+    },
+    "distserve:19": {
+      "decision": "non-paper",
+      "reason": "NVIDIA Triton 服务产品资料。",
+      "url": "https://developer.nvidia.com/triton-inference-server"
+    },
+    "flashinfer:13": {
+      "decision": "non-paper",
+      "reason": "作者公开技术说明。FlashDecoding++ 与 FlashInfer 论文另有记录。",
+      "url": "https://pytorch.org/blog/flash-decoding/"
+    },
+    "eagle3:13": {
+      "decision": "non-paper",
+      "reason": "Hugging Face 工程博客，作为辅助生成示例。",
+      "url": "https://huggingface.co/blog/assisted-generation"
+    },
+    "sglang:21": {
+      "decision": "excluded",
+      "reason": "研究应用层编排代理工具和函数调用，课程此处范围为模型内部推理和通用服务。"
+    },
+    "sglang:29": {
+      "decision": "excluded",
+      "reason": "专门研究关系工作负载中的 SQL／LLM 查询重写，并非推理服务执行引擎。"
+    },
+    "eagle3:33": {
+      "decision": "excluded",
+      "reason": "专门优化纠错模型任务，未评测通用自回归 LLM 服务。"
+    }
+  },
+  "referenceAdds": {
+    "2310.01801": {
+      "category": "架构与缓存",
+      "match": "Model Tells You What to Discard"
+    },
+    "2305.17118": {
+      "category": "架构与缓存",
+      "match": "Scissorhands"
+    },
+    "2406.07056": {
+      "category": "架构与缓存",
+      "match": "Effectively Compress KV Heads for LLM"
+    },
+    "2405.14366": {
+      "category": "架构与缓存",
+      "match": "MiniCache"
+    },
+    "2406.12335": {
+      "category": "架构与缓存",
+      "match": "Value Also Matters"
+    },
+    "2406.11430": {
+      "category": "架构与缓存",
+      "match": "Norm-Based Strategy for KV Cache Compression"
+    },
+    "2405.12528": {
+      "category": "架构与缓存",
+      "match": "SirLLM"
+    },
+    "2405.12532": {
+      "category": "架构与缓存",
+      "match": "PyramidInfer"
+    },
+    "2406.09297": {
+      "category": "架构与缓存",
+      "match": "MLKV"
+    },
+    "2405.10637": {
+      "category": "架构与缓存",
+      "match": "Layer-Condensed KV Cache"
+    },
+    "2405.05254": {
+      "category": "架构与缓存",
+      "match": "You Only Cache Once"
+    },
+    "2406.10774": {
+      "category": "架构与缓存",
+      "match": "Quest: Query-Aware Sparsity"
+    },
+    "2405.04437": {
+      "category": "架构与缓存",
+      "match": "vAttention"
+    },
+    "2112.05682": {
+      "category": "算子与硬件",
+      "match": "Self-attention Does Not Need"
+    },
+    "2410.18038": {
+      "category": "算子与硬件",
+      "match": "POD-Attention"
+    },
+    "2305.19370": {
+      "category": "算子与硬件",
+      "match": "Blockwise Parallel"
+    },
+    "2301.03598": {
+      "category": "算子与硬件",
+      "match": "Stream-K"
+    },
+    "2405.10480": {
+      "category": "算子与硬件",
+      "match": "Lean Attention"
+    },
+    "2410.20399": {
+      "category": "算子与硬件",
+      "match": "ThunderKittens"
+    },
+    "2210.03052": {
+      "category": "算子与硬件",
+      "match": "ByteTransformer"
+    },
+    "2310.19102": {
+      "category": "量化",
+      "match": "Atom: Low-bit quantization"
+    },
+    "2403.05527": {
+      "category": "量化",
+      "match": "GEAR"
+    },
+    "2405.14256": {
+      "category": "量化",
+      "match": "ZipCache"
+    },
+    "2403.01241": {
+      "category": "量化",
+      "match": "IntactKV"
+    },
+    "2207.00032": {
+      "category": "调度与批处理",
+      "match": "DeepSpeed Inference"
+    },
+    "2010.05680": {
+      "category": "调度与批处理",
+      "match": "TurboTransformers"
+    },
+    "2211.05102": {
+      "category": "调度与批处理",
+      "match": "Efficiently Scaling Transformer Inference"
+    },
+    "2010.13887": {
+      "category": "调度与批处理",
+      "match": "LightSeq: A High Performance Inference Library"
+    },
+    "2402.01869": {
+      "category": "调度与批处理",
+      "match": "APIServe"
+    },
+    "2312.12456": {
+      "category": "调度与批处理",
+      "match": "PowerInfer"
+    },
+    "2408.12757": {
+      "category": "调度与批处理",
+      "match": "NanoFlow"
+    },
+    "2402.12374": {
+      "category": "投机解码",
+      "match": "Sequoia"
+    },
+    "2203.16487": {
+      "category": "投机解码",
+      "match": "Exploiting Speculative Execution"
+    },
+    "2402.05109": {
+      "category": "投机解码",
+      "match": "Hydra: Sequentially-Dependent"
+    },
+    "2402.02082": {
+      "category": "投机解码",
+      "match": "Glide with a Cape"
+    },
+    "2404.16710": {
+      "category": "投机解码",
+      "match": "LayerSkip"
+    },
+    "2412.12639": {
+      "category": "投机解码",
+      "match": "Falcon: Faster and Parallel Inference"
+    },
+    "2310.12072": {
+      "category": "投机解码",
+      "match": "Speculative Pipelined Execution"
+    },
+    "2405.19325": {
+      "category": "投机解码",
+      "match": "Nearest Neighbor Speculative Decoding"
+    },
+    "2404.18911": {
+      "category": "投机解码",
+      "match": "Kangaroo"
+    },
+    "2311.13581": {
+      "category": "投机解码",
+      "match": "Parallel Speculative Sampling"
+    },
+    "1811.03115": {
+      "category": "投机解码",
+      "match": "Blockwise Parallel Decoding"
+    },
+    "2404.11912": {
+      "category": "投机解码",
+      "match": "TriForce"
+    },
+    "2403.10444": {
+      "category": "投机解码",
+      "match": "Optimal Block-Level Draft Verification"
+    },
+    "2310.15141": {
+      "category": "投机解码",
+      "match": "SpecTr"
+    },
+    "2406.02532": {
+      "category": "投机解码",
+      "match": "SpecExec"
+    },
+    "2307.05908": {
+      "category": "投机解码",
+      "match": "Predictive Pipelined Decoding"
+    },
+    "2402.11809": {
+      "category": "投机解码",
+      "match": "Generation Meets Verification"
+    },
+    "2309.08168": {
+      "category": "投机解码",
+      "match": "Draft & Verify"
+    },
+    "2408.15766": {
+      "category": "投机解码",
+      "match": "Learning Harmonized Representations"
+    },
+    "2404.09526": {
+      "category": "通信与并行",
+      "match": "LoongServe"
+    },
+    "2310.01889": {
+      "category": "通信与并行",
+      "match": "Ring Attention"
+    },
+    "2311.09431": {
+      "category": "通信与并行",
+      "match": "Striped Attention"
+    },
+    "2405.07719": {
+      "category": "通信与并行",
+      "match": "Unified Sequence Parallelism"
+    },
+    "2303.06182": {
+      "category": "MoE部署",
+      "match": "Towards MoE Deployment"
+    },
+    "2408.15664": {
+      "category": "MoE部署",
+      "match": "Auxiliary-Loss-Free Load Balancing"
+    },
+    "2401.11181": {
+      "category": "预填充解码解耦",
+      "match": "Inference without Interference"
+    },
+    "2403.01876": {
+      "category": "预填充解码解耦",
+      "match": "DéjàVu"
+    },
+    "2405.01814": {
+      "category": "预填充解码解耦",
+      "match": "Efficient and Economic Large Language Model Inference with Attention Offloading"
+    },
+    "2311.04934": {
+      "category": "缓存与路由",
+      "match": "Prompt Cache"
+    },
+    "2402.05099": {
+      "category": "缓存与路由",
+      "match": "Hydragen"
+    },
+    "2402.15220": {
+      "category": "缓存与路由",
+      "match": "ChunkAttention"
+    },
+    "2403.19708": {
+      "category": "缓存与路由",
+      "match": "AttentionStore"
+    },
+    "2405.19888": {
+      "category": "缓存与路由",
+      "match": "Parrot"
+    },
+    "2402.14808": {
+      "category": "缓存与路由",
+      "match": "RelayAttention"
+    },
+    "2405.05465": {
+      "category": "生产评测",
+      "match": "Vidur"
+    },
+    "2403.09054": {
+      "category": "架构与缓存",
+      "match": "Keyformer"
+    },
+    "2401.07851": {
+      "category": "投机解码",
+      "match": "A Comprehensive Survey of Speculative Decoding"
+    }
+  },
+  "publisherAdds": {
+    "pets": {
+      "category": "多租户与公平",
+      "match": "A Unified Framework for Parameter-Efficient Transformers Serving",
+      "title": "PetS: A Unified Framework for Parameter-Efficient Transformers Serving",
+      "version": "USENIX ATC 2022",
+      "published": "2022-07-11",
+      "url": "https://www.usenix.org/conference/atc22/presentation/zhou-zhe",
+      "pdfUrl": "https://www.usenix.org/system/files/atc22-zhou-zhe.pdf",
+      "authors": "Zhe Zhou; Xuechao Wei; Jiejing Zhang; Guangyu Sun"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+async (page)=>{
+ const base='http://127.0.0.1:5190/topics/inference'
+ await page.setViewportSize({width:1440,height:1000})
+ await page.emulateMedia({reducedMotion:'no-preference'})
+ await page.goto(base+'?chapter=communication')
+ const guide=page.locator('[data-guide=ring]')
+ await guide.waitFor()
+ await guide.getByRole('button',{name:'下一步',exact:true}).click()
+ await page.waitForFunction(()=>document.querySelector('.if-ring-packet')?.getAnimations()[0]?.playState==='finished')
+ const previous=await guide.locator('.if-ring-packet').first().evaluate(el=>el.getAnimations()[0].startTime)
+ await guide.getByRole('button',{name:'下一步',exact:true}).click()
+ await page.waitForFunction(()=>document.querySelector('.if-guide-now h4')?.textContent?.includes('第 2 轮'))
+ await page.waitForFunction(prev=>{const t=document.querySelector('.if-ring-packet')?.getAnimations()[0]?.startTime;return typeof t==='number'&&t>prev},previous,{timeout:3000})
+ const current=await guide.locator('.if-ring-packet').first().evaluate(el=>el.getAnimations()[0].startTime)
+ if(!(current>previous))throw new Error('Round2 did not restart actual packet motion: '+previous+' -> '+current)
+ await guide.getByRole('combobox',{name:'通信参与卡数'}).selectOption('2')
+ await guide.getByRole('button',{name:'下一步',exact:true}).click()
+ const boxes=await guide.locator('svg text').filter({hasText:/^片/}).evaluateAll(els=>els.map(el=>{const b=el.getBoundingClientRect();return{x:b.x,y:b.y,w:b.width,h:b.height}}))
+ const [a,b]=boxes
+ if(!a||!b)throw new Error('Missing bidirectional message labels')
+ if(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y)throw new Error('Two-rank opposite message labels overlap')
+ await page.setViewportSize({width:390,height:1000})
+ const visible=guide.locator('.if-ring-message-label:visible')
+ if(await visible.count()!==1)throw Error('Mobile must show the selected sender only')
+ const font=await visible.evaluate(el=>parseFloat(getComputedStyle(el).fontSize)*el.getScreenCTM().a)
+ if(font<12)throw Error('Mobile diagram text is too small: '+font)
+ await guide.getByRole('button',{name:'观察 Rank 1',exact:true}).click()
+ if(!await visible.textContent().then(t=>t.includes('10')))throw Error('Mobile rank selector did not change sender label')
+ return {roundAnimationRestarts:true,twoRankLabelsSeparated:true,mobileSenderSwitch:true,mobileFontPx:font}
+}

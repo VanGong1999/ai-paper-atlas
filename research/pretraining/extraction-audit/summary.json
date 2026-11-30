@@ -1,0 +1,4799 @@
+{
+  "date": "2026-11-29",
+  "models": 59,
+  "filled": 86,
+  "enriched": 112,
+  "reviewedFields": 198,
+  "records": 364,
+  "newRecords": 192,
+  "expandedRecords": 98,
+  "structuredRecords": 68,
+  "correctedRecords": 6,
+  "sources": 66,
+  "beforeFields": 1005,
+  "afterFields": 1091,
+  "byTeam": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "models": 10,
+      "records": 67,
+      "beforeFields": 125,
+      "afterFields": 150,
+      "filled": 25,
+      "enriched": 15
+    },
+    {
+      "id": "glm",
+      "name": "GLM / 智谱",
+      "models": 5,
+      "records": 38,
+      "beforeFields": 69,
+      "afterFields": 74,
+      "filled": 5,
+      "enriched": 20
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "models": 6,
+      "records": 29,
+      "beforeFields": 77,
+      "afterFields": 82,
+      "filled": 5,
+      "enriched": 20
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi / 月之暗面",
+      "models": 5,
+      "records": 31,
+      "beforeFields": 74,
+      "afterFields": 79,
+      "filled": 5,
+      "enriched": 13
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen / 阿里",
+      "models": 11,
+      "records": 33,
+      "beforeFields": 104,
+      "afterFields": 123,
+      "filled": 19,
+      "enriched": 1
+    },
+    {
+      "id": "bytedance",
+      "name": "字节 / Seed",
+      "models": 7,
+      "records": 36,
+      "beforeFields": 87,
+      "afterFields": 90,
+      "filled": 3,
+      "enriched": 10
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "models": 10,
+      "records": 36,
+      "beforeFields": 131,
+      "afterFields": 142,
+      "filled": 11,
+      "enriched": 10
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "models": 15,
+      "records": 94,
+      "beforeFields": 185,
+      "afterFields": 198,
+      "filled": 13,
+      "enriched": 23
+    }
+  ],
+  "changes": [
+    {
+      "modelId": "deepseek-llm-67b",
+      "name": "DeepSeek LLM 67B Base",
+      "organization": "deepseek",
+      "field": "hardware",
+      "label": "训练硬件",
+      "before": null,
+      "after": {
+        "value": "NVIDIA H800（V2 同集群效率对照）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 16,
+          "locator": "§3.2.3 · DeepSeek 67B comparison"
+        },
+        "note": "67B 完整生产集群的卡数及用量仍缺。"
+      },
+      "change": "filled",
+      "reason": "V2 报告实测了 67B 在同一 H800 集群上的 token 归一效率，补充可比较的硬件和消耗口径。"
+    },
+    {
+      "modelId": "deepseek-llm-67b",
+      "name": "DeepSeek LLM 67B Base",
+      "organization": "deepseek",
+      "field": "gpuHours",
+      "label": "加速器时",
+      "before": null,
+      "after": {
+        "value": "300.6K H800 GPU 时 / 1T token（训练效率口径）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 16,
+          "locator": "§3.2.3 · training on each trillion tokens"
+        }
+      },
+      "change": "filled",
+      "reason": "V2 报告实测了 67B 在同一 H800 集群上的 token 归一效率，补充可比较的硬件和消耗口径。"
+    },
+    {
+      "modelId": "deepseek-moe-16b",
+      "name": "DeepSeekMoE 16B Base",
+      "organization": "deepseek",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "AdamW",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-moe",
+          "locator": "§5.1.2 Hyper-Parameters",
+          "page": 15
+        }
+      },
+      "after": {
+        "value": "AdamW，β₁=0.9、β₂=0.95、权重衰减 0.1，裁剪范数 1.0",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-moe",
+          "page": 15,
+          "locator": "§5.1.2 Training Settings"
+        }
+      },
+      "change": "enriched",
+      "reason": "§5.1.2 另列生产 16B 配置，独立于 §4 的小规模 A100/H800 验证。"
+    },
+    {
+      "modelId": "deepseek-moe-16b",
+      "name": "DeepSeekMoE 16B Base",
+      "organization": "deepseek",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": null,
+      "after": {
+        "value": "MHA，16 头，每头 128 维",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-moe",
+          "page": 15,
+          "locator": "§5.1.2 Model Settings"
+        }
+      },
+      "change": "filled",
+      "reason": "§5.1.2 另列生产 16B 配置，独立于 §4 的小规模 A100/H800 验证。"
+    },
+    {
+      "modelId": "deepseek-moe-16b",
+      "name": "DeepSeekMoE 16B Base",
+      "organization": "deepseek",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "按层流水线并行，同层专家全部在同设备",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-moe",
+          "page": 15,
+          "locator": "§5.1.2 Training Settings"
+        }
+      },
+      "change": "filled",
+      "reason": "§5.1.2 另列生产 16B 配置，独立于 §4 的小规模 A100/H800 验证。"
+    },
+    {
+      "modelId": "deepseek-v2-base",
+      "name": "DeepSeek-V2 Base",
+      "organization": "deepseek",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": {
+        "value": "4K → 128K，YaRN 作用于解耦的位置分支",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "locator": "§3.1.4 Long Context Extension",
+          "page": 13
+        }
+      },
+      "after": {
+        "value": "32K 实际扩窗训练，128K 验证；YaRN 仅作用在解耦位置键",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 13,
+          "locator": "§3.1.4 Long Context Extension"
+        }
+      },
+      "change": "enriched",
+      "reason": "V2 的 128K 是评估窗口，实际续训为 32K；同章披露精确步数、批、并行度和数据清洗方向。"
+    },
+    {
+      "modelId": "deepseek-v2-base",
+      "name": "DeepSeek-V2 Base",
+      "organization": "deepseek",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "扩窗训练 1,000 步",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 13,
+          "locator": "§3.1.4 · 1000 steps"
+        },
+        "note": "该数字只适用于 32K 扩窗，主预训练总步数未列。"
+      },
+      "change": "filled",
+      "reason": "V2 的 128K 是评估窗口，实际续训为 32K；同章披露精确步数、批、并行度和数据清洗方向。"
+    },
+    {
+      "modelId": "deepseek-v2-base",
+      "name": "DeepSeek-V2 Base",
+      "organization": "deepseek",
+      "field": "batch",
+      "label": "批大小",
+      "before": {
+        "value": "前 225B token 内从 2,304 增至 9,216 序列，然后固定",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "locator": "§3.1.2 Training Hyper-Parameters",
+          "page": 12
+        }
+      },
+      "after": {
+        "value": "主训前 225B token 从 2,304 增至 9,216 条序列后固定；扩窗每批 576 条 32K 序列",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 12,
+          "locator": "§3.1.2–3.1.4 · main and extension batches"
+        }
+      },
+      "change": "enriched",
+      "reason": "V2 的 128K 是评估窗口，实际续训为 32K；同章披露精确步数、批、并行度和数据清洗方向。"
+    },
+    {
+      "modelId": "deepseek-v2-base",
+      "name": "DeepSeek-V2 Base",
+      "organization": "deepseek",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "16 路 Zero-Bubble PP、8 路 EP、ZeRO-1 DP，无 TP；共享专家计算与 EP all-to-all 重叠",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 12,
+          "locator": "§3.1.3 Infrastructures"
+        }
+      },
+      "change": "filled",
+      "reason": "V2 的 128K 是评估窗口，实际续训为 32K；同章披露精确步数、批、并行度和数据清洗方向。"
+    },
+    {
+      "modelId": "deepseek-v2-base",
+      "name": "DeepSeek-V2 Base",
+      "organization": "deepseek",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "保持 67B 阶段结构，改进清洗以找回误删网页、改良质量过滤并筛除部分争议内容",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 11,
+          "locator": "§3.1.1 Data Construction"
+        }
+      },
+      "change": "filled",
+      "reason": "V2 的 128K 是评估窗口，实际续训为 32K；同章披露精确步数、批、并行度和数据清洗方向。"
+    },
+    {
+      "modelId": "deepseek-v2-base",
+      "name": "DeepSeek-V2 Base",
+      "organization": "deepseek",
+      "field": "hardware",
+      "label": "训练硬件",
+      "before": {
+        "value": "NVIDIA H800，单节点 8 GPU",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "locator": "§3.1.3 Infrastructures",
+          "page": 13
+        }
+      },
+      "after": {
+        "value": "NVIDIA H800，节点内 8 卡经 NVLink / NVSwitch 连接；节点间 InfiniBand",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v2",
+          "page": 13,
+          "locator": "§3.1.3 Infrastructures"
+        }
+      },
+      "change": "enriched",
+      "reason": "V2 的 128K 是评估窗口，实际续训为 32K；同章披露精确步数、批、并行度和数据清洗方向。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "DualPipe 流水线，跨节点专家并行，在数据并行组上做 ZeRO-1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "locator": "§3.2 Training Framework",
+          "page": 12
+        }
+      },
+      "after": {
+        "value": "DualPipe 16 路 PP；64 路 EP 跨 8 节点；ZeRO-1 DP，无 TP",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 12,
+          "locator": "§3.2 Training Framework"
+        }
+      },
+      "change": "enriched",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "32K、128K 扩窗各 1,000 步",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 23,
+          "locator": "§4.3 Long Context Extension"
+        },
+        "note": "主预训练总步数未列，另有 2,000 步预热。"
+      },
+      "change": "filled",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "batch",
+      "label": "批大小",
+      "before": {
+        "value": "前 469B token 内从 3,072 增至 15,360 序列 / 批",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "locator": "§4.2 Training Hyper-Parameters",
+          "page": 23
+        }
+      },
+      "after": {
+        "value": "主训前 469B token 从 3,072 增至 15,360 条序列；32K 扩窗 1,920 条/批，128K 扩窗 480 条/批",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 23,
+          "locator": "§4.2–4.3 · batch schedule"
+        }
+      },
+      "change": "enriched",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "AdamW，β₁ = 0.9、β₂ = 0.95，权重衰减 0.1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "locator": "§4.2 Training Hyper-Parameters",
+          "page": 22
+        }
+      },
+      "after": {
+        "value": "AdamW，β₁=0.9、β₂=0.95，权重衰减 0.1，裁剪范数 1.0",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 22,
+          "locator": "§4.2–4.3 · AdamW and gradient clipping"
+        }
+      },
+      "change": "enriched",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "峰值 2.2 × 10⁻⁴，末段降至 7.3 × 10⁻⁶；上下文扩展延续末值",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "locator": "§4.2 Training Hyper-Parameters；§4.3",
+          "page": 23
+        }
+      },
+      "after": {
+        "value": "2,000 步预热至 2.2×10⁻⁴，恒定至 10T，4.3T 余弦至 2.2×10⁻⁵，保持 333B 后降至 7.3×10⁻⁶ 走完末段 167B；扩窗沿用末值",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 22,
+          "locator": "§4.2–4.3 · learning-rate schedule"
+        }
+      },
+      "change": "enriched",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "下一 token 加多 token 预测辅助目标（额外向前预测 1 个 token）；文档级 FIM 比率 0.1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "locator": "§4.1-4.2 Pre-Training",
+          "page": 22
+        }
+      },
+      "after": {
+        "value": "下一 token 预测＋深度 1 的 MTP；前 10T token λ=0.3，后 4.8T λ=0.1；文档级 FIM 比率 0.1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 23,
+          "locator": "§4.2 · MTP schedule；§4.1 FIM"
+        }
+      },
+      "change": "enriched",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v3-base",
+      "name": "DeepSeek-V3 Base",
+      "organization": "deepseek",
+      "field": "precision",
+      "label": "精度",
+      "before": {
+        "value": "FP8 混合精度训练，敏感操作保留 BF16 或 FP32",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "locator": "§3.3.1 Mixed Precision Framework",
+          "page": 15
+        }
+      },
+      "after": {
+        "value": "核心线性 GEMM 用 FP8，敏感算子保留 BF16 / FP32；AdamW 一二阶矩 BF16，主权重和梯度累积 FP32",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v3",
+          "page": 18,
+          "locator": "§3.3.1–3.3.3 · mixed precision"
+        }
+      },
+      "change": "enriched",
+      "reason": "合并系统章节与两阶段扩窗配方，恢复已有可核对的度数、步数和学习率边界。"
+    },
+    {
+      "modelId": "deepseek-v4-flash-base",
+      "name": "DeepSeek-V4-Flash Base",
+      "organization": "deepseek",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "Muon 为主，嵌入、预测头和 RMSNorm 权重用 AdamW",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "locator": "§4.2.2 Training Setups · DeepSeek-V4-Flash",
+          "page": 25
+        }
+      },
+      "after": {
+        "value": "Muon 主组：动量 0.95、衰减 0.1、更新 RMS 0.18。AdamW β=(0.9,0.95)、ε=10⁻²⁰、衰减 0.1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 25,
+          "locator": "§4.2.2 · shared Flash/Pro optimizer settings"
+        },
+        "note": "AdamW 用于 embedding、预测头、RMSNorm 权重，§2.4 还列 mHC 静态偏置和门控系数。"
+      },
+      "change": "enriched",
+      "reason": "补充 V4 正式训练披露的算子精度和并行布局，并从模型与数据设置补足 Flash。"
+    },
+    {
+      "modelId": "deepseek-v4-flash-base",
+      "name": "DeepSeek-V4-Flash Base",
+      "organization": "deepseek",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "训练框架调整 DualPipe 1F1B，使用 EP、长序列 CP 与按完整矩阵分片的 Muon ZeRO",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 20,
+          "locator": "§3.4.1–3.4.3 Training Framework"
+        },
+        "note": "V4 系列共同训练框架，报告未列 Flash／Pro 分别采用的并行组度数。"
+      },
+      "change": "filled",
+      "reason": "补充 V4 正式训练披露的算子精度和并行布局，并从模型与数据设置补足 Flash。"
+    },
+    {
+      "modelId": "deepseek-v4-flash-base",
+      "name": "DeepSeek-V4-Flash Base",
+      "organization": "deepseek",
+      "field": "precision",
+      "label": "精度",
+      "before": null,
+      "after": {
+        "value": "Muon 正交化矩阵乘采用 BF16。MoE 梯度以 BF16 随机舍入交换，在各 rank 用 FP32 求和",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 20,
+          "locator": "§3.4.1 · BF16 Muon GEMMs and MoE gradient reduction"
+        },
+        "note": "局部训练精度披露。主干全矩阵与优化器状态没有完整类型清单。"
+      },
+      "change": "filled",
+      "reason": "补充 V4 正式训练披露的算子精度和并行布局，并从模型与数据设置补足 Flash。"
+    },
+    {
+      "modelId": "deepseek-v4-flash-base",
+      "name": "DeepSeek-V4-Flash Base",
+      "organization": "deepseek",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "使用 MoE、mHC 与多 token 预测的 Transformer",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "locator": "§4.2.1 Model Architectures · DeepSeek-V4-Flash",
+          "page": 24
+        }
+      },
+      "after": {
+        "value": "43 层、宽度 4,096；mHC；所有层使用 MoE，前 3 层 hash 路由；每层 1 共享、256 路由，选 6；MTP 深度 1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 24,
+          "locator": "§4.2.1 · V4-Flash"
+        }
+      },
+      "change": "enriched",
+      "reason": "补充 V4 正式训练披露的算子精度和并行布局，并从模型与数据设置补足 Flash。"
+    },
+    {
+      "modelId": "deepseek-v4-flash-base",
+      "name": "DeepSeek-V4-Flash Base",
+      "organization": "deepseek",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": null,
+      "after": {
+        "value": "继承 V3 tokenizer，加入上下文特殊 token 后仍为 128K；沿用标点拆分和 FIM",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 24,
+          "locator": "§4.1 Data Construction"
+        }
+      },
+      "change": "filled",
+      "reason": "补充 V4 正式训练披露的算子精度和并行布局，并从模型与数据设置补足 Flash。"
+    },
+    {
+      "modelId": "deepseek-v4-flash-base",
+      "name": "DeepSeek-V4-Flash Base",
+      "organization": "deepseek",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "筛除批量生成和模板网页，精选长文；打包保持文档，预训练启用样本级注意力遮罩",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 24,
+          "locator": "§4.1 Data Construction"
+        }
+      },
+      "change": "filled",
+      "reason": "补充 V4 正式训练披露的算子精度和并行布局，并从模型与数据设置补足 Flash。"
+    },
+    {
+      "modelId": "deepseek-v4-pro-base",
+      "name": "DeepSeek-V4-Pro Base",
+      "organization": "deepseek",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "大部分参数用 Muon，嵌入、预测头和 RMSNorm 权重用 AdamW",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "locator": "§4.2.2 Training Setups · DeepSeek-V4-Pro",
+          "page": 25
+        }
+      },
+      "after": {
+        "value": "Muon 主组：动量 0.95、衰减 0.1、更新 RMS 0.18。AdamW β=(0.9,0.95)、ε=10⁻²⁰、衰减 0.1",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 25,
+          "locator": "§4.2.2 · shared Flash/Pro optimizer settings"
+        },
+        "note": "AdamW 用于 embedding、预测头、RMSNorm 权重，§2.4 还列 mHC 静态偏置和门控系数。"
+      },
+      "change": "enriched",
+      "reason": "Pro 继承明确列出的共同优化器和训练框架。区分 Pro 自身峰值与 Flash 的具体预热长度。"
+    },
+    {
+      "modelId": "deepseek-v4-pro-base",
+      "name": "DeepSeek-V4-Pro Base",
+      "organization": "deepseek",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "训练框架调整 DualPipe 1F1B，使用 EP、长序列 CP 与按完整矩阵分片的 Muon ZeRO",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 20,
+          "locator": "§3.4.1–3.4.3 Training Framework"
+        },
+        "note": "V4 系列共同训练框架，报告未列 Flash／Pro 分别采用的并行组度数。"
+      },
+      "change": "filled",
+      "reason": "Pro 继承明确列出的共同优化器和训练框架。区分 Pro 自身峰值与 Flash 的具体预热长度。"
+    },
+    {
+      "modelId": "deepseek-v4-pro-base",
+      "name": "DeepSeek-V4-Pro Base",
+      "organization": "deepseek",
+      "field": "precision",
+      "label": "精度",
+      "before": null,
+      "after": {
+        "value": "Muon 正交化矩阵乘采用 BF16。MoE 梯度以 BF16 随机舍入交换，在各 rank 用 FP32 求和",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 20,
+          "locator": "§3.4.1 · BF16 Muon GEMMs and MoE gradient reduction"
+        },
+        "note": "局部训练精度披露。主干全矩阵与优化器状态没有完整类型清单。"
+      },
+      "change": "filled",
+      "reason": "Pro 继承明确列出的共同优化器和训练框架。区分 Pro 自身峰值与 Flash 的具体预热长度。"
+    },
+    {
+      "modelId": "deepseek-v4-pro-base",
+      "name": "DeepSeek-V4-Pro Base",
+      "organization": "deepseek",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "峰值 2.0 × 10⁻⁴，末值 2.0 × 10⁻⁵",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "locator": "§4.2.2 Training Setups · DeepSeek-V4-Pro",
+          "page": 25
+        }
+      },
+      "after": {
+        "value": "调度大体沿用 Flash；Pro 峰值 2.0×10⁻⁴，末值 2.0×10⁻⁵",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v4",
+          "page": 25,
+          "locator": "§4.2.2 · V4-Pro"
+        }
+      },
+      "change": "enriched",
+      "reason": "Pro 继承明确列出的共同优化器和训练框架。区分 Pro 自身峰值与 Flash 的具体预热长度。"
+    },
+    {
+      "modelId": "deepseek-v41-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "organization": "deepseek",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": null,
+      "after": {
+        "value": "ViT 先独立预训练。骨干从头进行 64K 稀疏训练，28T 后解冻 ViT 联训，34T 后为 1M 序列",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v41",
+          "page": 22,
+          "locator": "§4.2.2 · multimodal pre-training and ViT setup"
+        },
+        "note": "§2.5 说明末归一化与视觉投影在 ViT 解冻前可训练。"
+      },
+      "change": "filled",
+      "reason": "补充 ViT 解冻的时间边界，以及真实用于预训练的并行与查表精度路径。"
+    },
+    {
+      "modelId": "deepseek-v41-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "organization": "deepseek",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "分离式视觉编码器、CP 负载分片、PP 跨级注意力状态共享、Engram 行分片／优化器状态分片",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v41",
+          "page": 17,
+          "locator": "§3.1.1–3.1.3 Training Infrastructure"
+        }
+      },
+      "change": "filled",
+      "reason": "补充 ViT 解冻的时间边界，以及真实用于预训练的并行与查表精度路径。"
+    },
+    {
+      "modelId": "deepseek-v41-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "organization": "deepseek",
+      "field": "precision",
+      "label": "精度",
+      "before": null,
+      "after": {
+        "value": "Engram 表按 FP8 存储与取回，缩放因子与表值直送 GEMM",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v41",
+          "page": 18,
+          "locator": "§3.1.3 Engram · precision"
+        },
+        "note": "局部预训练精度。主 KV 的 FP4 QAT 在后训练 §2.4.4。"
+      },
+      "change": "filled",
+      "reason": "补充 ViT 解冻的时间边界，以及真实用于预训练的并行与查表精度路径。"
+    },
+    {
+      "modelId": "deepseek-v41-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "organization": "deepseek",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "线性变换参数用 Muon，RMSNorm 和其他非矩阵参数用 AdamW，嵌入与预测头用 Sinkhorn-balanced update",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v41",
+          "locator": "§4.2.2 Training Setups",
+          "page": 22
+        }
+      },
+      "after": {
+        "value": "线性矩阵用 Muon（Q/K 按头），非矩阵参数 AdamW，embedding／预测头／Engram 表用 Sinkhorn 平衡；Engram 学习率 5×",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-v41",
+          "page": 22,
+          "locator": "§4.2.2 · optimizer groups"
+        },
+        "note": "AdamW β=(0.9,0.95)、ε=10⁻²⁰；Muon 动量 0.95、衰减 0.1、RMS 系数 0.18；Sinkhorn K=11、τ=10⁻³、ε=10⁻²⁰，零衰减。"
+      },
+      "change": "enriched",
+      "reason": "补充 ViT 解冻的时间边界，以及真实用于预训练的并行与查表精度路径。"
+    },
+    {
+      "modelId": "deepseek-nsa-27b-research",
+      "name": "DeepSeek NSA 27B 研究模型",
+      "organization": "deepseek",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": null,
+      "after": {
+        "value": "8K 序列原生稀疏预训练至收敛 → 32K 文本 YaRN 持续训练；研究另做 32K SFT",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-nsa",
+          "page": 10,
+          "locator": "§4.1 Pretraining Setup"
+        }
+      },
+      "change": "filled",
+      "reason": "单列论文控制模型的预训练与长窗适配路径，8 卡 A100 的算子基准另记。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "batch",
+      "label": "批大小",
+      "before": null,
+      "after": {
+        "value": "1,280 条序列 / 批（4K 预训练）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 33,
+          "locator": "附录 A，表 5 · Batch Size"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "context",
+      "label": "训练上下文",
+      "before": null,
+      "after": {
+        "value": "4,096 token（初始预训练）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 33,
+          "locator": "附录 A，表 5 · Sequence Length"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "主预训练 50,000 步；扩窗 5,000 步",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 33,
+          "locator": "附录 A，表 5；§5.1 Long Context Training"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": null,
+      "after": {
+        "value": "主预训练基础学习率 4×10⁻⁴，Step Decay；Engram 表学习率 5×",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 33,
+          "locator": "附录 A，表 5 · Base Learning Rate"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": null,
+      "after": {
+        "value": "MLA，RoPE θ=10,000",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 33,
+          "locator": "附录 A，表 5 · Attention module and RoPE θ"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": null,
+      "after": {
+        "value": "YaRN 适配 32,768 token；5,000 步、30B 长文本 token，s=10，α=1、β=32、f=0.707",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 12,
+          "locator": "§5.1 Training Details"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "deepseek-engram-27b-research",
+      "name": "DeepSeek Engram-27B 研究模型",
+      "organization": "deepseek",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": null,
+      "after": {
+        "value": "262B token 主预训练 → 对选定检查点以同一协议做 32K 控制扩窗",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "deepseek-engram",
+          "page": 12,
+          "locator": "§5.1 · Training Details and Model Configurations"
+        }
+      },
+      "change": "filled",
+      "reason": "区别附录 A 披露的 4K 主训练配方与 §5.1 披露的 32K 控制扩窗，回填多个此前空字段。"
+    },
+    {
+      "modelId": "qwen1-14b-base",
+      "name": "Qwen-14B Base",
+      "organization": "qwen",
+      "field": "data",
+      "label": "数据配方",
+      "before": null,
+      "after": {
+        "value": "网页、百科、书籍、代码和高质量指令，语种以中文与英文为大宗",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen1",
+          "page": 5,
+          "locator": "§2.1 Data"
+        }
+      },
+      "change": "filled",
+      "reason": "填补初代训练数据与长窗推理字段，保持 2K 训练口径。"
+    },
+    {
+      "modelId": "qwen1-14b-base",
+      "name": "Qwen-14B Base",
+      "organization": "qwen",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": null,
+      "after": {
+        "value": "Dynamic NTK＋LogN＋窗口注意力仅用于推理；报告测试至 16,384 token，PPL 3.42",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen1",
+          "page": 9,
+          "locator": "表 3 · 14B arXiv perplexity"
+        }
+      },
+      "change": "filled",
+      "reason": "填补初代训练数据与长窗推理字段，保持 2K 训练口径。"
+    },
+    {
+      "modelId": "qwen1-14b-base",
+      "name": "Qwen-14B Base",
+      "organization": "qwen",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": null,
+      "after": {
+        "value": "2,048 token 序列自回归预训练；训练后可使用免训练的推理扩窗",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen1",
+          "page": 7,
+          "locator": "§2.4 Training；§2.5 Context Length Extension"
+        }
+      },
+      "change": "filled",
+      "reason": "填补初代训练数据与长窗推理字段，保持 2K 训练口径。"
+    },
+    {
+      "modelId": "qwen1-14b-base",
+      "name": "Qwen-14B Base",
+      "organization": "qwen",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": null,
+      "after": {
+        "value": "40 头，QKV 加 bias，RoPE 逆频率 FP32，使用 FlashAttention",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen1",
+          "page": 7,
+          "locator": "§2.3 Architecture；§2.4 Training"
+        }
+      },
+      "change": "filled",
+      "reason": "填补初代训练数据与长窗推理字段，保持 2K 训练口径。"
+    },
+    {
+      "modelId": "qwen2-57b-a14b-base",
+      "name": "Qwen2-57B-A14B Base",
+      "organization": "qwen",
+      "field": "context",
+      "label": "训练上下文",
+      "before": null,
+      "after": {
+        "value": "系列预训练长序列阶段由 4,096 延长至 32,768，RoPE base 10,000→1,000,000",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen2",
+          "page": 6,
+          "locator": "§3.2 Long-Context Training · series recipe"
+        },
+        "note": "报告在系列层面描述此配方；未把 131,072 推理测试套用到 57B-A14B。"
+      },
+      "change": "filled",
+      "reason": "补充系列共用的去污染及长上下文训练章节，保留 MoE 的 4.5T 接续规模。"
+    },
+    {
+      "modelId": "qwen2-57b-a14b-base",
+      "name": "Qwen2-57B-A14B Base",
+      "organization": "qwen",
+      "field": "data",
+      "label": "数据配方",
+      "before": null,
+      "after": {
+        "value": "扩增高质量代码、数学及多语料，整合高质量多任务指令。57B-A14B 在 7B 稠密初始化后另训 4.5T token",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen2",
+          "page": 6,
+          "locator": "§3.1 Pre-Training Data"
+        }
+      },
+      "change": "filled",
+      "reason": "补充系列共用的去污染及长上下文训练章节，保留 MoE 的 4.5T 接续规模。"
+    },
+    {
+      "modelId": "qwen2-57b-a14b-base",
+      "name": "Qwen2-57B-A14B Base",
+      "organization": "qwen",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "去符号标点后，训练/测试 LCS 长度同时达到 13 且达到较短文本 token 数的 60% 时剔除训练文本",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen2",
+          "page": 19,
+          "locator": "§5.2.6 Contamination Analysis"
+        }
+      },
+      "change": "filled",
+      "reason": "补充系列共用的去污染及长上下文训练章节，保留 MoE 的 4.5T 接续规模。"
+    },
+    {
+      "modelId": "qwen3-235b-a22b-base",
+      "name": "Qwen3-235B-A22B-Base",
+      "organization": "qwen",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": null,
+      "after": {
+        "value": "S2 推理强化阶段加快学习率衰减，三个阶段的调度通过缩放律预测",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3",
+          "page": 4,
+          "locator": "§3.2 Reasoning Stage · accelerated learning-rate decay"
+        },
+        "note": "系列策略。报告未列各规格的峰值、最小值或 warmup 数。"
+      },
+      "change": "filled",
+      "reason": "将 S2 加速衰减纳入比较字段，保持峰值及批量仍待披露。"
+    },
+    {
+      "modelId": "qwen3-30b-a3b-base",
+      "name": "Qwen3-30B-A3B Base",
+      "organization": "qwen",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": null,
+      "after": {
+        "value": "S2 推理强化阶段加快学习率衰减，三个阶段的调度通过缩放律预测",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3",
+          "page": 4,
+          "locator": "§3.2 Reasoning Stage · accelerated learning-rate decay"
+        },
+        "note": "系列策略。报告未列各规格的峰值、最小值或 warmup 数。"
+      },
+      "change": "filled",
+      "reason": "30B-A3B 与 235B-A22B 报告明确共享三阶段方案。"
+    },
+    {
+      "modelId": "qwen3-30b-a3b-base",
+      "name": "Qwen3-30B-A3B Base",
+      "organization": "qwen",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": null,
+      "after": {
+        "value": "S1 通用（超过 30T）→ S2 推理强化（约 5T）→ S3 长上下文（数千亿 token）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3",
+          "page": 4,
+          "locator": "§3.2 Pre-training Stage"
+        }
+      },
+      "change": "filled",
+      "reason": "30B-A3B 与 235B-A22B 报告明确共享三阶段方案。"
+    },
+    {
+      "modelId": "qwen3-30b-a3b-base",
+      "name": "Qwen3-30B-A3B Base",
+      "organization": "qwen",
+      "field": "data",
+      "label": "数据配方",
+      "before": null,
+      "after": {
+        "value": "119 种语言和方言，混合代码、STEM、推理、书籍、多语与合成语料；前代模型识别 PDF 文本并生成训练样本",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3",
+          "page": 4,
+          "locator": "§3.1 Pre-training Data"
+        }
+      },
+      "change": "filled",
+      "reason": "30B-A3B 与 235B-A22B 报告明确共享三阶段方案。"
+    },
+    {
+      "modelId": "qwen2-audio-7b-base",
+      "name": "Qwen2-Audio-7B 基础模型",
+      "organization": "qwen",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "多类识别、翻译、音乐及通用声音任务，图 3 按小时展示分布",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen2-audio",
+          "locator": "§2 Pre-training；图 3",
+          "page": 4
+        }
+      },
+      "after": {
+        "value": "预训练数据：语音 370K 小时、声音 10K 小时、音乐 140K 小时；覆盖识别、翻译、音乐与一般声音任务",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen2-audio",
+          "page": 4,
+          "locator": "图 3 · Statistics (hours) of pre-training dataset"
+        }
+      },
+      "change": "enriched",
+      "reason": "补上 PDF 嵌图中三个柱内标签，保留小时数作数据量口径。"
+    },
+    {
+      "modelId": "qwen25-vl-72b",
+      "name": "Qwen2.5-VL-72B",
+      "organization": "qwen",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "开源与自有 OCR 混以合成数据；600 万真实表格经离线识别，筛低置信、重叠和低单元格密度",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen25-vl",
+          "page": 7,
+          "locator": "§2.2.1 Document and OCR Data"
+        }
+      },
+      "change": "filled",
+      "reason": "动态打包是已有负载均衡策略，实际并行度未披露；以 §2.2.1 的正式数据筛选补清洗字段。"
+    },
+    {
+      "modelId": "qwen3-vl-235b-a22b",
+      "name": "Qwen3-VL-235B-A22B",
+      "organization": "qwen",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "Megatron-LM / PAI-Lingjun；TP、PP、CP、EP、ZeRO-1 DP",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3-vl",
+          "page": 13,
+          "locator": "§4.6 Infrastructure"
+        },
+        "note": "约 10,000 GPU 为系统扩展口径，非 235B-A22B 实际卡数。"
+      },
+      "change": "filled",
+      "reason": "已有专题公开训练并行与损失口径，回填比较并保留框架尺度边界。"
+    },
+    {
+      "modelId": "qwen3-vl-235b-a22b",
+      "name": "Qwen3-VL-235B-A22B",
+      "organization": "qwen",
+      "field": "objective",
+      "label": "训练目标",
+      "before": null,
+      "after": {
+        "value": "多模态训练采用平方根归一的逐 token 损失，平衡文本与多模态数据贡献",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3-vl",
+          "page": 2,
+          "locator": "§1 Introduction · square-root-normalized per-token loss"
+        }
+      },
+      "change": "filled",
+      "reason": "已有专题公开训练并行与损失口径，回填比较并保留框架尺度边界。"
+    },
+    {
+      "modelId": "qwen3-omni-30b-a3b",
+      "name": "Qwen3-Omni-30B-A3B",
+      "organization": "qwen",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": null,
+      "after": {
+        "value": "TM-RoPE 交错三轴频率，音频与影片共用 80 ms 时间格，直接按实际时间 ID 对齐",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen3-omni",
+          "page": 5,
+          "locator": "§2.3 Perceivation · TM-RoPE"
+        }
+      },
+      "change": "filled",
+      "reason": "补齐 Thinker 的时间位置编码，明确 S2 分项是模型训练数据而非独立 AuT 小时。"
+    },
+    {
+      "modelId": "qwen35-omni-plus",
+      "name": "Qwen3.5-Omni-Plus",
+      "organization": "qwen",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": null,
+      "after": {
+        "value": "文本 byte-level BPE 约 250K；音频经 AuT 16× 下采样到 6.25 Hz（160 ms / 编码帧）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen35-omni",
+          "page": 4,
+          "locator": "§2.2–2.3 · AuT and tokenizer"
+        }
+      },
+      "change": "filled",
+      "reason": "补入实际入训练的文本和音频编码、Talker 子目标与 Thinker 时间戳。"
+    },
+    {
+      "modelId": "qwen35-omni-plus",
+      "name": "Qwen3.5-Omni-Plus",
+      "organization": "qwen",
+      "field": "objective",
+      "label": "训练目标",
+      "before": null,
+      "after": {
+        "value": "Thinker 产生文本；Talker 以 ARIA 单流交织文本与语音 RVQ token，由 MTP 预测残差码本",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen35-omni",
+          "page": 5,
+          "locator": "§2.4 Speech Generation"
+        }
+      },
+      "change": "filled",
+      "reason": "补入实际入训练的文本和音频编码、Talker 子目标与 Thinker 时间戳。"
+    },
+    {
+      "modelId": "qwen35-omni-plus",
+      "name": "Qwen3.5-Omni-Plus",
+      "organization": "qwen",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": null,
+      "after": {
+        "value": "TM-RoPE 按 160 ms 刻度对齐音画；视频／音视频时间块加显式秒数时间戳",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen35-omni",
+          "page": 5,
+          "locator": "§2.3 · Audio-visual Timestamp"
+        }
+      },
+      "change": "filled",
+      "reason": "补入实际入训练的文本和音频编码、Talker 子目标与 Thinker 时间戳。"
+    },
+    {
+      "modelId": "qwen35-omni-plus",
+      "name": "Qwen3.5-Omni-Plus",
+      "organization": "qwen",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "Talker 长上下文 CPT 按数据质量分层，选择高质量子集，经 Qwen3-Omni-Captioner 增强",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "qwen35-omni",
+          "page": 8,
+          "locator": "§4.2 · Talker Long-Context Stage"
+        },
+        "note": "Talker 语音训练独立于 Thinker 的多模态配方。"
+      },
+      "change": "filled",
+      "reason": "补入实际入训练的文本和音频编码、Talker 子目标与 Thinker 时间戳。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "英文 Pile；中文 Wudao 和额外网页，MIP 74 个任务数据集",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§2.2 Pre-Training Setup",
+          "page": 4
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "英文 Pile；中文 Wudao 与网页；约 5% MIP。MIP 早期误混 T0 零样本迁移组并漏掉 DeepStruct，约第 23K 步更正，完整任务清单见表 12。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 32,
+          "locator": "附录 C.1；主语料见 p.4 §2.2"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": {
+        "value": "icetk 文本段约 130,000 项，并加入训练目标的专用标记",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "附录 B.1 Tokenization",
+          "page": 24
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "icetk 的约 130,000 项文本词表，SentencePiece Unigram（25GB 中英均分语料）；换行用 20,004，另增任务标记。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 24,
+          "locator": "附录 B.1；语料见 p.23、Unigram 见 p.54 图 21"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "70 层，宽 12,288，DeepNorm、GeGLU",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§2.3 Parallelism and Configurations",
+          "page": 5
+        },
+        "note": "DeepNorm 和 GeGLU 见 p.4 §2.1。",
+        "kind": "reported"
+      },
+      "after": {
+        "value": "70 层，主干宽 12,288，FFN 32,768，96 个注意力头；DeepNorm + GeGLU。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 48,
+          "locator": "表 11；DeepNorm 初始化见 p.4 §2.1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "batch",
+      "label": "批大小",
+      "before": {
+        "value": "全局 192→4,224 样本，首 2.5% 样本提批",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§2.3 Parallelism and Configurations",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "全局批 192→4,224 样本，首约 2.5% 样本提批；步进 24，rampup 5,493,164 累计样本，每卡 micro-batch=1。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 48,
+          "locator": "表 11；比例见 p.5 §2.3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "AdamW β=(0.9,0.95)，WD=0.1，grad clip=1.0",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§2.3 Parallelism and Configurations",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "AdamW β=(0.9,0.95)，ε=1e-8，WD=0.1，grad clip=1.0；attention / hidden dropout 均 0.1。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 48,
+          "locator": "表 11；AdamW 见 p.5 §2.3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "首 0.5% 样本 1e-7→8e-5，之后余弦降 10 倍",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§2.3 Parallelism and Configurations",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "LR 1e-7→8e-5，热身 1,098,632 样本（约 0.5%）；余弦降至 8e-6，lr_decay_samples=197,753,905。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 48,
+          "locator": "表 11；首段起始值见 p.5 §2.3"
+        },
+        "note": "累计样本是调度单位。",
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "precision",
+      "label": "精度",
+      "before": {
+        "value": "FP16 前反向与 FP32 主权重/优化器状态",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§3 Mixed-Precision",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "Apex O2：FP16 前后向，注意力 softmax FP32，FP32 主权重和优化器状态；动态 loss scale 初值 65,536，最低 1。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 48,
+          "locator": "表 11；混精见 p.5 §3，softmax 恢复见 p.54 图 21"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm-130b",
+      "name": "GLM-130B Base",
+      "organization": "glm",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "TP4、PP8、DP，PipeDream-Flush；HFU 43.3%，MFU 32.5%",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "locator": "§2.3 Parallelism and Configurations",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "TP4×PP8×DP24，ZeRO-1，PipeDream-Flush，单层激活重算；HFU 43.3%，MFU 32.5%。",
+        "evidence": {
+          "sourceId": "glm-130b-paper",
+          "page": 48,
+          "locator": "表 11；PipeDream-Flush 和 FLOPs 利用率见 p.5 §2.3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 11 补充生产训练配置。图 21 明确记载 FP32 softmax 替代 PB-Relax，附录 C.1 记载 MIP 数据更正。"
+    },
+    {
+      "modelId": "focus-glm4-9b-chat-1m",
+      "name": "GLM-4-9B-Chat-1M",
+      "organization": "glm",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "GLM-4 框架采用 RMSNorm、SwiGLU 和 GQA",
+        "evidence": {
+          "sourceId": "chatglm-paper",
+          "locator": "§2 Dataset and Architecture",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "GLM-4 架构采用 RMSNorm、SwiGLU 和 GQA；报告设 FFN 中间宽度为主干隐藏宽的 10/3，只保留 QKV bias。",
+        "evidence": {
+          "sourceId": "chatglm-paper",
+          "page": 5,
+          "locator": "§2 Architecture"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "ChatGLM 报告给出 GLM-4 家族为补偿 GQA 参数变化而设置的 FFN 宽度比例。"
+    },
+    {
+      "modelId": "focus-glm45-base",
+      "name": "GLM-4.5-Base",
+      "organization": "glm",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": null,
+      "after": {
+        "value": "词表 151,552 项（GLM-4.5 主模型列）。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A、表 10 · GLM-4.5 Vocabulary Size"
+        },
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "架构表补齐宽度，§2.4 给出序列级均衡、MTP 的生效边界和 Muon 的参数范围。"
+    },
+    {
+      "modelId": "focus-glm45-base",
+      "name": "GLM-4.5-Base",
+      "organization": "glm",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "主语言建模，全部源代码用 FIM，MTP 权重分阶段 0.3→0.1",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "locator": "§2.3–2.4",
+          "page": 5
+        },
+        "note": "代码 FIM 与数据处理见 §2.2。",
+        "kind": "reported"
+      },
+      "after": {
+        "value": "主语言建模，全部源代码用 FIM；MTP λ 为前 15T 的 0.3、之后 0.1；序列级辅助均衡系数 0.0001。",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "page": 5,
+          "locator": "§2.4；代码 FIM 见 §2.2"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "架构表补齐宽度，§2.4 给出序列级均衡、MTP 的生效边界和 Muon 的参数范围。"
+    },
+    {
+      "modelId": "focus-glm45-base",
+      "name": "GLM-4.5-Base",
+      "organization": "glm",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "3 稠密 + 89 MoE 层，另 1 MTP；160 路由专家 top-8，加 1 共享",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "locator": "表 1 两种 GLM-4.5 架构",
+          "page": 3
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "主干宽 5,120；3 层稠密（FFN 12,288）、89 MoE（单专家 FFN 1,536），另 1 MTP；160 路由专家 top-8，加 1 共享。",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "page": 3,
+          "locator": "表 1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "架构表补齐宽度，§2.4 给出序列级均衡、MTP 的生效边界和 Muon 的参数范围。"
+    },
+    {
+      "modelId": "focus-glm45-base",
+      "name": "GLM-4.5-Base",
+      "organization": "glm",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "Muon：5 次 Newton–Schulz、动量 0.95、RMS 0.2，WD 0.1",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "locator": "§2.3–2.4",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "Muon：5 次 Newton–Schulz、动量 0.95、更新 RMS 0.2；词嵌入、bias、RMSNorm 权重排除；WD 0.1，dropout 0。",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "page": 5,
+          "locator": "§2.4 Hyper-Parameters"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "架构表补齐宽度，§2.4 给出序列级均衡、MTP 的生效边界和 Muon 的参数范围。"
+    },
+    {
+      "modelId": "focus-glm45-base",
+      "name": "GLM-4.5-Base",
+      "organization": "glm",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "warm-up 至 2.5e-4，再余弦到 2.5e-5",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "locator": "§2.3–2.4",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "从 0 热身到 2.5e-4，随后余弦衰减至中训结束的 2.5e-5。",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "page": 5,
+          "locator": "§2.4 Hyper-Parameters"
+        },
+        "note": "报告未给主模型热身的步数或 token 数。",
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "架构表补齐宽度，§2.4 给出序列级均衡、MTP 的生效边界和 Muon 的参数范围。"
+    },
+    {
+      "modelId": "focus-glm45-air",
+      "name": "GLM-4.5-Air",
+      "organization": "glm",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "1 稠密 + 45 MoE 层，另 1 MTP；128 路由专家 top-8，加 1 共享",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "locator": "表 1 两种 GLM-4.5 架构",
+          "page": 3
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "主干宽 4,096；1 层稠密（FFN 10,944）、45 MoE（单专家 FFN 1,408），另 1 MTP；128 路由专家 top-8，加 1 共享。",
+        "evidence": {
+          "sourceId": "glm-45-paper",
+          "page": 3,
+          "locator": "表 1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "表 1 独立列出 Air 的主干、稠密 FFN 及每专家宽度。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": null,
+      "after": {
+        "value": "词表 154,880 项。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A、表 10 · GLM-5 Vocabulary Size"
+        },
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "80 层和 256 专家，MTP 多步共享权重",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "locator": "§2–2.1 Training Tokens and Model Size",
+          "page": 4
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "正文称 80 层；表 10 分项为 3 稠密 +75 MoE、另列 1 MTP，主干宽 6,144；256 路由专家取 8，另 1 共享。MTP 多步共享参数。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A、表 10；正文计数见 p.4 §2.1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "MLA 头维 256，DSA 按 token 选择",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "locator": "§2.1; Table 1 MLA, Muon Split and MTP",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "64 头 MLA，QK 头维 192、V 头维 256，Q/KV LoRA 维 2,048/512；DSA 索引器 32 头、头维 128，按 token 选择。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A、表 10"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "Muon Split 逐头正交化 Q/K/V 上投影",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "locator": "§2.1; Table 1 MLA, Muon Split and MTP",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "Muon Split 逐头正交化 Q/K/V 上投影；附录 A 明确预训沿用 GLM-4.5 Muon 及未另列的超参。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A · Hyper-Parameters；拆头见 p.5 §2.1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "主语言建模、参数共享 MTP，并做 DSA 索引器适配",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "locator": "§2.1; Table 1 MLA, Muon Split and MTP",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "主语言建模；3 个 MTP 预测层共享参数；后续先适配 DSA 索引器，再进入稀疏联合续训。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 5,
+          "locator": "§2.1 Multi-token Prediction；DSA 适配见 p.6 §2.1.1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": {
+        "value": "32K: 1T；128K: 500B；200K: 50B token",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "locator": "§2.2–2.3",
+          "page": 8
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "中训 32K: 1T、128K: 500B、200K: 50B token；之后生产 DSA 热身用 202,752 token 的序列。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 8,
+          "locator": "§2.3 Extended context and training scale；DSA 长度见 p.6 §2.1.1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "batch",
+      "label": "批大小",
+      "before": null,
+      "after": {
+        "value": "主训沿用 GLM-4.5 的 batch warm-up；中训后 DSA 索引器热身每步 14 条 × 202,752 token。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A · Hyper-Parameters；DSA 每步序列数见 p.6 §2.1.1"
+        },
+        "note": "附录以继承关系描述主训提批，未另列 GLM-5 独立的批量曲线。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": null,
+      "after": {
+        "value": "预训从 0 热身至 2e-4，余弦降到 4e-5；中训线性至 1e-5；DSA 热身 5e-3→2e-4，稀疏适配恒定 1e-5。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 36,
+          "locator": "附录 A · Hyper-Parameters"
+        },
+        "note": "主预训热身步数未列；DSA 热身独立为 1,000 步。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "中训后 DSA 索引器热身 1,000 步，随后稀疏适配以 20B token 计。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 6,
+          "locator": "§2.1.1 Continued Pre-Training with DSA"
+        },
+        "note": "生产全部阶段的更新步数未列。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-glm5",
+      "name": "GLM-5",
+      "organization": "glm",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "交错 PP、DP 梯度分片、流水线 double buffer 与长序列 CP",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "locator": "§2.4 Training Infrastructure",
+          "page": 9
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "交错 PP，流水线 ZeRO-2 梯度 DP 分片和双缓冲；按层激活卸载/重算；长序列灵活 CP 分组、QKV 分层 all-to-all。",
+        "evidence": {
+          "sourceId": "glm-5-paper",
+          "page": 9,
+          "locator": "§2.4.1；CP 见 p.10 §2.4.2"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录 A 补全主预训、中训与 DSA 学习率；表 10 校正 QK/V 头维与层数分项，同时保留正文层数口径。"
+    },
+    {
+      "modelId": "focus-minimax-text01",
+      "name": "MiniMax-Text-01",
+      "organization": "minimax",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "语言预训、长窗口续训，随后 SFT 与离线/在线 RL",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "图 14、表 6 长窗课程",
+          "page": 25
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "语言预训与长窗口续训，其中初训 MoE 辅助项系数 0.01；后续 SFT 与离线/在线 RL。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 24,
+          "locator": "§4.2 Initial Pre-training；后训见 p.25 §5"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "初训正文和表 6 明确全局提批节点、实际学习率干预与长窗课程，系统式 15–16 定义并行网格。"
+    },
+    {
+      "modelId": "focus-minimax-text01",
+      "name": "MiniMax-Text-01",
+      "organization": "minimax",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "AdamW β=(0.9,0.95)，WD=0.1",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§4.2 Initial Pre-training",
+          "page": 24
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "初训 AdamW β=(0.9,0.95)，WD=0.1；Xavier 初始化，DeepNorm α=(2N)^0.25、β=(8N)^−0.25。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 24,
+          "locator": "§4.2 Initial Pre-training"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "初训正文和表 6 明确全局提批节点、实际学习率干预与长窗课程，系统式 15–16 定义并行网格。"
+    },
+    {
+      "modelId": "focus-minimax-text01",
+      "name": "MiniMax-Text-01",
+      "organization": "minimax",
+      "field": "batch",
+      "label": "批大小",
+      "before": {
+        "value": "16M/32M/64M/128M token，全局批渐进加倍",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§4.2 Initial Pre-training",
+          "page": 24
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "初训全局 16M，69B 后 32M、790B 后 64M、4.7T 后 128M token/步；调度参考临界批量拟合。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 24,
+          "locator": "§4.2 Initial Pre-training、图 13"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "初训正文和表 6 明确全局提批节点、实际学习率干预与长窗课程，系统式 15–16 定义并行网格。"
+    },
+    {
+      "modelId": "focus-minimax-text01",
+      "name": "MiniMax-Text-01",
+      "organization": "minimax",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "500 步热身至 2e-4，后段 1.3e-4，快衰减到 3e-5",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§4.2 Initial Pre-training",
+          "page": 24
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "线性热身 500 步至 2e-4，7.2T token 恒定；梯度异常后再用 1.3e-4 训 3.2T，快衰减段 1T 指数降至 3e-5。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 24,
+          "locator": "§4.2 Initial Pre-training"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "初训正文和表 6 明确全局提批节点、实际学习率干预与长窗课程，系统式 15–16 定义并行网格。"
+    },
+    {
+      "modelId": "focus-minimax-text01",
+      "name": "MiniMax-Text-01",
+      "organization": "minimax",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": {
+        "value": "预训扩至 1M；4M 为 NIAH 外推",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "图 14、表 6 长窗课程",
+          "page": 25
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "长窗续训依次 128K（RoPE base 5M）、512K、1M（后两段 base 10M）；4M 来自 vanilla NIAH 外推。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 25,
+          "locator": "表 6、图 14"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "初训正文和表 6 明确全局提批节点、实际学习率干预与长窗课程，系统式 15–16 定义并行网格。"
+    },
+    {
+      "modelId": "focus-minimax-text01",
+      "name": "MiniMax-Text-01",
+      "organization": "minimax",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "EP/ETP/EDP；Varlen Ring 和 LASP+",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§3.1–3.2，长序列与专家并行",
+          "page": 16
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "两套设备网格 PP×DP×CP×TP 与 PP×EDP×ETP×EP；专家独立 ZeRO。长窗用 Varlen Ring 和 LASP+，后者对样本按 256 token pad。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 15,
+          "locator": "§3.1 式 15–16；长窗口见 p.17–19 §3.2"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "初训正文和表 6 明确全局提批节点、实际学习率干预与长窗课程，系统式 15–16 定义并行网格。"
+    },
+    {
+      "modelId": "focus-minimax-vl01",
+      "name": "MiniMax-VL-01",
+      "organization": "minimax",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "图像描述、视觉指令、真实场景及多轮标注，混合 Text-01 后训练数据",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§6.2.2–6.3 视觉塔与训练阶段",
+          "page": 37
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "视觉塔训练 37B（224²）和 1.2B（336²）图文对，caption 截至 76 token；主模型视觉指令段 420B 多模态 token，以 20:1 混 Text-01 后训数据。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 37,
+          "locator": "§6.2.2 Vision Encoder、§6.3 Stage II"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录式视觉配方按图文对和 token 分账，补充独立训练预算和更新模块。"
+    },
+    {
+      "modelId": "focus-minimax-vl01",
+      "name": "MiniMax-VL-01",
+      "organization": "minimax",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": {
+        "value": "336×336 tiles 与整图缩略图单独编码，连接特征",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§6.2.1 模型组件与动态分辨率",
+          "page": 36
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "输入网格 336×336 至 2016×2016；独立编码 336×336 tiles 与整图 336×336 缩略图后串联。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 36,
+          "locator": "§6.2.1 Overall Architecture"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录式视觉配方按图文对和 token 分账，补充独立训练预算和更新模块。"
+    },
+    {
+      "modelId": "focus-minimax-vl01",
+      "name": "MiniMax-VL-01",
+      "organization": "minimax",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": {
+        "value": "视觉塔 224→336 像素；视觉对齐→视觉指令→用户体验→偏好",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "locator": "§6.2.2–6.3 视觉塔与训练阶段",
+          "page": 37
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "视觉塔 224→336 像素；视觉对齐 80B token（更新 ViT 与 adapter），视觉指令 420B（全参数）；用户体验数据 44.8B 用一轮，偏好 DPO 40K 图文对。",
+        "evidence": {
+          "sourceId": "minimax-01-paper",
+          "page": 37,
+          "locator": "§6.2.2、§6.3 Stage I–IV"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "附录式视觉配方按图文对和 token 分账，补充独立训练预算和更新模块。"
+    },
+    {
+      "modelId": "focus-minimax-m1-40k",
+      "name": "MiniMax-M1-40K",
+      "organization": "minimax",
+      "field": "batch",
+      "label": "批大小",
+      "before": null,
+      "after": {
+        "value": "M1 共用续训重排并行以支持更大的训练微批。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Training Recipe"
+        },
+        "note": "微批数值、全局批量未列。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "明确 40K 和 80K 权重共用的续训细节，单列训练微批和生成预算。"
+    },
+    {
+      "modelId": "focus-minimax-m1-40k",
+      "name": "MiniMax-M1-40K",
+      "organization": "minimax",
+      "field": "context",
+      "label": "训练上下文",
+      "before": {
+        "value": "续训长窗由 32K 扩至 1M token",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "locator": "§2.1–2.2",
+          "page": 4
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "M1 共用续训按四阶段从 32K 扩到 1M token。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Long Context Extension"
+        },
+        "note": "40K 是该发布分支的最大生成预算。",
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "明确 40K 和 80K 权重共用的续训细节，单列训练微批和生成预算。"
+    },
+    {
+      "modelId": "focus-minimax-m1-40k",
+      "name": "MiniMax-M1-40K",
+      "organization": "minimax",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "M1 共用续训调整了并行策略，以允许更大的训练微批并减轻路由辅助损失负担。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Training Recipe"
+        },
+        "note": "未列并行各维度。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "明确 40K 和 80K 权重共用的续训细节，单列训练微批和生成预算。"
+    },
+    {
+      "modelId": "focus-minimax-m1-80k",
+      "name": "MiniMax-M1-80K",
+      "organization": "minimax",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "继续使用 40K 版辅助过滤长 RL 任务，并分难度调整数据",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "locator": "§4.3 长生成预算课程",
+          "page": 12
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "共用续训中，STEM、代码、书籍与推理约 70%，自然 QA 做语义去重；长 RL 任务用 40K 分支辅助过滤并按难度调混。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Training Data；RL 任务过滤见 p.12 §4.3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§2.1 给共用续训微批调整、学习率与四阶段扩窗。保留已记录的 RL 生成配置。"
+    },
+    {
+      "modelId": "focus-minimax-m1-80k",
+      "name": "MiniMax-M1-80K",
+      "organization": "minimax",
+      "field": "batch",
+      "label": "批大小",
+      "before": null,
+      "after": {
+        "value": "M1 共用续训重排并行以支持更大的训练微批。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Training Recipe"
+        },
+        "note": "微批数值、全局批量未列。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "§2.1 给共用续训微批调整、学习率与四阶段扩窗。保留已记录的 RL 生成配置。"
+    },
+    {
+      "modelId": "focus-minimax-m1-80k",
+      "name": "MiniMax-M1-80K",
+      "organization": "minimax",
+      "field": "context",
+      "label": "训练上下文",
+      "before": {
+        "value": "M1 续训依次扩窗至 1M token",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "locator": "§2.1–2.2",
+          "page": 4
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "M1 共用续训按四阶段从 32K 扩到 1M token。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Long Context Extension"
+        },
+        "note": "80K 是该发布分支的最大生成预算。",
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§2.1 给共用续训微批调整、学习率与四阶段扩窗。保留已记录的 RL 生成配置。"
+    },
+    {
+      "modelId": "focus-minimax-m1-80k",
+      "name": "MiniMax-M1-80K",
+      "organization": "minimax",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": null,
+      "after": {
+        "value": "M1 共用续训前 2.5T token 恒定 8e-5，后 5T 随调度衰减至 8e-6。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Training Recipe"
+        },
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "§2.1 给共用续训微批调整、学习率与四阶段扩窗。保留已记录的 RL 生成配置。"
+    },
+    {
+      "modelId": "focus-minimax-m1-80k",
+      "name": "MiniMax-M1-80K",
+      "organization": "minimax",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "M1 共用续训调整了并行策略，以允许更大的训练微批并减轻路由辅助损失负担。",
+        "evidence": {
+          "sourceId": "minimax-m1-paper",
+          "page": 4,
+          "locator": "§2.1 Training Recipe"
+        },
+        "note": "未列并行各维度。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "§2.1 给共用续训微批调整、学习率与四阶段扩窗。保留已记录的 RL 生成配置。"
+    },
+    {
+      "modelId": "focus-minimax-m2",
+      "name": "MiniMax-M2",
+      "organization": "minimax",
+      "field": "tokens",
+      "label": "训练数据量",
+      "before": {
+        "value": "29.2T 预训练 token",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "locator": "§2.1 M2 架构与基础预训练",
+          "page": 3
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "基础预训 29.2T token，其中恒定段 19.9T，衰减段 9.3T（短文本与长上下文混合）。",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "page": 6,
+          "locator": "§3 Data Distribution / Long-Context Extension"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§3 将 29.2T 预训拆解为恒定与衰减阶段，并列出由 8K 开始的三档窗口和阶段数据。"
+    },
+    {
+      "modelId": "focus-minimax-m2",
+      "name": "MiniMax-M2",
+      "organization": "minimax",
+      "field": "context",
+      "label": "训练上下文",
+      "before": {
+        "value": "基础预训练最大 192K token",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "locator": "§2.1 M2 架构与基础预训练",
+          "page": 3
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "基础预训窗口 8K→32K→192K；衰减段同时放入长上下文与短文本数据。",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "page": 6,
+          "locator": "§3 Long-Context Extension"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§3 将 29.2T 预训拆解为恒定与衰减阶段，并列出由 8K 开始的三档窗口和阶段数据。"
+    },
+    {
+      "modelId": "focus-minimax-m2",
+      "name": "MiniMax-M2",
+      "organization": "minimax",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "网页、学术、书籍、代码与结构化问答",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "locator": "§3 Pre-Training Data",
+          "page": 6
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "网页、学术、书籍、代码与结构化 QA；上采样代码、数学、STEM。长文样本用关联文档打包、长 PDF 和高质代码串联。",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "page": 7,
+          "locator": "§3 Long-Context Extension；基础配比见 p.6 §3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§3 将 29.2T 预训拆解为恒定与衰减阶段，并列出由 8K 开始的三档窗口和阶段数据。"
+    },
+    {
+      "modelId": "focus-minimax-m2",
+      "name": "MiniMax-M2",
+      "organization": "minimax",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "62 层，宽 3,072，256 路由专家 top-8",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "locator": "§2.1 M2 架构与基础预训练",
+          "page": 3
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "62 层，主干宽 3,072，256 个路由专家 top-8；sigmoid 门控与模型联训的专家路由偏置。",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "page": 3,
+          "locator": "§2.1–2.2.1 architecture and routing"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§3 将 29.2T 预训拆解为恒定与衰减阶段，并列出由 8K 开始的三档窗口和阶段数据。"
+    },
+    {
+      "modelId": "focus-minimax-m2",
+      "name": "MiniMax-M2",
+      "organization": "minimax",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": {
+        "value": "MTP 1→3，复制主模型初始化，先冻结主干再联训",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "locator": "§2.3 MTP 时序及权重",
+          "page": 5
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "恒定段 19.9T→衰减段 9.3T；衰减期 MTP 1→3，复制主模型初始化，短期只训 MTP 再联训；全程冻结效果较差。",
+        "evidence": {
+          "sourceId": "minimax-m2-paper",
+          "page": 5,
+          "locator": "§2.3；全程冻结结果和预算见 p.6 §2.3、§3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "§3 将 29.2T 预训拆解为恒定与衰减阶段，并列出由 8K 开始的三档窗口和阶段数据。"
+    },
+    {
+      "modelId": "focus-minimax-m25",
+      "name": "MiniMax-M2.5",
+      "organization": "minimax",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "发布配置 48 Q 头 / 8 KV 头",
+        "evidence": {
+          "sourceId": "minimax-m25-config",
+          "locator": "config.json，开放 checkpoint 配置"
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "发布配置 48 Q / 8 KV 头，头维 128；64 个旋转维，RoPE θ=5,000,000，per_layer QK norm。",
+        "evidence": {
+          "sourceId": "minimax-m25-config",
+          "locator": "config.json · head_dim / rotary_dim / qk_norm_type / quantization_config / num_mtp_modules"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "发布配置补充 M2.5 权重可验证的算子尺寸和量化范围，阶段保持为发布 checkpoint。"
+    },
+    {
+      "modelId": "focus-minimax-m25",
+      "name": "MiniMax-M2.5",
+      "organization": "minimax",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "MiniMaxM2ForCausalLM，62 层，3,072 宽，256 本地专家 top-8",
+        "evidence": {
+          "sourceId": "minimax-m25-config",
+          "locator": "config.json，开放 checkpoint 配置"
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "MiniMaxM2ForCausalLM，62 层、3,072 主干宽，256 本地专家 top-8、专家 FFN 宽 1,536；发布配置 MTP 模块 3 个。",
+        "evidence": {
+          "sourceId": "minimax-m25-config",
+          "locator": "config.json · head_dim / rotary_dim / qk_norm_type / quantization_config / num_mtp_modules"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "发布配置补充 M2.5 权重可验证的算子尺寸和量化范围，阶段保持为发布 checkpoint。"
+    },
+    {
+      "modelId": "focus-minimax-m25",
+      "name": "MiniMax-M2.5",
+      "organization": "minimax",
+      "field": "precision",
+      "label": "精度",
+      "before": {
+        "value": "发布 config 使用 FP8 量化设置",
+        "evidence": {
+          "sourceId": "minimax-m25-config",
+          "locator": "config.json，开放 checkpoint 配置"
+        },
+        "note": "权重部署配置；不用于推断预训算子 dtype。",
+        "kind": "reported"
+      },
+      "after": {
+        "value": "发布 config 使用 E4M3FN FP8、128×128 权重块、动态 activation scheme；gate、e_score_correction_bias、lm_head 排除转换。",
+        "evidence": {
+          "sourceId": "minimax-m25-config",
+          "locator": "config.json · head_dim / rotary_dim / qk_norm_type / quantization_config / num_mtp_modules"
+        },
+        "note": "部署权重设置。",
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "发布配置补充 M2.5 权重可验证的算子尺寸和量化范围，阶段保持为发布 checkpoint。"
+    },
+    {
+      "modelId": "focus-moonlight-base",
+      "name": "Moonlight-16B-A3B Base",
+      "organization": "kimi",
+      "field": "architecture",
+      "label": "架构",
+      "before": {
+        "value": "基于 DeepSeek-V3-small、按附录 C 作小改动的 MoE",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "locator": "§3.3 Moonlight 架构与预训练",
+          "page": 7
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "基于 DeepSeek-V3-Small 的 MoE；生产未加 MTP 层，路由门控输出 scale=2.446。",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "page": 15,
+          "locator": "附录 C；生产架构见 p.7 §3.3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "生产配方明确两次热身和矩阵超参，附录 C、D 记载删掉 MTP 和 RMSNorm γ 权重衰减。"
+    },
+    {
+      "modelId": "focus-moonlight-base",
+      "name": "Moonlight-16B-A3B Base",
+      "organization": "kimi",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "语言预训练，先温升、再主衰减、后 cooldown",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "locator": "§3.3 后续训练阶段",
+          "page": 8
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "语言预训练；无 MTP 附加层。训练分热身、主衰减和 cooldown。",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "page": 15,
+          "locator": "附录 C · Multi-token Prediction；课程见 p.7–8 §3.3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "生产配方明确两次热身和矩阵超参，附录 C、D 记载删掉 MTP 和 RMSNorm γ 权重衰减。"
+    },
+    {
+      "modelId": "focus-moonlight-base",
+      "name": "Moonlight-16B-A3B Base",
+      "organization": "kimi",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "加权重衰减的 Muon，矩阵更新 RMS 目标 0.2",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "locator": "§2.3–2.4 Weight Decay and RMS",
+          "page": 4
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "矩阵 Muon（Newton–Schulz 5 步、动量 0.95、RMS 0.2），AdamW 处理嵌入、LM head 等例外；WD 0.1，RMSNorm γ 也衰减。",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "page": 4,
+          "locator": "§2.2、Other Hyper-parameters；WD 见 p.7 §3.3 和 p.16 附录 D"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "生产配方明确两次热身和矩阵超参，附录 C、D 记载删掉 MTP 和 RMSNorm γ 权重衰减。"
+    },
+    {
+      "modelId": "focus-moonlight-base",
+      "name": "Moonlight-16B-A3B Base",
+      "organization": "kimi",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "热身 4.2e-4，余弦到 4.2e-5，cooldown 先升 1e-4 再线性降至 0",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "locator": "§3.3 后续训练阶段",
+          "page": 8
+        },
+        "note": "初次 warm-up 细节见 p.7。",
+        "kind": "reported"
+      },
+      "after": {
+        "value": "0–33B 中 2,000 步线性热身至 4.2e-4，33B–5.2T 余弦降至 4.2e-5；末 500B 先用 100 步升至 1e-4 再线性降至 0。",
+        "evidence": {
+          "sourceId": "moonlight-muon",
+          "page": 8,
+          "locator": "§3.3 Pretraining Stages 2–3；首次热身见 p.7"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "生产配方明确两次热身和矩阵超参，附录 C、D 记载删掉 MTP 和 RMSNorm γ 权重衰减。"
+    },
+    {
+      "modelId": "focus-kimi-k2-base",
+      "name": "Kimi-K2-Base",
+      "organization": "kimi",
+      "field": "activeParameters",
+      "label": "激活参数",
+      "before": {
+        "value": "约 32B",
+        "evidence": {
+          "sourceId": "kimi-k2-paper",
+          "locator": "§2.3、表 2",
+          "page": 6
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "32.6B 激活（表 2）；摘要约称 32B。",
+        "evidence": {
+          "sourceId": "kimi-k2-paper",
+          "page": 6,
+          "locator": "表 2 · Architectural comparison"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "保留表 2 的 32.6B 精度，用已披露 token 和批量计算更新步数量级，并保留基数与尾段关系限制。"
+    },
+    {
+      "modelId": "focus-kimi-k2-base",
+      "name": "Kimi-K2-Base",
+      "organization": "kimi",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": null,
+      "after": {
+        "value": "官方模型卡词表 160K。",
+        "evidence": {
+          "sourceId": "kimi-k2-release",
+          "locator": "Model Variants / Model Summary · Vocabulary Size"
+        },
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "保留表 2 的 32.6B 精度，用已披露 token 和批量计算更新步数量级，并保留基数与尾段关系限制。"
+    },
+    {
+      "modelId": "focus-kimi-k2-base",
+      "name": "Kimi-K2-Base",
+      "organization": "kimi",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "约 23.1 万步，按 §2.5 主曲线的近似 15.5T token ÷ 67M token/步。",
+        "kind": "derived",
+        "evidence": {
+          "sourceId": "kimi-k2-paper",
+          "page": 9,
+          "locator": "§2.5 Training recipe"
+        },
+        "note": "估算约 231,343 次。保留报告四舍五入精度，未另加尾段。"
+      },
+      "change": "filled",
+      "reason": "保留表 2 的 32.6B 精度，用已披露 token 和批量计算更新步数量级，并保留基数与尾段关系限制。"
+    },
+    {
+      "modelId": "focus-kimi-k2-base",
+      "name": "Kimi-K2-Base",
+      "organization": "kimi",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "MuonClip：RMS、WD、每头 QK-Clip，τ=100",
+        "evidence": {
+          "sourceId": "kimi-k2-paper",
+          "locator": "算法 1 与图 2",
+          "page": 4
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "MuonClip：矩阵更新 RMS 0.2、WD=0.1，2D 更新按 √max(n,m) 调尺度；Muon 更新后逐头裁剪，τ=100。",
+        "evidence": {
+          "sourceId": "kimi-k2-paper",
+          "page": 4,
+          "locator": "算法 1；主预训 WD 见 p.9 §2.5"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "保留表 2 的 32.6B 精度，用已披露 token 和批量计算更新步数量级，并保留基数与尾段关系限制。"
+    },
+    {
+      "modelId": "focus-kimi-k2-instruct",
+      "name": "Kimi-K2-Instruct",
+      "organization": "kimi",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": null,
+      "after": {
+        "value": "官方模型卡词表 160K。",
+        "evidence": {
+          "sourceId": "kimi-k2-release",
+          "locator": "Model Variants / Model Summary · Vocabulary Size"
+        },
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "初始 K2 模型卡同时定义 Base 与 Instruct 版本，模型表给两者使用的词表大小。"
+    },
+    {
+      "modelId": "focus-kimi-k25",
+      "name": "Kimi K2.5",
+      "organization": "kimi",
+      "field": "hardware",
+      "label": "训练硬件",
+      "before": null,
+      "after": {
+        "value": "NVIDIA H800，节点间 8×400 Gbps RoCE；训练布局支持节点数是 32 的倍数。",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "page": 23,
+          "locator": "附录 C · Infra"
+        },
+        "note": "未列生产总节点数与累计卡时。",
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "补入附录 C 明确披露的训练硬件、并行布局与激活存储，保持视觉单训和投影短训边界。"
+    },
+    {
+      "modelId": "focus-kimi-k25",
+      "name": "Kimi K2.5",
+      "organization": "kimi",
+      "field": "precision",
+      "label": "精度",
+      "before": null,
+      "after": {
+        "value": "选择性重算 LayerNorm、SwiGLU、MLA 上投影；不敏感激活以 FP8-E4M3 保存，其余卸载至 CPU。",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "page": 23,
+          "locator": "附录 C · Infra"
+        },
+        "kind": "reported"
+      },
+      "change": "filled",
+      "reason": "补入附录 C 明确披露的训练硬件、并行布局与激活存储，保持视觉单训和投影短训边界。"
+    },
+    {
+      "modelId": "focus-kimi-k25",
+      "name": "Kimi K2.5",
+      "organization": "kimi",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "视觉各卡复制，前向均衡后汇 PP-0、主干正反、视觉重算反传",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "locator": "§4.5.1 DEP",
+          "page": 10
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "PP16（带虚拟 stage）、EP16、ZeRO-1 DP，交错 1F1B 重叠 EP all-to-all；DEP 分视觉前向、主干训练、视觉重算反传。",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "page": 23,
+          "locator": "附录 C · Infra；DEP 见 p.10 §4.5.1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "补入附录 C 明确披露的训练硬件、并行布局与激活存储，保持视觉单训和投影短训边界。"
+    },
+    {
+      "modelId": "focus-kimi-k25",
+      "name": "Kimi K2.5",
+      "organization": "kimi",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": {
+        "value": "视觉对齐、投影短训、联合预训、长窗中训、SFT、联合 RL",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "locator": "§4.3 Joint Training, §4.4 SFT & RL",
+          "page": 8
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "MoonViT-3D 先对齐 Moonlight、仅 caption CE；短训只更新 MLP 投影，接 K2 后联合预训与长窗中训更新 ViT+LLM；再 SFT、联合 RL。",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "page": 7,
+          "locator": "表 3、§4.3；后训见 p.8 §4.4"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "补入附录 C 明确披露的训练硬件、并行布局与激活存储，保持视觉单训和投影短训边界。"
+    },
+    {
+      "modelId": "focus-kimi-k25",
+      "name": "Kimi K2.5",
+      "organization": "kimi",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": {
+        "value": "中训由 32,768 逐步至 262,144 token",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "locator": "表 3、§4.2–4.3",
+          "page": 7
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "中训 32,768→262,144 token，用 YaRN 逐级激活；表 3 给出 500B→200B 对应阶段口径。",
+        "evidence": {
+          "sourceId": "kimi-k25-paper",
+          "page": 8,
+          "locator": "§4.3 Joint Training Stages；阶段与 token 见 p.7 表 3"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "补入附录 C 明确披露的训练硬件、并行布局与激活存储，保持视觉单训和投影短训边界。"
+    },
+    {
+      "modelId": "focus-kimi-k3",
+      "name": "Kimi K3",
+      "organization": "kimi",
+      "field": "precision",
+      "label": "精度",
+      "before": {
+        "value": "后训练专家 MXFP4 权重、MXFP8 输入激活",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "locator": "§4.1.4 MXFP4 quantization-aware post-training",
+          "page": 14
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "预训练多数激活按块 FP8 存储后卸载、Gated MLA 输出保留 FP32；SFT 起 QAT 专家权重 MXFP4、输入激活 MXFP8。",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "page": 20,
+          "locator": "§5.2.2；MLA 输出见 p.6 §2.1.2，QAT 见 p.14 §4.1.4"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "基础训练的 FP8 激活存储与 FP32 Gated MLA 输出被先前只列 QAT 的精度字段遗漏，补足两套口径。"
+    },
+    {
+      "modelId": "focus-kimi-k3",
+      "name": "Kimi K3",
+      "organization": "kimi",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": {
+        "value": "词表 160K；视觉 patch size 14",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "locator": "表 1、§3.3",
+          "page": 11
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "词表 160K；视觉 patch=14，投影前 2×2 下采样，视觉 token 数缩为 1/4。",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "page": 10,
+          "locator": "§2.4 MoonViT-V2；词表与 patch size 见 p.11 表 1"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "基础训练的 FP8 激活存储与 FP32 Gated MLA 输出被先前只列 QAT 的精度字段遗漏，补足两套口径。"
+    },
+    {
+      "modelId": "focus-kimi-k3",
+      "name": "Kimi K3",
+      "organization": "kimi",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "虚拟 PP、EP、ZeRO-1 DP、流水线 ZeRO-2、CP/KCP",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "locator": "§5.1.2、§5.2",
+          "page": 18
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "虚拟 PP、EP、ZeRO-1 DP、流水线 ZeRO-2（GPU 双梯度缓冲、CPU 分片），CP/KCP；KCP 单次 all-gather 交换段状态与转移矩阵。",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "page": 20,
+          "locator": "§5.2.2；布局和 KCP 见 p.18 §5.1.2–5.2"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "基础训练的 FP8 激活存储与 FP32 Gated MLA 输出被先前只列 QAT 的精度字段遗漏，补足两套口径。"
+    },
+    {
+      "modelId": "focus-kimi-k3",
+      "name": "Kimi K3",
+      "organization": "kimi",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "cosine decay，1% 线性 warmup，WD 0.1",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "locator": "表 1、§3.3",
+          "page": 11
+        },
+        "kind": "reported"
+      },
+      "after": {
+        "value": "cosine decay，1% 线性热身，WD 0.1；cosine 与 WSD 在同最低 LR 下独立搜索峰值和 batch 后比较。",
+        "evidence": {
+          "sourceId": "kimi-k3-paper",
+          "page": 11,
+          "locator": "§3.3 Training Recipe；对照见 p.10 §3.2"
+        },
+        "kind": "reported"
+      },
+      "change": "enriched",
+      "reason": "基础训练的 FP8 激活存储与 FP32 Gated MLA 输出被先前只列 QAT 的精度字段遗漏，补足两套口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": null,
+      "after": {
+        "value": "Adam β₁=0.9、β₂=0.95、ε=10⁻⁸；全局范数裁剪 1.0，权重衰减 0.1。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B · Details of Model Training",
+          "page": 43
+        }
+      },
+      "change": "filled",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "6 × 10⁻⁵（表列值）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "表 2.1 · GPT-3 175B",
+          "page": 8
+        }
+      },
+      "after": {
+        "value": "峰值 6×10⁻⁵；前 375M token 线性预热，至 260B 余弦降到峰值 10%，余下固定。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B · Details of Model Training",
+          "page": 43
+        },
+        "note": "峰值为表 2.1 的 175B 行。"
+      },
+      "change": "enriched",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "batch",
+      "label": "批大小",
+      "before": {
+        "value": "3.2M token / 批",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "表 2.1 · GPT-3 175B",
+          "page": 8
+        }
+      },
+      "after": {
+        "value": "目标全局批量 3.2M token；从 32K 线性增到满批，系列按规模用前 4B–12B token 完成。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B · Details of Model Training",
+          "page": 43
+        },
+        "note": "附录未逐个给爬坡结束 token；3.2M 为表 2.1 的 175B 行。"
+      },
+      "change": "enriched",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "过滤后的 Common Crawl、WebText2、Books1/2 和 Wikipedia",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "表 2.2 Training Data",
+          "page": 9
+        }
+      },
+      "after": {
+        "value": "Common Crawl / WebText2 / Books1 / Books2 / 英文 Wikipedia，样本权重依次为 60/22/8/8/3%（表列约数）；对应 0.44/2.9/1.9/0.43/3.4 轮。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "§2.2 · 表 2.2",
+          "page": 9
+        }
+      },
+      "change": "enriched",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": {
+        "value": "按与优质参考语料的相似度过滤 Common Crawl，对文档做模糊去重",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "§2.2 Training Dataset",
+          "page": 8
+        }
+      },
+      "after": {
+        "value": "Common Crawl 质量分类器评分后按 Pareto(α=9) 重采样，再做 MinHashLSH（10 个哈希）文档模糊去重。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 A · Details of Common Crawl Filtering",
+          "page": 43
+        },
+        "note": "附录 C 另有 13-gram 基准去污染，论文承认实现漏掉部分重合。"
+      },
+      "change": "enriched",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "自回归语言建模，预测下一个 token",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "§1 Introduction；§2 Approach",
+          "page": 4
+        }
+      },
+      "after": {
+        "value": "自回归预测下一 token；长 2,048 的序列可拼接多文档，用结束符分隔，无额外文档级注意力掩码。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B · Details of Model Training",
+          "page": 43
+        }
+      },
+      "change": "enriched",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-175b",
+      "name": "GPT-3 175B",
+      "organization": "openai",
+      "field": "flops",
+      "label": "计算量",
+      "before": null,
+      "after": {
+        "value": "约 3.14×10²³ FLOPs（3.64×10³ PFLOP/s·天）。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 D · 表 D.1",
+          "page": 46
+        },
+        "note": "表 D.1 模型估计忽略注意力运算。"
+      },
+      "change": "filled",
+      "reason": "从附录 A/B/D 补到比较表，保留架构、数据源和目标批量的原口径。"
+    },
+    {
+      "modelId": "gpt3-13b",
+      "name": "GPT-3 13B",
+      "organization": "openai",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "1.0e-4；前 375M token 线性暖启动；260B 时降至 10%。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B Details of Model Training",
+          "page": 43
+        }
+      },
+      "after": {
+        "value": "峰值 1×10⁻⁴；前 375M token 线性预热，至 260B 余弦降到峰值 10%，余下固定。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B · Details of Model Training",
+          "page": 43
+        },
+        "note": "峰值为表 2.1 的 13B 行。"
+      },
+      "change": "enriched",
+      "reason": "补表 D.1，并补齐模型对应的整段调度与明确的采样配方。"
+    },
+    {
+      "modelId": "gpt3-13b",
+      "name": "GPT-3 13B",
+      "organization": "openai",
+      "field": "batch",
+      "label": "批大小",
+      "before": {
+        "value": "目标全局批量 2M token，起始为 32K，线性增加。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "§2.1 表 2.1",
+          "page": 8
+        }
+      },
+      "after": {
+        "value": "目标全局批量 2M token；从 32K 线性增到满批，系列按规模用前 4B–12B token 完成。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 B · Details of Model Training",
+          "page": 43
+        },
+        "note": "附录未逐个给爬坡结束 token；2M 为表 2.1 的 13B 行。"
+      },
+      "change": "enriched",
+      "reason": "补表 D.1，并补齐模型对应的整段调度与明确的采样配方。"
+    },
+    {
+      "modelId": "gpt3-13b",
+      "name": "GPT-3 13B",
+      "organization": "openai",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "过滤 Common Crawl、WebText2、Books1/2、Wikipedia；见表 2.2。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "§2.2–2.3 表 2.2",
+          "page": 9
+        }
+      },
+      "after": {
+        "value": "Common Crawl / WebText2 / Books1 / Books2 / 英文 Wikipedia，样本权重依次为 60/22/8/8/3%（表列约数）；对应 0.44/2.9/1.9/0.43/3.4 轮。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "§2.2 · 表 2.2",
+          "page": 9
+        }
+      },
+      "change": "enriched",
+      "reason": "补表 D.1，并补齐模型对应的整段调度与明确的采样配方。"
+    },
+    {
+      "modelId": "gpt3-13b",
+      "name": "GPT-3 13B",
+      "organization": "openai",
+      "field": "flops",
+      "label": "计算量",
+      "before": null,
+      "after": {
+        "value": "约 2.31×10²² FLOPs（268 PFLOP/s·天）。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt3",
+          "locator": "附录 D · 表 D.1",
+          "page": 46
+        },
+        "note": "表 D.1 模型估计忽略注意力运算。"
+      },
+      "change": "filled",
+      "reason": "补表 D.1，并补齐模型对应的整段调度与明确的采样配方。"
+    },
+    {
+      "modelId": "gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "organization": "openai",
+      "field": "precision",
+      "label": "精度",
+      "before": {
+        "value": "后训练阶段 MoE 权重量化至 MXFP4，含比例因子的均摊为 4.25 bit/参数",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gptoss",
+          "locator": "§2 表 1、§2.1–2.2（印刷页 4）",
+          "page": 5
+        }
+      },
+      "after": {
+        "value": "后训练量化 MoE 专家权重（占总参数九成以上）至 MXFP4，均摊 4.25 bit/专家参数；预训练运算、梯度和状态精度未列。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gptoss",
+          "locator": "§2.1 · Quantization；表 1",
+          "page": 5
+        }
+      },
+      "change": "enriched",
+      "reason": "将预训练设备和后训练 MXFP4 的计量范围写清，并补充专家权重口径。"
+    },
+    {
+      "modelId": "gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "organization": "openai",
+      "field": "precision",
+      "label": "精度",
+      "before": {
+        "value": "后训练阶段 MoE 权重量化至 MXFP4，含比例因子的均摊为 4.25 bit/参数",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gptoss",
+          "locator": "§2 表 1、§2.1–2.2（印刷页 4）",
+          "page": 5
+        }
+      },
+      "after": {
+        "value": "后训练量化 MoE 专家权重（占总参数九成以上）至 MXFP4，均摊 4.25 bit/专家参数；预训练运算、梯度和状态精度未列。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gptoss",
+          "locator": "§2.1 · Quantization；表 1",
+          "page": 5
+        }
+      },
+      "change": "enriched",
+      "reason": "将预训练设备和后训练 MXFP4 的计量范围写清，并补充专家权重口径。"
+    },
+    {
+      "modelId": "gpt4o-2024",
+      "name": "GPT-4o（首发系统卡）",
+      "organization": "openai",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "训练数据通过隐私过滤削减个人信息，并按图像指纹移除提出退出请求的匹配图像。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt4o",
+          "locator": "§2 · Model Data and Training",
+          "page": 2
+        }
+      },
+      "change": "filled",
+      "reason": "系统卡给出了图像退出请求的训练语料去重处理。"
+    },
+    {
+      "modelId": "gpt5-thinking-2025",
+      "name": "gpt-5-thinking（首发系统卡）",
+      "organization": "openai",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "训练数据过滤削减个人信息，并采用 Moderation API 与安全分类器。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gpt5",
+          "locator": "§2 · Model Data and Training",
+          "page": 6
+        },
+        "note": "报告未提供各资料来源的抽样比例或去重阈值。"
+      },
+      "change": "filled",
+      "reason": "保留系统卡披露的家族级资料筛选。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "tokens",
+      "label": "训练数据量",
+      "before": {
+        "value": "780B token，三个模型均训练 1 epoch。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§3 Training Dataset",
+          "page": 6
+        }
+      },
+      "after": {
+        "value": "540B 评估检查点为 780B token；8B 同为 780B，62B 因检查点误选使用 795B。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§6.8 · Analysis, 评估检查点选择",
+          "page": 34
+        },
+        "note": "正文 §3.1 描述共同语料顺序和一轮训练；附录表 22 的估算沿用评估检查点口径。"
+      },
+      "change": "enriched",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "255K 个训练步（540B 结束点）；批量在 50K 和 115K 步翻倍。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 · Training Setup",
+          "page": 10
+        }
+      },
+      "change": "filled",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "optimizer",
+      "label": "优化器",
+      "before": {
+        "value": "Adafactor 不做矩阵分解；β₁=0.9，β₂=1−step⁻⁰·⁸，全局梯度范数剪裁 1.0。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 Training Setup",
+          "page": 10
+        }
+      },
+      "after": {
+        "value": "Adafactor 不分解矩阵，按参数 RMS 缩放更新；β₁=0.9，β₂(k)=1−k⁻⁰·⁸，全局剪裁 1.0。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 · Training Setup",
+          "page": 10
+        }
+      },
+      "change": "enriched",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "context",
+      "label": "训练上下文",
+      "before": {
+        "value": "2,048 token",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 Training Setup",
+          "page": 10
+        }
+      },
+      "after": {
+        "value": "固定 2,048 token；[eod] 分隔拼接样本再定长切块，不填充，允许从文档内截断。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 · Training Setup",
+          "page": 10
+        }
+      },
+      "change": "enriched",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "下一 token 平均 NLL，另加 1e-4·log²Z。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 Training Setup",
+          "page": 10
+        }
+      },
+      "after": {
+        "value": "标准下一 token NLL（无标签平滑）外加 10⁻⁴·log² Z，约束软最大化归一化项。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§5 · Training Setup",
+          "page": 10
+        }
+      },
+      "change": "enriched",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "pod 内 12 路模型切分 × 256 路全分片 DP；pod 间 2 路同步 DP。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§3 表 2 与 §4，pod 内分片",
+          "page": 7
+        }
+      },
+      "after": {
+        "value": "Pod 内 12 路模型切分 × 256 路全分片 DP；两 Pod 各算半批，再同步对应梯度；不使用流水线。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§4 · 图 2，Pathways 跨 Pod 同步",
+          "page": 8
+        },
+        "note": "前向每层保留一个全分片激活，其余反向重算。"
+      },
+      "change": "enriched",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "flops",
+      "label": "计算量",
+      "before": null,
+      "after": {
+        "value": "约 2.56×10²⁴ FLOPs（29,600 PFLOP/s·天），含注意力；每 token 为 3.28 TFLOPs，计重算为 4.10。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "附录 B · 表 22，Compute Usage and Environmental Impact",
+          "page": 66
+        }
+      },
+      "change": "filled",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm-540b",
+      "name": "PaLM 540B",
+      "organization": "google",
+      "field": "cost",
+      "label": "成本口径",
+      "before": {
+        "value": "训练平均 238.3K token/s；含注意力 MFU 46.2%，包含重算的 HFU 57.8%。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "§4.2 表 3",
+          "page": 9
+        }
+      },
+      "after": {
+        "value": "6,144 TPUv4 × 1,200 小时与 3,072 TPUv4 × 336 小时，含部分停机和重复步。满批量时 238.3K token/s，含注意力 MFU 46.2%，含重算 HFU 57.8%。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm",
+          "locator": "附录 B · 表 22，Compute Usage and Environmental Impact",
+          "page": 66
+        }
+      },
+      "change": "enriched",
+      "reason": "核对 §5 与附录 B 的完整训练步数、重算 FLOPs、实际 TPU 时段及不同尺寸 token 范围。"
+    },
+    {
+      "modelId": "palm2-large",
+      "name": "PaLM 2-L",
+      "organization": "google",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": {
+        "value": "去重、敏感个人信息过滤及质量过滤。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm2",
+          "locator": "§3 Training dataset / §4 变体口径",
+          "page": 9
+        }
+      },
+      "after": {
+        "value": "去重、敏感个人信息与质量过滤；未显式按语言保留/剔除样本。少量文本用固定版 Perspective API 标记控制 token。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "palm2",
+          "locator": "§3 · Training dataset",
+          "page": 9
+        }
+      },
+      "change": "enriched",
+      "reason": "补 §3 公开文本的语言筛选与控制标记，保留原有敏感信息过滤与去重条目。"
+    },
+    {
+      "modelId": "gemini10-ultra",
+      "name": "Gemini 1.0 Ultra",
+      "organization": "google",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "家族多语资料含网页、书、代码与图、音频、视频。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini1",
+          "locator": "§3 Training Infrastructure / goodput 脚注 2",
+          "page": 5
+        }
+      },
+      "after": {
+        "value": "多语网页、书、代码及图、音频、视频；小模型消融决定最终配方，训练末段加重目标领域。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini1",
+          "locator": "§4 · Pre-Training Dataset，阶段配比",
+          "page": 6
+        }
+      },
+      "change": "enriched",
+      "reason": "补数据课程与复用已有训练运行数字到字段。"
+    },
+    {
+      "modelId": "gemini10-ultra",
+      "name": "Gemini 1.0 Ultra",
+      "organization": "google",
+      "field": "cost",
+      "label": "成本口径",
+      "before": null,
+      "after": {
+        "value": "最大规模运行内存副本恢复后 goodput 从 85% 升至 97%。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini1",
+          "locator": "§3 · Training Infrastructure",
+          "page": 5
+        },
+        "note": "goodput 为有效新步计算时间占比。"
+      },
+      "change": "filled",
+      "reason": "补数据课程与复用已有训练运行数字到字段。"
+    },
+    {
+      "modelId": "gemini10-ultra",
+      "name": "Gemini 1.0 Ultra",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "SuperPod 内模型并行，跨 SuperPod 数据并行；单控制器。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini1",
+          "locator": "§3 Training Infrastructure / goodput 脚注 2",
+          "page": 5
+        }
+      },
+      "after": {
+        "value": "SuperPod 内模型并行、跨 SuperPod 同步 DP；JAX / Pathways 单控制器，GSPMD 分片后由 XLA 静态安排集合通信与计算重叠。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini1",
+          "locator": "§3 · Training Infrastructure",
+          "page": 5
+        }
+      },
+      "change": "enriched",
+      "reason": "补数据课程与复用已有训练运行数字到字段。"
+    },
+    {
+      "modelId": "gemini15-pro",
+      "name": "Gemini 1.5 Pro",
+      "organization": "google",
+      "field": "hardware",
+      "label": "训练硬件",
+      "before": {
+        "value": "多个 4,096 芯片 TPUv4 pod，跨数据中心。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini15",
+          "locator": "§4 Training Infrastructure and Dataset",
+          "page": 7
+        }
+      },
+      "after": {
+        "value": "跨数据中心使用多个 TPUv4 Pod，每 Pod 4,096 芯片；总 Pod 数未列。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini15",
+          "locator": "§4 · Training Infrastructure and Dataset",
+          "page": 7
+        }
+      },
+      "change": "enriched",
+      "reason": "精确记录分布的 Pod 范围，补去污染流程。"
+    },
+    {
+      "modelId": "gemini15-pro",
+      "name": "Gemini 1.5 Pro",
+      "organization": "google",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "标准 n-gram 去污染，并用 PhysicsFinals、HiddenMath、Natural2Code 等非公开测试补足留出。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini15",
+          "locator": "§6.1 · Decontamination discussion",
+          "page": 29
+        }
+      },
+      "change": "filled",
+      "reason": "精确记录分布的 Pod 范围，补去污染流程。"
+    },
+    {
+      "modelId": "gemini25-pro",
+      "name": "Gemini 2.5 Pro",
+      "organization": "google",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "在 n-gram 去污染之外新增语义相似度和模型辅助检查；保留 HiddenMath 等非公开评估。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini25",
+          "locator": "§3 · Decontamination discussion",
+          "page": 11
+        }
+      },
+      "change": "filled",
+      "reason": "追加相对 Gemini 1.5 新增的去污染方式和系统弹性策略。"
+    },
+    {
+      "modelId": "gemini25-pro",
+      "name": "Gemini 2.5 Pro",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "跨 pod 同步数据并行；支持弹性替换坏 TPU 切片",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini25",
+          "locator": "§2.3 Training Infrastructure",
+          "page": 4
+        }
+      },
+      "after": {
+        "value": "多个 8,960 芯片 TPUv5p Pod 跨数据中心同步数据并行；局部故障时自动缩减 slice，恢复期间继续更新。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini25",
+          "locator": "§2.3 · Training Infrastructure",
+          "page": 4
+        }
+      },
+      "change": "enriched",
+      "reason": "追加相对 Gemini 1.5 新增的去污染方式和系统弹性策略。"
+    },
+    {
+      "modelId": "gemini25-flash",
+      "name": "Gemini 2.5 Flash",
+      "organization": "google",
+      "field": "curation",
+      "label": "清洗与去重",
+      "before": null,
+      "after": {
+        "value": "在 n-gram 去污染之外新增语义相似度和模型辅助检查；保留 HiddenMath 等非公开评估。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini25",
+          "locator": "§3 · Decontamination discussion",
+          "page": 11
+        }
+      },
+      "change": "filled",
+      "reason": "追加相对 Gemini 1.5 新增的去污染方式和系统弹性策略。"
+    },
+    {
+      "modelId": "gemini25-flash",
+      "name": "Gemini 2.5 Flash",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "跨 pod 同步数据并行；支持弹性替换坏 TPU 切片",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini25",
+          "locator": "§2.3 Training Infrastructure",
+          "page": 4
+        }
+      },
+      "after": {
+        "value": "多个 8,960 芯片 TPUv5p Pod 跨数据中心同步数据并行；局部故障时自动缩减 slice，恢复期间继续更新。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemini25",
+          "locator": "§2.3 · Training Infrastructure",
+          "page": 4
+        }
+      },
+      "change": "enriched",
+      "reason": "追加相对 Gemini 1.5 新增的去污染方式和系统弹性策略。"
+    },
+    {
+      "modelId": "gemma2-2b-pt",
+      "name": "Gemma 2 2B PT",
+      "organization": "google",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "8Q / 4KV；RoPE；4,096 局部与 8,192 全局交替；注意力/输出软限幅 50/30",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§2 表 1–2",
+          "page": 2
+        }
+      },
+      "after": {
+        "value": "8Q / 4KV，头维 256；4,096 局部与 8,192 全局交错，RoPE；自注意力 soft-cap 50、输出 soft-cap 30，各子层前后用 RMSNorm。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§2 · 表 1，Model Architecture",
+          "page": 2
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-2b-pt",
+      "name": "Gemma 2 2B PT",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "DP 512 × 模型切分 1；GSPMD；另对优化器状态分片",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.1–3.3 与表 3",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "512 路数据复制 × 1 路模型切分；GSPMD，优化器状态以 ZeRO-3 类方式进一步分片，跨 Pod 使用 Pathways 归约。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.3 · 表 3，Compute Infrastructure",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-2b-pt",
+      "name": "Gemma 2 2B PT",
+      "organization": "google",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "匹配教师条件 token 概率分布",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.1–3.3 与表 3",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "蒸馏教师逐 token 分布，最小化 −∑ₓP_T(x｜上下文)log P_S(x｜上下文)，其中学生是优化变量。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.2 · Knowledge Distillation",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-9b-pt",
+      "name": "Gemma 2 9B PT",
+      "organization": "google",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "16Q / 8KV；RoPE；4,096 局部与 8,192 全局交替；注意力/输出软限幅 50/30",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§2 表 1–2",
+          "page": 2
+        }
+      },
+      "after": {
+        "value": "16Q / 8KV，头维 256；4,096 局部与 8,192 全局交错，RoPE；自注意力 soft-cap 50、输出 soft-cap 30，各子层前后用 RMSNorm。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§2 · 表 1，Model Architecture",
+          "page": 2
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-9b-pt",
+      "name": "Gemma 2 9B PT",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "DP 1024 × 模型切分 4；GSPMD；另对优化器状态分片",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.1–3.3 与表 3",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "1,024 路数据复制 × 4 路模型切分；GSPMD，优化器状态以 ZeRO-3 类方式进一步分片，跨 Pod 使用 Pathways 归约。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.3 · 表 3，Compute Infrastructure",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-9b-pt",
+      "name": "Gemma 2 9B PT",
+      "organization": "google",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "匹配教师条件 token 概率分布",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.1–3.3 与表 3",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "蒸馏教师逐 token 分布，最小化 −∑ₓP_T(x｜上下文)log P_S(x｜上下文)，其中学生是优化变量。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.2 · Knowledge Distillation",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-27b-pt",
+      "name": "Gemma 2 27B PT",
+      "organization": "google",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "32Q / 16KV；RoPE；4,096 局部与 8,192 全局交替；注意力/输出软限幅 50/30",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§2 表 1–2",
+          "page": 2
+        }
+      },
+      "after": {
+        "value": "32Q / 16KV，头维 128；4,096 局部与 8,192 全局交错，RoPE；自注意力 soft-cap 50、输出 soft-cap 30，各子层前后用 RMSNorm。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§2 · 表 1，Model Architecture",
+          "page": 2
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma2-27b-pt",
+      "name": "Gemma 2 27B PT",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "DP 768 × 模型切分 8；GSPMD；另对优化器状态分片",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.1–3.3 与表 3",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "768 路数据复制 × 8 路模型切分；GSPMD，优化器状态以 ZeRO-3 类方式进一步分片，跨 Pod 使用 Pathways 归约。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma2",
+          "locator": "§3.3 · 表 3，Compute Infrastructure",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "把定长注意力、soft-cap 与子层 RMSNorm 的具体值，以及第二层优化器分片加入比较。"
+    },
+    {
+      "modelId": "gemma3-27b-base",
+      "name": "Gemma 3 27B",
+      "organization": "google",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "预训练使用知识蒸馏，每位置采样教师的 256 个 logits",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "§2.2 Pre-training · Distillation",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "按教师概率对每位置抽样 256 个 logits，未样中的目标概率置零，对其余归一化，以交叉熵蒸馏。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "§2.2 · Pre-training，distillation",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "补概率采样、长位置调度和原始/量化权重范围，保留视觉和文本架构原口径。"
+    },
+    {
+      "modelId": "gemma3-27b-base",
+      "name": "Gemma 3 27B",
+      "organization": "google",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": {
+        "value": "预训练末段扩至 128K token",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "§5.3 Enabling long context",
+          "page": 7
+        }
+      },
+      "after": {
+        "value": "末段 32K→128K，RoPE 缩放因子 8；全局层基频 1M（相对 Gemma 2 的 10K），局部 10K。跨代基频差异不等于扩窗时改动。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "§5.3 · 图 7，Enabling long context",
+          "page": 7
+        }
+      },
+      "change": "enriched",
+      "reason": "补概率采样、长位置调度和原始/量化权重范围，保留视觉和文本架构原口径。"
+    },
+    {
+      "modelId": "gemma3-27b-base",
+      "name": "Gemma 3 27B",
+      "organization": "google",
+      "field": "precision",
+      "label": "精度",
+      "before": null,
+      "after": {
+        "value": "原始发布权重为 BF16；量化版通常在其上追加约 5,000 步 QAT，目标来自原始模型。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "§2.3 · 表 3，Quantization Aware Training",
+          "page": 3
+        },
+        "note": "INT4、分块 INT4 和 SFP8 为量化衍生版本的权重表示；报告未给主预训练前反向精度。"
+      },
+      "change": "filled",
+      "reason": "补概率采样、长位置调度和原始/量化权重范围，保留视觉和文本架构原口径。"
+    },
+    {
+      "modelId": "gemma3-27b-base",
+      "name": "Gemma 3 27B",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "数据 24、序列 8、复制 32 的分片配置",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "表 2 · 27B",
+          "page": 3
+        }
+      },
+      "after": {
+        "value": "数据 24 × 序列 8 × 副本 32；ZeRO-3 分片优化器状态，跨 Pod 以 Pathways 做数据副本归约。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "gemma3",
+          "locator": "§2.4 · 表 2，Compute Infrastructure",
+          "page": 3
+        }
+      },
+      "change": "enriched",
+      "reason": "补概率采样、长位置调度和原始/量化权重范围，保留视觉和文本架构原口径。"
+    },
+    {
+      "modelId": "seed-oss-36b-base",
+      "name": "Seed-OSS-36B-Base",
+      "organization": "bytedance",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "RoPE、GQA；80 个 Q 头、8 个 K 头、8 个 V 头，头维 128",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seedoss-card",
+          "locator": "Model Summary"
+        }
+      },
+      "after": {
+        "value": "GQA 80Q/8K/8V，头维 128；RoPE 基频 10⁷。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seedoss-card",
+          "locator": "Model Summary · RoPE Base Frequency"
+        }
+      },
+      "change": "enriched",
+      "reason": "源模型卡架构表还有可验证的 RoPE 基频。"
+    },
+    {
+      "modelId": "seed-oss-36b-base-wosyn",
+      "name": "Seed-OSS-36B-Base-woSyn",
+      "organization": "bytedance",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "RoPE、GQA；80 个 Q 头、8 个 K 头、8 个 V 头，头维 128",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seedoss-card",
+          "locator": "Model Summary"
+        }
+      },
+      "after": {
+        "value": "GQA 80Q/8K/8V，头维 128；RoPE 基频 10⁷。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seedoss-card",
+          "locator": "Model Summary · RoPE Base Frequency"
+        }
+      },
+      "change": "enriched",
+      "reason": "源模型卡架构表还有可验证的 RoPE 基频。"
+    },
+    {
+      "modelId": "seed-oss-36b-instruct",
+      "name": "Seed-OSS-36B-Instruct",
+      "organization": "bytedance",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "GQA 80Q / 8K / 8V；头维 128，RoPE。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seedoss-card",
+          "locator": "Model Summary"
+        }
+      },
+      "after": {
+        "value": "GQA 80Q/8K/8V，头维 128；RoPE 基频 10⁷。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seedoss-card",
+          "locator": "Model Summary · RoPE Base Frequency"
+        }
+      },
+      "change": "enriched",
+      "reason": "源模型卡架构表还有可验证的 RoPE 基频。"
+    },
+    {
+      "modelId": "seed15-vl",
+      "name": "Seed1.5-VL",
+      "organization": "bytedance",
+      "field": "tokenizer",
+      "label": "分词 / 模态编码",
+      "before": {
+        "value": "视觉 14×14 patch，经 2×2 池化进入 MLP。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§2.1.1 Seed-ViT / 表 1",
+          "page": 6
+        }
+      },
+      "after": {
+        "value": "图像双线性插值到最邻近 28 像素倍数，再切 14×14 patch；视觉塔输出依 2×2 平均池化，再入 MLP。视频逐帧前加时间戳。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§2.1.1–2.1.2 · 表 1–2",
+          "page": 6
+        },
+        "note": "视频时间戳详见 §2.2。"
+      },
+      "change": "enriched",
+      "reason": "将独立视觉与 VLM 调度、视觉窗口与系统实现写进比较字段。"
+    },
+    {
+      "modelId": "seed15-vl",
+      "name": "Seed1.5-VL",
+      "organization": "bytedance",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": null,
+      "after": {
+        "value": "Stage 2 从 32,768 扩至 131,072 训练 token/序列。视频输入侧另有 81,920 视觉 token/视频的上限。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§3.2 · 表 4，Training Recipe",
+          "page": 13
+        },
+        "note": "视频预算见 §2.2。"
+      },
+      "change": "filled",
+      "reason": "将独立视觉与 VLM 调度、视觉窗口与系统实现写进比较字段。"
+    },
+    {
+      "modelId": "seed15-vl",
+      "name": "Seed1.5-VL",
+      "organization": "bytedance",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "峰值 2.52e-4 / 5.22e-5 / 5.22e-6；warmup 100 / 500 / 0 步",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§3.2 表 4 与 AdamW 配置",
+          "page": 13
+        }
+      },
+      "after": {
+        "value": "Stage 0/1 先预热 100/500 步，再按余弦从 2.52e−4/5.22e−5 衰至 4.50e−5/5.22e−6。Stage 2 载入优化器状态，以 5.22e−6 恒定训练，无预热。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§3.2 · 表 4，Training Recipe",
+          "page": 13
+        }
+      },
+      "change": "enriched",
+      "reason": "将独立视觉与 VLM 调度、视觉窗口与系统实现写进比较字段。"
+    },
+    {
+      "modelId": "seed15-vl",
+      "name": "Seed1.5-VL",
+      "organization": "bytedance",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": {
+        "value": "视觉 ZeRO DP；LLM 专家并行、交错流水、ZeRO-1 DP、上下文并行",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§5.1.1–5.1.4，H800 归一化口径见脚注 2",
+          "page": 21
+        }
+      },
+      "after": {
+        "value": "视觉/适配器 ZeRO DP；语言端 EP、交错 PP、ZeRO-1 DP、CP。视觉负载以 FLOPs 降序做小组贪心平衡，每组 128–256 GPU。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "seed15vl",
+          "locator": "§5.1.1–5.1.4 · Large-Scale Pre-training；脚注 2",
+          "page": 21
+        }
+      },
+      "change": "enriched",
+      "reason": "将独立视觉与 VLM 调度、视觉窗口与系统实现写进比较字段。"
+    },
+    {
+      "modelId": "bagel-7b-mot",
+      "name": "BAGEL-7B-MoT",
+      "organization": "bytedance",
+      "field": "data",
+      "label": "数据配方",
+      "before": {
+        "value": "文本、图文对、视觉问答、交错网页与视频；表 3 按训练阶段给出采样比。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 表 3",
+          "page": 10
+        }
+      },
+      "after": {
+        "value": "文本/T2I/I2T/交错理解/交错视频生成/交错网页生成抽样比：PT 5/60/10/10/10/5%，CT 5/40/10/15/15/15%，SFT 5/30/5/20/20/20%；对齐仅 I2T。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 · 表 3，Training",
+          "page": 10
+        }
+      },
+      "change": "enriched",
+      "reason": "表 3 增补分阶段真实权重、预热、冻结范围和继续预训练窗口。"
+    },
+    {
+      "modelId": "bagel-7b-mot",
+      "name": "BAGEL-7B-MoT",
+      "organization": "bytedance",
+      "field": "stages",
+      "label": "训练阶段",
+      "before": null,
+      "after": {
+        "value": "桥接 4.9B token 仅训 MLP 并冻结视觉与语言；PT 2.5T 除 VAE 皆可训；CT 2.6T 提高图像分辨与交错比；SFT 72.7B 用精选语料。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 · 表 3，Training",
+          "page": 10
+        }
+      },
+      "change": "filled",
+      "reason": "表 3 增补分阶段真实权重、预热、冻结范围和继续预训练窗口。"
+    },
+    {
+      "modelId": "bagel-7b-mot",
+      "name": "BAGEL-7B-MoT",
+      "organization": "bytedance",
+      "field": "extendedContext",
+      "label": "扩展上下文",
+      "before": null,
+      "after": {
+        "value": "CT 把单样本从 PT 的 16K 拉至 40K；每 rank 物理打包由 32–36K 到 40–45K，SFT 沿用 CT。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 · 表 3，Training",
+          "page": 10
+        }
+      },
+      "change": "filled",
+      "reason": "表 3 增补分阶段真实权重、预热、冻结范围和继续预训练窗口。"
+    },
+    {
+      "modelId": "bagel-7b-mot",
+      "name": "BAGEL-7B-MoT",
+      "organization": "bytedance",
+      "field": "learningRate",
+      "label": "学习率 / 调度",
+      "before": {
+        "value": "对齐 1e-3 余弦；后续恒定 1e-4 / 1e-4 / 2.5e-5。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 表 3",
+          "page": 10
+        }
+      },
+      "after": {
+        "value": "Alignment/PT/CT/SFT 预热 250/2,500/2,500/500 步；对齐 LR 1e−3 后余弦，后三段保持 1e−4/1e−4/2.5e−5。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 · 表 3，Training",
+          "page": 10
+        }
+      },
+      "change": "enriched",
+      "reason": "表 3 增补分阶段真实权重、预热、冻结范围和继续预训练窗口。"
+    },
+    {
+      "modelId": "bagel-7b-mot",
+      "name": "BAGEL-7B-MoT",
+      "organization": "bytedance",
+      "field": "objective",
+      "label": "训练目标",
+      "before": {
+        "value": "文本预测 CE；连续图像潜变量流匹配 MSE；PT/CT/SFT 权重 0.25:1。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 表 3",
+          "page": 10
+        }
+      },
+      "after": {
+        "value": "文本预测 CE、图像潜变量 rectified-flow MSE；PT/CT/SFT 的 CE:MSE=0.25:1，timestep shift 分别 1.0/4.0/4.0。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§4 · 表 3，Training",
+          "page": 10
+        }
+      },
+      "change": "enriched",
+      "reason": "表 3 增补分阶段真实权重、预热、冻结范围和继续预训练窗口。"
+    },
+    {
+      "modelId": "bagel-7b-mot",
+      "name": "BAGEL-7B-MoT",
+      "organization": "bytedance",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": {
+        "value": "共享注意力计算，样本间隔离；噪声图像块内可双向。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§2.3–2.4",
+          "page": 5
+        }
+      },
+      "after": {
+        "value": "样本间隔离；文本块因果，视觉块内双向。图文交错以过去干净 VAE 与 ViT 为图像条件；多图生成允许读取以 diffusion forcing 设置的历史带噪潜变量。",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "bagel",
+          "locator": "§2.3 · Generalized Causal Attention",
+          "page": 5
+        }
+      },
+      "change": "enriched",
+      "reason": "表 3 增补分阶段真实权重、预热、冻结范围和继续预训练窗口。"
+    },
+    {
+      "modelId": "chinchilla-70b",
+      "name": "Chinchilla 70B",
+      "organization": "google",
+      "field": "flops",
+      "label": "计算量",
+      "before": null,
+      "after": {
+        "value": "与 Gopher 同预算；附录 F 精确计数口径约 6.3×10²³ FLOPs（此前口径 5.76×10²³）",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "chinchilla",
+          "page": 28,
+          "locator": "附录 F FLOPs computation"
+        }
+      },
+      "change": "filled",
+      "reason": "补充明确披露的计算量口径及分布式优化器状态；实际并行度仍待披露。"
+    },
+    {
+      "modelId": "chinchilla-70b",
+      "name": "Chinchilla 70B",
+      "organization": "google",
+      "field": "parallelism",
+      "label": "并行方式",
+      "before": null,
+      "after": {
+        "value": "优化器状态分布式保存 FP32 权重副本；未披露数据/张量/流水线轴的具体度数",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "chinchilla",
+          "page": 9,
+          "locator": "§4.1 Model and training details"
+        }
+      },
+      "change": "filled",
+      "reason": "补充明确披露的计算量口径及分布式优化器状态；实际并行度仍待披露。"
+    },
+    {
+      "modelId": "chinchilla-70b",
+      "name": "Chinchilla 70B",
+      "organization": "google",
+      "field": "context",
+      "label": "训练上下文",
+      "before": null,
+      "after": {
+        "value": "冻结 Chinchilla 语言模型的原始预训练最大序列长度 2,048",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "flamingo",
+          "page": 38,
+          "locator": "附录 D.1 Legacies of language models；引 Chinchilla [42]"
+        },
+        "note": "由 Flamingo 对所用冻结语言模型训练窗口的明确说明补证；不是 Flamingo 的 256-token M3W 样本长度。"
+      },
+      "change": "filled",
+      "reason": "补充明确披露的计算量口径及分布式优化器状态；实际并行度仍待披露。"
+    },
+    {
+      "modelId": "clip-vit-l14",
+      "name": "CLIP ViT-L/14",
+      "organization": "openai",
+      "field": "context",
+      "label": "训练上下文",
+      "before": null,
+      "after": {
+        "value": "正文：文本最大序列长度 76，另描述 SOS/EOS 包围；图像 224px/14=16×16 patch",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "clip",
+          "page": 5,
+          "locator": "§2.4–2.5 Training"
+        },
+        "note": "保留正文长度口径，不隐含断定特殊 token 是否计入 76。"
+      },
+      "change": "filled",
+      "reason": "补正文文本编码与公开产物范围；访问量/步数/GPU时只给可复核的名义估算。"
+    },
+    {
+      "modelId": "clip-vit-l14",
+      "name": "CLIP ViT-L/14",
+      "organization": "openai",
+      "field": "attention",
+      "label": "注意力与位置",
+      "before": null,
+      "after": {
+        "value": "文本塔采用 masked self-attention；末层 EOS 表示经 LayerNorm 与线性投影读出",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "clip",
+          "page": 5,
+          "locator": "§2.4–2.5 Training"
+        }
+      },
+      "change": "filled",
+      "reason": "补正文文本编码与公开产物范围；访问量/步数/GPU时只给可复核的名义估算。"
+    },
+    {
+      "modelId": "clip-vit-l14",
+      "name": "CLIP ViT-L/14",
+      "organization": "openai",
+      "field": "openness",
+      "label": "开放范围",
+      "before": null,
+      "after": {
+        "value": "发布代码与预训练模型权重",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "clip",
+          "page": 1,
+          "locator": "摘要"
+        }
+      },
+      "change": "filled",
+      "reason": "补正文文本编码与公开产物范围；访问量/步数/GPU时只给可复核的名义估算。"
+    },
+    {
+      "modelId": "clip-vit-l14",
+      "name": "CLIP ViT-L/14",
+      "organization": "openai",
+      "field": "tokens",
+      "label": "训练数据量",
+      "before": null,
+      "after": {
+        "value": "约 12.8B 图文对访问（400M×32 epoch）；不是文本 token 总量",
+        "kind": "derived",
+        "evidence": {
+          "sourceId": "clip",
+          "page": 5,
+          "locator": "§2.4–2.5 Training"
+        },
+        "note": "数据规模本身为约数；不含 336px 追加一轮。"
+      },
+      "change": "filled",
+      "reason": "补正文文本编码与公开产物范围；访问量/步数/GPU时只给可复核的名义估算。"
+    },
+    {
+      "modelId": "clip-vit-l14",
+      "name": "CLIP ViT-L/14",
+      "organization": "openai",
+      "field": "steps",
+      "label": "训练步数",
+      "before": null,
+      "after": {
+        "value": "名义约 0.39M 更新：400M×32÷32,768",
+        "kind": "derived",
+        "evidence": {
+          "sourceId": "clip",
+          "page": 5,
+          "locator": "§2.4–2.5 Training"
+        },
+        "note": "按近似数据规模与完整批次估算；尾批处理及实际更新次数未披露，不能称精确步数。"
+      },
+      "change": "filled",
+      "reason": "补正文文本编码与公开产物范围；访问量/步数/GPU时只给可复核的名义估算。"
+    },
+    {
+      "modelId": "clip-vit-l14",
+      "name": "CLIP ViT-L/14",
+      "organization": "openai",
+      "field": "gpuHours",
+      "label": "加速器时",
+      "before": null,
+      "after": {
+        "value": "约 73,728 V100 GPU·时（256×12×24）",
+        "kind": "derived",
+        "evidence": {
+          "sourceId": "clip",
+          "page": 5,
+          "locator": "§2.4–2.5 Training"
+        },
+        "note": "使用论文约 12 天的历时推算名义占卡时间；非测得 GPU 忙碌时间，不含其他模型和 336px 追加训练。"
+      },
+      "change": "filled",
+      "reason": "补正文文本编码与公开产物范围；访问量/步数/GPU时只给可复核的名义估算。"
+    },
+    {
+      "modelId": "flamingo-80b",
+      "name": "Flamingo 80B",
+      "organization": "google",
+      "field": "context",
+      "label": "训练上下文",
+      "before": null,
+      "after": {
+        "value": "M3W 每样本 256 文本 token、最多 5 图；冻结 LM 原预训练窗口 2,048",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "flamingo",
+          "page": 6,
+          "locator": "§2.4 M3W"
+        },
+        "note": "2,048 的补证见附录 D.1 p.38；不能把评估 32 shots 当作训练窗口。"
+      },
+      "change": "filled",
+      "reason": "把交错融合阶段的局部序列预算和 TPU 占用量明确分开。"
+    },
+    {
+      "modelId": "flamingo-80b",
+      "name": "Flamingo 80B",
+      "organization": "google",
+      "field": "gpuHours",
+      "label": "加速器时",
+      "before": null,
+      "after": {
+        "value": "约 552,960 TPUv4 芯片·时（1,536×15×24），不是 GPU 时",
+        "kind": "derived",
+        "evidence": {
+          "sourceId": "flamingo",
+          "page": 29,
+          "locator": "附录 B.1.2 Infrastructure and implementation"
+        },
+        "note": "仅 80B 融合运行名义占用，不含冻结 Chinchilla、视觉塔预训练或消融。"
+      },
+      "change": "filled",
+      "reason": "把交错融合阶段的局部序列预算和 TPU 占用量明确分开。"
+    },
+    {
+      "modelId": "siglip2-so400m14-224",
+      "name": "SigLIP 2 So400m/14 224px",
+      "organization": "google",
+      "field": "tokens",
+      "label": "训练数据量",
+      "before": null,
+      "after": {
+        "value": "固定分辨率训练共 40B 个图文示例访问；不是 40B 独立图像或文本 token",
+        "kind": "reported",
+        "evidence": {
+          "sourceId": "siglip2",
+          "page": 3,
+          "locator": "§2.1 Architecture, training data, optimizer"
+        }
+      },
+      "change": "filled",
+      "reason": "对已有数据字段中的样本曝光量补独立预算字段，避免被当成独立图像数或文本 token。"
+    }
+  ]
+}

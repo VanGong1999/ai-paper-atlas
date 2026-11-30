@@ -1,0 +1,38 @@
+import { useId,useState } from 'react'
+import { Link } from 'react-router-dom'
+import { paperKnowledge,knowledgeForScope,searchPaperKnowledge } from '../../data/pretraining/paper-knowledge/index'
+import { paperCoverageBaseline } from '../../data/pretraining/paper-knowledge/baseline'
+import { allSources } from '../../data/pretraining/sources'
+import { organizations } from '../../data/pretraining/focus-types'
+import { appendixForSource,currentAppendixForSource } from '../../data/pretraining/appendix/index'
+import { AppendixReviewTable } from './AppendixReviewTable'
+import { lessons } from '../../data/pretraining/lessons'
+import type { KnowledgeScope } from '../../data/pretraining/paper-knowledge/index'
+import type { PaperKnowledge } from '../../data/pretraining/paper-knowledge/types'
+import type { EvidenceRef } from '../../data/pretraining/types'
+import '../../styles/pretraining-paper-knowledge.css'
+
+const sourceById=new Map(allSources.map(s=>[s.id,s]))
+const baseline=new Map(paperCoverageBaseline.map(p=>[p.sourceId,p]))
+function References({refs,onEvidence}:{refs:EvidenceRef[];onEvidence:(r:EvidenceRef[])=>void}){
+  return <button className="pt-source-button" onClick={()=>onEvidence(refs)}>原文依据 · {refs.map(r=>`${r.sourceId}${r.page?` p.${r.page}`:''}`).join(' / ')}</button>
+}
+export function PaperKnowledgeCard({paper,onEvidence,defaultExpanded=false,showTitle=true,onChapter,appendixOnly=false}:{paper:PaperKnowledge;onEvidence:(r:EvidenceRef[])=>void;defaultExpanded?:boolean;showTitle?:boolean;onChapter?:(id:string)=>void;appendixOnly?:boolean}){
+  const [open,setOpen]=useState(defaultExpanded)
+  const source=sourceById.get(paper.sourceId),prior=baseline.get(paper.sourceId),appendix=appendixForSource(paper.sourceId)
+  const currentAppendix=currentAppendixForSource(paper.sourceId)
+  const details=appendixOnly?(currentAppendix?.details??[]):paper.details,takeaways=appendixOnly?(currentAppendix?.takeaways??[]):paper.takeaways
+  return <details className="pt-paper-card" data-paper-source={paper.sourceId} open={open} onToggle={event=>{if(event.target===event.currentTarget)setOpen(event.currentTarget.open)}}>
+    <summary><span className="pt-paper-summary-main"><b>{showTitle?(source?.title??paper.sourceId):'展开关键细节与实践收获'}</b><span>{paper.problem}</span></span><span className="pt-paper-summary-counts"><b>{details.length} 项细节 · {takeaways.length} 条收获</b><small>{source?.status==='reference'?'官方资料 · 不替代生产训练账本':'关键方法与所列章节已复核'}{prior?.extractedRecords===0?' · 此前无独立提取记录':''}</small></span></summary>
+    {open&&<div className="pt-paper-card-body"><div className="pt-paper-mechanism"><b>从约束理解方法</b><p>{paper.mechanism}</p></div><div className="pt-paper-detail-grid">{details.map((d,i)=><div className="pt-paper-detail" key={i} data-appendix-detail={appendix?.details.find(a=>a===d)?.id} data-current-appendix={currentAppendix?.details.find(a=>a===d)?.id}><h4>{d.topic}<small>{d.kind==='derived'?'显式推导':d.kind==='mechanism'?'方法机制':'原文报告'}</small>{appendix?.details.some(a=>a===d)&&<span className="pt-appendix-detail-label">{currentAppendix?'本轮附录补充':'首轮附录补充'}</span>}</h4><strong>{d.content}</strong><p><b>为什么重要：</b>{d.whyItMatters}</p><small>{d.scope}</small>{appendix?.details.find(a=>a===d)?.newContribution&&<span className="pt-appendix-new">补充重点：{appendix.details.find(a=>a===d)!.newContribution}</span>}{d.derivation&&<code>{d.derivation}</code>}<References refs={d.evidence} onEvidence={onEvidence}/></div>)}</div><div className="pt-paper-harvest-heading"><h4>能迁移到自己工作里的收获</h4><span>根据所列证据归纳的实践建议；需满足适用条件。</span></div><div className="pt-paper-takeaway-grid">{takeaways.map((t,i)=><div className="pt-paper-takeaway" key={i}><h5>{t.idea}</h5><dl><div><dt>何时用</dt><dd>{t.whenToUse}</dd></div><div><dt>怎么做</dt><dd>{t.howToApply}</dd></div><div><dt>怎么验证</dt><dd>{t.howToCheck}</dd></div><div><dt>适用边界</dt><dd>{t.limit}</dd></div></dl><References refs={t.evidence} onEvidence={onEvidence}/></div>)}</div><AppendixReviewTable sourceId={paper.sourceId} onEvidence={onEvidence}/><div className="pt-paper-review-scope"><h4>复核范围与尚未覆盖的内容</h4><p><b>本次核对：</b>{paper.reviewedSections.join('；')}</p><p>{paper.coverageNote}</p><ul>{paper.remainingQuestions.map((q,i)=><li key={i}>{q}</li>)}</ul><div className="pt-paper-chapter-links"><span>放回课程：</span>{paper.chapterIds.map(id=><Link to={`?mode=learn&chapter=${id}&level=engineering`} key={id} onClick={event=>{if(onChapter&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey&&event.button===0){event.preventDefault();onChapter(id)}}}>{lessons.find(l=>l.id===id)?.title??id}</Link>)}</div></div></div>}
+  </details>
+}
+export function PaperKnowledgeShelf({chapterId,organization='all',domain='all',sourceIds=[],onEvidence,onChapter}:KnowledgeScope&{onChapter?:(id:string)=>void;onEvidence:(r:EvidenceRef[])=>void}){
+  const [query,setQuery]=useState(''),[team,setTeam]=useState('all'),[showNew,setShowNew]=useState(false),[appendixOnly,setAppendixOnly]=useState(false),[expand,setExpand]=useState<'initial'|'all'|'none'>('initial')
+  const headingId=useId(),papers=knowledgeForScope({chapterId,organization,domain,sourceIds})
+  const titleMatches=new Set(papers.filter(p=>(sourceById.get(p.sourceId)?.title??'').toLowerCase().includes(query.trim().toLowerCase())).map(p=>p.sourceId))
+  const searchMatches=new Set(searchPaperKnowledge(papers,query).map(p=>p.sourceId))
+  const filtered=papers.filter(p=>(titleMatches.has(p.sourceId)||searchMatches.has(p.sourceId))&&(team==='all'||p.organizations.some(o=>o===team))&&(!showNew||baseline.get(p.sourceId)?.extractedRecords===0)&&(!appendixOnly||!!currentAppendixForSource(p.sourceId)?.details.length))
+  if(!papers.length)return null
+  return <section className="pt-paper-knowledge" aria-labelledby={headingId}><header className="pt-integration-heading"><div><span className="pt-eyebrow">FROM EACH PAPER / 细节 → 原理 → 可迁移收获</span><h3 id={headingId}>{chapterId?'这一章涉及的论文，还能带走什么？':'逐篇读懂方法，提炼可复用的经验'}</h3></div><small>{papers.filter(p=>sourceById.get(p.sourceId)?.status==='available').length} 份论文 · {papers.filter(p=>sourceById.get(p.sourceId)?.status==='reference').length} 份官方参考</small></header><p className="pt-paper-coverage-note">每篇列出关键细节、实际适用条件、验证办法与复核范围。“关键方法已提炼”不等于所有附录与实验已穷尽；仍未覆盖或未公开的部分逐篇保留。</p><div className="pt-paper-controls"><input aria-label="搜索论文细节与收获" placeholder="查方法、论文、实验条件或能用到的经验…" value={query} onChange={e=>setQuery(e.target.value)}/><select aria-label="论文收获团队" value={team} onChange={e=>setTeam(e.target.value)}><option value="all">全部相关来源</option>{organizations.filter(([id])=>papers.some(p=>p.organizations.some(o=>o===id))).map(([id,label])=><option key={id} value={id}>{label}</option>)}</select><label><input type="checkbox" checked={showNew} onChange={e=>setShowNew(e.target.checked)}/>此前无独立提取记录</label>{papers.some(p=>currentAppendixForSource(p.sourceId)?.details.length)&&<label><input type="checkbox" aria-label="只看本轮附录补充" checked={appendixOnly} onChange={e=>setAppendixOnly(e.target.checked)}/>只看本轮附录补充</label>}<button className="pt-secondary" aria-pressed={expand==='all'} onClick={()=>setExpand(v=>v==='all'?'none':'all')}>{expand==='all'?'折叠本组':'展开本组'}</button><span role="status">{filtered.length} / {papers.length} 份</span></div><div className="pt-paper-shelf">{filtered.map((paper,i)=><PaperKnowledgeCard key={`${paper.sourceId}-${expand}`} paper={paper} onEvidence={onEvidence} onChapter={onChapter} appendixOnly={appendixOnly} defaultExpanded={expand==='all'||(expand==='initial'&&!!chapterId&&i===0)}/>)}</div>{!filtered.length&&<p className="pt-empty">没有匹配的论文，请清空关键词或调整筛选。</p>}<small className="pt-paper-shelf-footer">全专题已建立 {paperKnowledge.length} 份逐来源提炼；这里展示当前章节或工程问题相关部分，论文总览在“论文与工程原文”。</small></section>
+}

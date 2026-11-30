@@ -4,6 +4,7 @@ import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
   plugins: [react()],
+  optimizeDeps: { include: ['@react-three/fiber', '@react-three/drei'] },
   base: process.env.VITE_BASE || '/',
   resolve: {
     alias: {

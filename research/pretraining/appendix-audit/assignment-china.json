@@ -1,0 +1,776 @@
+[
+  {
+    "sourceId": "glm-infilling",
+    "pages": 16,
+    "pdfPath": "article/pretraining/2103.10360v2.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": []
+      },
+      {
+        "page": 6,
+        "captions": []
+      },
+      {
+        "page": 7,
+        "captions": [
+          "Table 5: BLEU scores on Yahoo text inﬁlling. † indi-"
+        ]
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Table 6 shows our ablation analysis for GLM.   due to the differences in training data and the num-"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 8: Cloze questions and verbalizers for the 8 SuperGLUE tasks used in our experiments. ∗denotes the answer"
+        ]
+      },
+      {
+        "page": 15,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      11,
+      12,
+      14
+    ]
+  },
+  {
+    "sourceId": "glm-130b-paper",
+    "pages": 56,
+    "pdfPath": "article/pretraining/2210.02414v2.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 2,
+        "captions": [
+          "Table 1: A comparison between GLM-130B and other 100B-scale LLMs and PaLM 540B. (LN:"
+        ]
+      },
+      {
+        "page": 4,
+        "captions": []
+      },
+      {
+        "page": 5,
+        "captions": []
+      },
+      {
+        "page": 7,
+        "captions": [
+          "Table 2: Left: Quantized GLM-130B’s performance on several benchmarks; Right: INT4 quantized"
+        ]
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Figure 6: GLM-130B on MMLU   Figure 7: BIG-bench-lite evalua- Table 4:  Details on BIG-",
+          "Figure 7 and Table 4, GLM-130B outperforms GPT-3 175B and even PaLM 540B (4× larger) in"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 21,
+        "captions": []
+      },
+      {
+        "page": 22,
+        "captions": []
+      },
+      {
+        "page": 25,
+        "captions": []
+      },
+      {
+        "page": 27,
+        "captions": [
+          "Table 9: Decoding speed in our real trials between BLOOM-176B (Scao et al., 2022) (from Hug-"
+        ]
+      },
+      {
+        "page": 28,
+        "captions": []
+      },
+      {
+        "page": 29,
+        "captions": [
+          "Table 10: Accuracy on LAMBADA dataset for GLM and BLOOM family at 100M to 176B scales"
+        ]
+      },
+      {
+        "page": 32,
+        "captions": []
+      },
+      {
+        "page": 39,
+        "captions": []
+      },
+      {
+        "page": 40,
+        "captions": []
+      },
+      {
+        "page": 41,
+        "captions": [
+          "Table 16: 1-shot GEM English natural language generation tasks (WebNLG, E2E, and WikiLingua)."
+        ]
+      },
+      {
+        "page": 43,
+        "captions": [
+          "Table 17: Winograd-style tasks evaluation (Winogender and Winograd273). All scores are accuracy."
+        ]
+      },
+      {
+        "page": 44,
+        "captions": [
+          "Table 20: “Zero-shot” results of GLM-130B on 6 typical natural language inference (NLI) datasets."
+        ]
+      },
+      {
+        "page": 45,
+        "captions": [
+          "Table 21: The results of GLM-130B on the SuperGLUE dataset obtained using the P-tuning v2 (Liu"
+        ]
+      },
+      {
+        "page": 48,
+        "captions": []
+      },
+      {
+        "page": 49,
+        "captions": [
+          "Table 12: The 74 datasets involved in Multi-task Instruction Pre-training (MIP). Datasets from T0-"
+        ]
+      },
+      {
+        "page": 50,
+        "captions": [
+          "Table 14: Details results of GLM-130B, GPT-3 175B (Brown et al., 2020), and PaLM 540B (Chowd-"
+        ]
+      },
+      {
+        "page": 51,
+        "captions": [
+          "Table  15:   Detailed  results  of GLM-130B  and BLOOM 176B  (Scao  et  al.,  2022) on"
+        ]
+      }
+    ],
+    "appendixPages": [
+      9,
+      20,
+      21,
+      23,
+      32,
+      44,
+      46,
+      52,
+      53,
+      55
+    ]
+  },
+  {
+    "sourceId": "chatglm-paper",
+    "pages": 19,
+    "pdfPath": "article/pretraining/2406.12793v2.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 4,
+        "captions": [
+          "Table 1 shows the performance of the three generations of ChatGLM-6B models and GLM-4-9B,"
+        ]
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Table 3: GLM-4 performance on IFEval [62], an LLM instruction following benchmark. ‘L‘ stands"
+        ]
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 6: GLM-4 performance on NaturalCodeBench (NCB) [55], a benchmark with real coding"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 12,
+        "captions": [
+          "Table 10: GLM-4 performance on SafetyBench [56], compared to GPT-4 models and Claude 3 Opus.",
+          "Table 10 shows the safety results of GLM-4 and SOTA models. On most dimensions GLM-4 (0520)"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "glm-45-paper",
+    "pages": 26,
+    "pdfPath": "article/pretraining/2508.06471v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 3,
+        "captions": [
+          "Table 1: Model architecture of GLM-4.5 and GLM-4.5-Air. When counting parameters, for GLM-4.5"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 3: Results on Agentic Benchmarks. TAU represents TAU-bench [48] and BFCL represents"
+        ]
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 4: Results on Reasoning Benchmarks. HLE represents Humanity’s Last Exam [28] and LCB"
+        ]
+      },
+      {
+        "page": 17,
+        "captions": []
+      },
+      {
+        "page": 18,
+        "captions": [
+          "Table 8: Human Evaluation Scores on English Prompts. Subj. stands for Subjective. Obj stands for"
+        ]
+      },
+      {
+        "page": 19,
+        "captions": []
+      },
+      {
+        "page": 20,
+        "captions": []
+      },
+      {
+        "page": 21,
+        "captions": []
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "glm-5-paper",
+    "pages": 40,
+    "pdfPath": "article/pretraining/2602.15763v2.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": []
+      },
+      {
+        "page": 6,
+        "captions": []
+      },
+      {
+        "page": 7,
+        "captions": [
+          "Table 4: RULER benchmark results for the GLM-9B baseline and two SWA variants without any",
+          "Table 5: Long-context benchmark results.  All efficient attention variants are continual-trained"
+        ]
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Table 6: RULER benchmark results for the GLM-4.7-Flash with DSA. The warmup-only variant"
+        ]
+      },
+      {
+        "page": 22,
+        "captions": []
+      },
+      {
+        "page": 23,
+        "captions": [
+          "Table 7: Comparison between GLM-5 and open-source/proprietary models. Results marked with *"
+        ]
+      },
+      {
+        "page": 24,
+        "captions": []
+      },
+      {
+        "page": 25,
+        "captions": [
+          "Table 8: CC-Bench-V2 evaluation results across frontend, backend, and long-horizon tasks. BSR:"
+        ]
+      },
+      {
+        "page": 26,
+        "captions": []
+      },
+      {
+        "page": 27,
+        "captions": []
+      },
+      {
+        "page": 36,
+        "captions": [
+          "Table 10: Model architecture of GLM-4.5 and GLM-5. When counting parameters, for all models we"
+        ]
+      },
+      {
+        "page": 37,
+        "captions": []
+      },
+      {
+        "page": 39,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      36
+    ]
+  },
+  {
+    "sourceId": "minimax-01-paper",
+    "pages": 68,
+    "pdfPath": "article/pretraining/2501.08313v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 8,
+        "captions": [
+          "Table 1  | Model Parameters and FLOPs Comparisons Across Architectures. For scaling law"
+        ]
+      },
+      {
+        "page": 9,
+        "captions": [
+          "Table 2  | Summary of Scaling Laws: It shows the relationships between loss (𝐿), optimal model size"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 3  | Benchmarking various hybrid-linear models with 1 Billion Parameters. We present the",
+          "Table 4 | Benchmark comparison of hybrid-lightning and hybrid-window Models. Metrics include"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 5  | Module Ablations. Abbreviations: BBH (BIG-Bench Hard), DROP (Discrete Reasoning"
+        ]
+      },
+      {
+        "page": 24,
+        "captions": []
+      },
+      {
+        "page": 25,
+        "captions": [
+          "Table 6  | Long-Context Extension Recipe. For clarity, we categorize the data as follows: data with"
+        ]
+      },
+      {
+        "page": 29,
+        "captions": [
+          "Table 7  | Training Recipe for Post-training Alignment."
+        ]
+      },
+      {
+        "page": 30,
+        "captions": [
+          "Table 8  | Performance of MiniMax-Text-01 on core academic benchmarks."
+        ]
+      },
+      {
+        "page": 31,
+        "captions": []
+      },
+      {
+        "page": 32,
+        "captions": [
+          "Table 9  | Performance comparison of MiniMax-Text-01 on Ruler.",
+          "Table 10  | Performance comparison of MiniMax-Text-01 on LongBench v2.",
+          "Table 11.                                       the whole long-context extension training process."
+        ]
+      },
+      {
+        "page": 33,
+        "captions": [
+          "Table 11  | Performance comparison of MiniMax-Text-01 on MTOB."
+        ]
+      },
+      {
+        "page": 34,
+        "captions": [
+          "Table 12  | Performance comparison of MiniMax-Text-01 on in-house benchmarks."
+        ]
+      },
+      {
+        "page": 38,
+        "captions": []
+      },
+      {
+        "page": 39,
+        "captions": [
+          "Table 13  | Performance of MiniMax-VL-01 on academic and in-house benchmarks."
+        ]
+      },
+      {
+        "page": 68,
+        "captions": [
+          "Table 14  | Configuration of different models for MEGA-Bench."
+        ]
+      }
+    ],
+    "appendixPages": [
+      38
+    ]
+  },
+  {
+    "sourceId": "minimax-m1-paper",
+    "pages": 22,
+    "pdfPath": "article/pretraining/2506.13585v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 2,
+        "captions": []
+      },
+      {
+        "page": 3,
+        "captions": [
+          "Table 1  | The maximum supported input length and output length (# tokens) of different reason-"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": []
+      },
+      {
+        "page": 14,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      7
+    ]
+  },
+  {
+    "sourceId": "minimax-m2-paper",
+    "pages": 35,
+    "pdfPath": "article/pretraining/2605.26494v2.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 3,
+        "captions": []
+      },
+      {
+        "page": 4,
+        "captions": [
+          "Table 1  | Ablation studies for the MoE Fine-Grained Experts design and the Multi-Token Prediction"
+        ]
+      },
+      {
+        "page": 5,
+        "captions": [
+          "Table 3. These findings suggest that hybrid SWA’s attention coverage limitations critically impact",
+          "Table 2  | Pretraining evaluation at the M2 architecture scale: full attention baseline vs. hybrid SWA,"
+        ]
+      },
+      {
+        "page": 6,
+        "captions": [
+          "Table 3 | SFT benchmark at the M2 architecture scale: full attention baseline vs. hybrid SWA, covering"
+        ]
+      },
+      {
+        "page": 27,
+        "captions": [
+          "Table 4 reports M2.7 against four closed-weight frontier baselines (Claude Opus 4.6, Claude Sonnet"
+        ]
+      },
+      {
+        "page": 28,
+        "captions": [
+          "Table 4  | Performance of MiniMax-M2.7 versus closed-weight frontier baselines. The MiniMax-"
+        ]
+      },
+      {
+        "page": 29,
+        "captions": []
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "moonlight-muon",
+    "pages": 19,
+    "pdfPath": "article/pretraining/2502.16982v1.pdf",
+    "remaining": [
+      "toy代码与报告分布式算法不是同一规模的性能证据。"
+    ],
+    "tablePages": [
+      {
+        "page": 6,
+        "captions": []
+      },
+      {
+        "page": 7,
+        "captions": []
+      },
+      {
+        "page": 8,
+        "captions": []
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": []
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 16,
+        "captions": []
+      },
+      {
+        "page": 17,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      14,
+      15,
+      16
+    ]
+  },
+  {
+    "sourceId": "kimi-k2-paper",
+    "pages": 32,
+    "pdfPath": "article/pretraining/2507.20534v2.pdf",
+    "remaining": [
+      "agent轨迹SFT和RL不合并计入15.5T预训练。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": []
+      },
+      {
+        "page": 6,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": []
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 3: Performance comparison of Kimi-K2-Instruct against leading open-source and proprietary models across"
+        ]
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 4 presents a comprehensive comparison of Kimi-K2-Base against leading open-source foundation models across"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": []
+      },
+      {
+        "page": 19,
+        "captions": [
+          "Table 6 presents the passing rates of different models under various plugin–strategy combinations."
+        ]
+      }
+    ],
+    "appendixPages": [
+      15,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  {
+    "sourceId": "kimi-k25-paper",
+    "pages": 31,
+    "pdfPath": "article/pretraining/2602.02276v2.pdf",
+    "remaining": [
+      "已核对联合训练15T额外token与DEP；未逐项覆盖agent swarm RL。"
+    ],
+    "tablePages": [
+      {
+        "page": 3,
+        "captions": [
+          "Table 1: Performance comparison across different vision-text joint-training strategies. Early fusion with a lower vision"
+        ]
+      },
+      {
+        "page": 4,
+        "captions": []
+      },
+      {
+        "page": 7,
+        "captions": [
+          "Table 3: Overview of training stages: data composition, token volumes, sequence lengths, and trainable components."
+        ]
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 12,
+        "captions": [
+          "Table 4: Performance comparison of Kimi K2.5 against open-source and proprietary models. Bold denotes the global"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 5: Performance and token efficiency of some reasoning models. Average output token counts (in thousands) are"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 6: Performance comparison of Kimi K2.5 Agent Swarm against single-agent and proprietary baselines on agentic"
+        ]
+      },
+      {
+        "page": 24,
+        "captions": []
+      },
+      {
+        "page": 28,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      20,
+      22,
+      23,
+      24,
+      31
+    ]
+  },
+  {
+    "sourceId": "kimi-k3-paper",
+    "pages": 47,
+    "pdfPath": "article/pretraining/2607.24653v2.pdf",
+    "remaining": [
+      "Quantile Balancing、LatentMoE与完整RL附录尚未穷尽。"
+    ],
+    "tablePages": [
+      {
+        "page": 10,
+        "captions": []
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 26,
+        "captions": [
+          "Table 2 provides a comprehensive comparison of Kimi K3 against both proprietary and open-source baselines. Overall,"
+        ]
+      },
+      {
+        "page": 27,
+        "captions": [
+          "Table 2: Performance comparison of Kimi K3 against proprietary and open-source models. Bold denotes the best result for each"
+        ]
+      },
+      {
+        "page": 28,
+        "captions": []
+      },
+      {
+        "page": 29,
+        "captions": [
+          "Table 3: Results on our in-house benchmarks. Bold denotes the best reported result per benchmark; “-” denotes scores not yet",
+          "Table 4: Results on the in-house Kimi Webdev Bench: Kimi K3 (max) against Claude Opus 4.8 (max), both run with the Claude"
+        ]
+      },
+      {
+        "page": 30,
+        "captions": []
+      },
+      {
+        "page": 31,
+        "captions": []
+      },
+      {
+        "page": 32,
+        "captions": [
+          "Table 5: Headline independent third-party evaluations of Kimi K3 (as of July 23, 2026). Bold denotes the best result per benchmark"
+        ]
+      }
+    ],
+    "appendixPages": [
+      41,
+      43,
+      44,
+      45,
+      46
+    ]
+  }
+]

@@ -1,0 +1,306 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/WBt/xyWOKobQZkESYr9kV4KpZTg</id>
+  <title>arXiv Query: search_query=( (ti:"tensor parallelism" OR ti:"communication overlap") AND (abs:inference AND (abs:LLM OR abs:transformer) ) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=((ti:%22tensor+parallelism%22+OR+ti:%22communication+overlap%22)+AND+(abs:inference+AND+(abs:LLM+OR+abs:transformer)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>14</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.19645v2</id>
+    <title>Tensor-Parallelism with Partially Synchronized Activations</title>
+    <updated>2025-11-30T01:18:43Z</updated>
+    <link href="https://arxiv.org/abs/2506.19645v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.19645v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training and inference of Large Language Models (LLMs) with tensor-parallelism requires substantial communication to synchronize activations. Our findings suggest that with a few minor adjustments to current practices, LLMs can be trained without fully synchronizing activations, reducing bandwidth demands. We name this "Communication-Aware Architecture for Tensor-parallelism" (CAAT-Net). We train a 7B parameter CAAT-Net model and show that tensor-parallel communication can be reduced by up to 50% with no significant drop in pretraining accuracy across nearly all evaluated benchmarks. We also experiment with smaller 130M and 1.1B models to show the robustness and scalability of our method. We find that, in some scenarios, validation loss can even improve when reducing communication. Finally, we demonstrate how CAAT-Net accelerates both training and inference workloads across various settings and model sizes.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-24T14:09:48Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Itay Lamprecht</name>
+    </author>
+    <author>
+      <name>Asaf Karnieli</name>
+    </author>
+    <author>
+      <name>Yair Hanani</name>
+    </author>
+    <author>
+      <name>Niv Giladi</name>
+    </author>
+    <author>
+      <name>Daniel Soudry</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.21144v1</id>
+    <title>Scaling State-Space Models on Multiple GPUs with Tensor Parallelism</title>
+    <updated>2026-02-24T17:47:54Z</updated>
+    <link href="https://arxiv.org/abs/2602.21144v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.21144v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Selective state space models (SSMs) have rapidly become a compelling backbone for large language models, especially for long-context workloads. Yet in deployment, their inference performance is often bounded by the memory capacity, bandwidth, and latency limits of a single GPU, making multi-GPU execution increasingly necessary. Although tensor parallelism (TP) is widely used to scale Transformer inference, applying it to selective SSM blocks is non-trivial because the SSM mixer couples large projections with a sequence-wise recurrent state update and local mixing whose efficiency depends on preserving locality and avoiding synchronization in the critical path.
+  This paper presents a communication-efficient TP design for selective SSM inference that addresses three practical engineering challenges: enabling TTFT improvements via an SSM state cache across prefill and decode, partitioning the mixer's packed parameter tensor so that recurrent updates remain local while minimizing communication, and reducing TP aggregation overhead with quantized AllReduce. We evaluate on three representative SSM-based LLMs spanning pure-SSM and hybrid architectures - Mamba, Falcon-Mamba, and Zamba - on NVIDIA A6000 and A100 clusters. Our experiments show substantial throughput gains from tensor-parallel SSM inference, improving batch-request throughput by ~1.6-2.1x on 2 GPUs and ~2.6-4.0x on 4 GPUs for Mamba, with the largest benefits at long context lengths, and achieving a further ~10-18% throughput improvement from quantized all-reduce by lowering synchronization bandwidth overhead.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-24T17:47:54Z</published>
+    <arxiv:comment>Submitted to 46th IEEE International Conference on Distributed Computing Systems (ICDCS 2026)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Anurag Dutt</name>
+    </author>
+    <author>
+      <name>Nimit Shah</name>
+    </author>
+    <author>
+      <name>Hazem Masarani</name>
+    </author>
+    <author>
+      <name>Anshul Gandhi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.20727v4</id>
+    <title>SPD: Sync-Point Drop for Efficient Tensor Parallelism of Large Language Models</title>
+    <updated>2025-06-01T00:33:25Z</updated>
+    <link href="https://arxiv.org/abs/2502.20727v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.20727v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the rapid expansion in the scale of large language models (LLMs), enabling efficient distributed inference across multiple computing units has become increasingly critical. However, communication overheads from popular distributed inference techniques such as Tensor Parallelism pose a significant challenge to achieve scalability and low latency. Therefore, we introduce a novel optimization technique, Sync-Point Drop (SPD), to reduce communication overheads in tensor parallelism by selectively dropping synchronization on attention outputs. In detail, we first propose a block design that allows execution to proceed without communication through SPD. Second, we apply different SPD strategies to attention blocks based on their sensitivity to the model accuracy. The proposed methods effectively alleviate communication bottlenecks while minimizing accuracy degradation during LLM inference, offering a scalable solution for diverse distributed environments: SPD offered about 20% overall inference latency reduction with &lt; 1% accuracy regression for LLaMA2-70B inference over 8 GPUs.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-28T05:20:48Z</published>
+    <arxiv:comment>International Conference on Machine Learning (ICML) 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Han-Byul Kim</name>
+    </author>
+    <author>
+      <name>Duc Hoang</name>
+    </author>
+    <author>
+      <name>Arnav Kundu</name>
+    </author>
+    <author>
+      <name>Mohammad Samragh</name>
+    </author>
+    <author>
+      <name>Minsik Cho</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.19729v2</id>
+    <title>Amoeba: Runtime Tensor Parallel Transformation for LLM Inference Services</title>
+    <updated>2026-04-22T06:30:11Z</updated>
+    <link href="https://arxiv.org/abs/2509.19729v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.19729v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In Large Language Model (LLM) inference services, it is challenging to make a parallelism strategy configuration, to efficiently process the requests of variance context lengths. Requests of long context require high degree of parallelism to provide more memory for Key-Value (KV) Cache, while requests of short context prefer low degree of parallelism to increase concurrency, thus improving throughput. To maintain high throughput while supporting large context lengths on demand, we propose Amoeba, a runtime Tensor Parallel (TP) transformation for online LLM inference services, which adaptively adjusts the TP of running instances to align with the dynamics of incoming requests. Evaluations using real-world traces show that Amoeba improves throughput by 1.75x-6.57x compared to state-of-the-art solutions.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-24T03:15:37Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Haoyu Chen</name>
+    </author>
+    <author>
+      <name>Xue Li</name>
+    </author>
+    <author>
+      <name>Kun Qian</name>
+    </author>
+    <author>
+      <name>Yu Guan</name>
+    </author>
+    <author>
+      <name>Jin Zhao</name>
+    </author>
+    <author>
+      <name>Xin Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.11329v5</id>
+    <title>TokenWeave: Efficient Compute-Communication Overlap for Distributed LLM Inference</title>
+    <updated>2026-05-01T12:16:47Z</updated>
+    <link href="https://arxiv.org/abs/2505.11329v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.11329v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed inference of large language models (LLMs) using tensor parallelism can introduce communication overheads of $20$% even over GPUs connected via NVLink, a high-speed GPU interconnect. Several techniques have been proposed to mitigate these overheads by decomposing computations into smaller tasks and overlapping communication with these subtasks. However, none of these techniques are turned on by default during tensor-parallel serving in systems like vLLM, SGLang and TensorRT-LLM. This is because the number of tokens processed per iteration is typically kept small to support low-latency serving, and decomposing such smaller workloads to enable communication overlap results in worse performance. Further, the communication itself uses many streaming multiprocessors (SMs) that would otherwise be available for computation, increasing overhead.
+  We present TokenWeave, the first system to enable efficient compute-communication overlap for tensor-parallel model inference for token lengths as small as 1024. TokenWeave identifies RMSNorm, a previously overlooked operation, as crucial and optimizes it along with communication by implementing a novel fused AllReduce--RMSNorm kernel. Further, this kernel leverages the NVSHARP/Multimem feature available on modern GPUs (e.g., Hopper, Blackwell) to jointly perform communication and RMSNorm efficiently using only $2-8$ streaming multiprocessors (SMs) on an $8\times$H100 DGX system. Our evaluations demonstrate up to $\boldsymbol{1.28\times}$ speedup in latency (baseline$÷$ours) and up to $\boldsymbol{1.19\times}$ higher throughput (ours$÷$baseline) across multiple models and workloads. In several settings, TokenWeave delivers better performance than an equivalent model with all communication removed. The source code is available at https://github.com/microsoft/tokenweave.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-16T14:53:50Z</published>
+    <arxiv:comment>Accepted at MLSys 2026. In Versions 1 and 2, Figure 6 erroneously reports Multimem-AllReduce bandwidth rather than Multimem Reduce-Scatter bandwidth. In Version 4, we corrected the x-axis tick labels in Figure 7</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Raja Gond</name>
+    </author>
+    <author>
+      <name>Nipun Kwatra</name>
+    </author>
+    <author>
+      <name>Ramachandran Ramjee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.09510v3</id>
+    <title>Communication Compression for Tensor Parallel LLM Inference</title>
+    <updated>2026-01-06T09:08:21Z</updated>
+    <link href="https://arxiv.org/abs/2411.09510v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.09510v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have pushed the frontier of artificial intelligence but are comprised of hundreds of billions of parameters and operations. For faster inference latency, LLMs are deployed on multiple hardware accelerators through various Model Parallelism strategies. Our paper looks into the details on one such strategy - Tensor Parallel - and proposes to reduce latency by compressing inter-accelerator communication. We leverage fine grained quantization techniques to compress selected activations by 3.5 - 4.5x. Our proposed method leads up to 2x reduction of time-to-first-token (TTFT) with negligible model performance degradation.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-14T15:19:01Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jan Hansen-Palmus</name>
+    </author>
+    <author>
+      <name>Michael Truong Le</name>
+    </author>
+    <author>
+      <name>Oliver Hausdörfer</name>
+    </author>
+    <author>
+      <name>Alok Verma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.13846v1</id>
+    <title>Affinity-Aware Sharding for Delayed Tensor Parallelism</title>
+    <updated>2026-09-12T10:01:32Z</updated>
+    <link href="https://arxiv.org/abs/2609.13846v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.13846v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Delayed Tensor Parallelism (DTP) removes the blocking all-reduce of tensor-parallel Transformer inference. Every device adds its own partial output to its residual stream (and broadcasts it) immediately, but only gathers (receives) the other devices' partials $δ$ modules later. A TP to DTP change therefore amounts to a real architecture change, and dense Transformer models need to be retrained or distilled after adaptation. We show that DTP breaks the permutation symmetry of neurons inside FFNs and of KV heads inside attention modules, and that this symmetry breakage makes the sharding itself a modelling decision. We show that maximising the affinity between the KV heads and the FFN neurons co-located on a device, by permuting the dense model before sharding, speeds up the distillation or retraining process. The affinity is measured with a first-order approximation of the damage that losing a head's contribution does to each neuron's output, and the co-located affinity is maximised with a coordinate-ascent optimiser that alternates an exact balanced assignment of neurons with an exhaustive search over the KV head partitions. The whole procedure takes under two minutes on one GPU for Qwen3-0.6B and Danube3-500M. On these models, at $δ=1$, the affinity-optimised layouts reach any distillation target in about half to two thirds of the steps needed by the naive contiguous layouts, over the whole 10k-step range we tested, and every optimised seed beats every contiguous seed and all but one of the sixteen random layouts. We also show that the co-located affinity score at initialisation predicts the KL to the base model after training, across seventeen layouts ranging from anti-optimised to optimised (Pearson $-0.81$ and $-0.89$).</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-12T10:01:32Z</published>
+    <arxiv:comment>16 pages, 11 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Eloi de Reynal</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.11617v1</id>
+    <title>AnchorTP: Resilient LLM Inference with State-Preserving Elastic Tensor Parallelism</title>
+    <updated>2025-11-05T13:21:34Z</updated>
+    <link href="https://arxiv.org/abs/2511.11617v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.11617v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Model (LLM) inference services demand exceptionally high availability and low latency, yet multi-GPU Tensor Parallelism (TP) makes them vulnerable to single-GPU failures. We present AnchorTP, a state-preserving elastic TP framework for fast recovery. It (i) enables Elastic Tensor Parallelism (ETP) with unequal-width partitioning over any number of GPUs and compatibility with Mixture-of-Experts (MoE), and (ii) preserves model parameters and KV caches in GPU memory via a daemon decoupled from the inference process. To minimize downtime, we propose a bandwidth-aware planner based on a Continuous Minimal Migration (CMM) algorithm that minimizes reload bytes under a byte-cost dominance assumption, and an execution scheduler that pipelines P2P transfers with reloads. These components jointly restore service quickly with minimal data movement and without changing service interfaces. In typical failure scenarios, AnchorTP reduces Time to First Success (TFS) by up to 11x and Time to Peak (TTP) by up to 59% versus restart-and-reload.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-05T13:21:34Z</published>
+    <arxiv:comment>accpeted paper by Design, Automation and Test in Europe Conference (DATE'26). 8 pages in total with 6 figures and 2 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Wendong Xu</name>
+    </author>
+    <author>
+      <name>Chujie Chen</name>
+    </author>
+    <author>
+      <name>He Xiao</name>
+    </author>
+    <author>
+      <name>Kuan Li</name>
+    </author>
+    <author>
+      <name>Jing Xiong</name>
+    </author>
+    <author>
+      <name>Chen Zhang</name>
+    </author>
+    <author>
+      <name>Wenyong Zhou</name>
+    </author>
+    <author>
+      <name>Chaofan Tao</name>
+    </author>
+    <author>
+      <name>Yang Bai</name>
+    </author>
+    <author>
+      <name>Bei Yu</name>
+    </author>
+    <author>
+      <name>Ngai Wong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.07942v1</id>
+    <title>Towards Low-bit Communication for Tensor Parallel LLM Inference</title>
+    <updated>2024-11-12T17:11:46Z</updated>
+    <link href="https://arxiv.org/abs/2411.07942v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.07942v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tensor parallelism provides an effective way to increase server large language model (LLM) inference efficiency despite adding an additional communication cost. However, as server LLMs continue to scale in size, they will need to be distributed across more devices, magnifying the communication cost. One way to approach this problem is with quantization, but current methods for LLMs tend to avoid quantizing the features that tensor parallelism needs to communicate. Taking advantage of consistent outliers in communicated features, we introduce a quantization method that reduces communicated values on average from 16 bits to 4.2 bits while preserving nearly all of the original performance. For instance, our method maintains around 98.0% and 99.5% of Gemma 2 27B's and Llama 2 13B's original performance, respectively, averaged across all tasks we evaluated on.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-12T17:11:46Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Harry Dong</name>
+    </author>
+    <author>
+      <name>Tyler Johnson</name>
+    </author>
+    <author>
+      <name>Minsik Cho</name>
+    </author>
+    <author>
+      <name>Emad Soroush</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.05628v1</id>
+    <title>Towards Compute-Aware In-Switch Computing for LLMs Tensor-Parallelism on Multi-GPU Systems</title>
+    <updated>2026-05-07T03:29:51Z</updated>
+    <link href="https://arxiv.org/abs/2605.05628v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.05628v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tensor parallelism (TP) in large-scale LLM inference and training introduces frequent collective operations that dominate inter-GPU communication. While in-switch computing, exemplified by NVLink SHARP (NVLS), accelerates collective operations by reducing redundant data transfer, its communication-centric design philosophy introduces the mismatch between its communication mode and the memory semantic requirement of LLM's computation kernel. Such a mismatch isolates the compute and communication phases, resulting in underutilized resources and limited overlap in multi-GPU systems. To address the limitation, we propose CAIS, the first Compute-Aware In-Switch computing framework that aligns communication modes with computation's memory semantics requirement. CAIS consists of three integral techniques: (1) compute-aware ISA and microarchitecture extension to enable compute-aware in-switch computing. (2) merging-aware TB (Thread Block) coordination to improve the temporal alignment for efficient request merging. (3) graph-level dataflow optimizer to achieve a tight cross-kernel overlap. Evaluations on LLM workloads show that CAIS achieves 1.38$\times$ average end-to-end training speedup over the SOTA NVLS-enabled solution, and 1.61$\times$ over T3, the SOTA compute-communicate overlap solutions but do not leverage NVLS, demonstrating its effectiveness in accelerating TP on multi-GPU systems.</summary>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-07T03:29:51Z</published>
+    <arxiv:comment>15 pages, 18 figures, HPCA 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.AR"/>
+    <author>
+      <name>Chen Zhang</name>
+    </author>
+    <author>
+      <name>Qijun Zhang</name>
+    </author>
+    <author>
+      <name>Zhuoshan Zhou</name>
+    </author>
+    <author>
+      <name>Yijia Diao</name>
+    </author>
+    <author>
+      <name>Haibo Wang</name>
+    </author>
+    <author>
+      <name>Zhe Zhou</name>
+    </author>
+    <author>
+      <name>Zhipeng Tu</name>
+    </author>
+    <author>
+      <name>Zhiyao Li</name>
+    </author>
+    <author>
+      <name>Guangyu Sun</name>
+    </author>
+    <author>
+      <name>Zhuoran Song</name>
+    </author>
+    <author>
+      <name>Zhigang Ji</name>
+    </author>
+    <author>
+      <name>Jingwen Leng</name>
+    </author>
+    <author>
+      <name>Minyi Guo</name>
+    </author>
+  </entry>
+</feed>

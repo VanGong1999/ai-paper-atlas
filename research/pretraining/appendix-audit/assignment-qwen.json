@@ -1,0 +1,754 @@
+[
+  {
+    "sourceId": "qwen25",
+    "pages": 26,
+    "pdfPath": "article/pretraining/2412.15115v2.pdf",
+    "remaining": [
+      "不由总token扩展归因于某单个数据域。"
+    ],
+    "tablePages": [
+      {
+        "page": 3,
+        "captions": []
+      },
+      {
+        "page": 8,
+        "captions": []
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": []
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": []
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": []
+      },
+      {
+        "page": 16,
+        "captions": []
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 16: Performance of Qwen2.5 Models on RULER. YARN+DCA does not change the model behavior",
+          "Table 17: Performance of Qwen2.5 Models on LV-Eval and LongBench-Chat. YARN+DCA does not"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "qwen3",
+    "pages": 35,
+    "pdfPath": "article/pretraining/2505.09388v1.pdf",
+    "remaining": [
+      "思考模式RL/SFT预算与预训练三阶段分别登记。"
+    ],
+    "tablePages": [
+      {
+        "page": 3,
+        "captions": []
+      },
+      {
+        "page": 5,
+        "captions": []
+      },
+      {
+        "page": 6,
+        "captions": [
+          "Table 3: Comparison among Qwen3-235B-A22B-Base and other representative strong open-source",
+          "Table 4: Comparison among Qwen3-32B-Base and other strong open-source baselines. The highest"
+        ]
+      },
+      {
+        "page": 7,
+        "captions": [
+          "Table 5: Comparison among Qwen3-14B-Base, Qwen3-30B-A3B-Base, and other strong open-source",
+          "Table 6: Comparison among Qwen8B-Base and other strong open-source baselines. The highest and"
+        ]
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Table 7: Comparison among Qwen3-4B-Base and other strong open-source baselines. The highest and",
+          "Table 8: Comparison among Qwen3-1.7B-Base, Qwen3-0.6B-Base, and other strong open-source base-"
+        ]
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 9: Examples of SFT data for thinking and non-thinking modes during the thinking mode fusion"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 10: Multilingual benchmarks and the included languages. The languages are identified in IETF"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": []
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 13: Comparison among Qwen3-32B (Thinking) and other reasoning baselines. The highest and",
+          "Table 14: Comparison among Qwen3-32B (Non-thinking) and other non-reasoning baselines. The"
+        ]
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 15: Comparison among Qwen3-30B-A3B / Qwen3-14B (Thinking) and other reasoning baselines.",
+          "Table 16: Comparison among Qwen3-30B-A3B / Qwen3-14B (Non-thinking) and other non-reasoning"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": []
+      },
+      {
+        "page": 19,
+        "captions": [
+          "Table 19: Comparison among Qwen3-1.7B / Qwen3-0.6B (Thinking) and other reasoning baselines.",
+          "Table 20: Comparison among Qwen3-1.7B / Qwen3-0.6B (Non-thinking) and other non-reasoning"
+        ]
+      },
+      {
+        "page": 20,
+        "captions": []
+      },
+      {
+        "page": 21,
+        "captions": [
+          "Table 21: Comparison of reinforcement learning and on-policy distillation on Qwen3-8B. Numbers in",
+          "Table 22: Performance of Qwen3-32B after Reasoning RL (Stage 2), Thinking Mode Fusion (Stage 3), and"
+        ]
+      },
+      {
+        "page": 23,
+        "captions": []
+      },
+      {
+        "page": 24,
+        "captions": [
+          "Table 24: Benchmark scores for language: Spanish (es). The highest and second-best scores are shown",
+          "Table 25: Benchmark scores for language: French (fr). The highest and second-best scores are shown in"
+        ]
+      },
+      {
+        "page": 25,
+        "captions": [
+          "Table 26: Benchmark scores for language: Portuguese (pt). The highest and second-best scores are",
+          "Table 27: Benchmark scores for language: Italian (it). The highest and second-best scores are shown in"
+        ]
+      },
+      {
+        "page": 26,
+        "captions": [
+          "Table 28: Benchmark scores for language: Arabic (ar). The highest and second-best scores are shown in",
+          "Table 29: Benchmark scores for language: Japanese (ja). The highest and second-best scores are shown"
+        ]
+      },
+      {
+        "page": 27,
+        "captions": [
+          "Table 30: Benchmark scores for language: Korean (ko). The highest and second-best scores are shown in",
+          "Table 31: Benchmark scores for language: Indonesian (id). The highest and second-best scores are"
+        ]
+      },
+      {
+        "page": 28,
+        "captions": [
+          "Table 32: Benchmark scores for language: Russian (ru). The highest and second-best scores are shown",
+          "Table 33: Benchmark scores for language: Vietnamese (vi). The highest and second-best scores are"
+        ]
+      },
+      {
+        "page": 29,
+        "captions": [
+          "Table 34: Benchmark scores for language: German (de). The highest and second-best scores are shown",
+          "Table 35: Benchmark scores for language: Thai (th). The highest and second-best scores are shown in"
+        ]
+      },
+      {
+        "page": 30,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      23
+    ]
+  },
+  {
+    "sourceId": "qwen2-audio",
+    "pages": 16,
+    "pdfPath": "article/pretraining/2407.10759v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": []
+      },
+      {
+        "page": 6,
+        "captions": [
+          "Table 2: The results of Automatic Speech Recognition (ASR), Speech-to-Text Translation (S2TT), Speech"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "qwen25-omni",
+    "pages": 20,
+    "pdfPath": "article/pretraining/2503.20215v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 8,
+        "captions": []
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 4: Performance of Qwen2.5-Omni and other models for Chatting, ∗means that approximately 90%"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": []
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "qwen3-omni",
+    "pages": 25,
+    "pdfPath": "article/pretraining/2509.17765v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 6,
+        "captions": [
+          "Table 1: The architectural design of Qwen3-Omni-30B-A3B and the end-to-end first-packet latency for",
+          "Table 2 presents the theoretical first-packet latency for Qwen3-Omni under typical computational re-"
+        ]
+      },
+      {
+        "page": 7,
+        "captions": []
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 4: Text →Text performance of Qwen3-Omni-Instruct and other non-reasoning baselines. The",
+          "Table 5: Text →Text performance of Qwen3-Omni-Thinking and other reasoning baselines. The",
+          "Table 6: Transcription performance for Audio→Text tasks (ASR & S2TT), comparing Qwen3-Omni-"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 7: Voice interaction and audio reasoning performance for Audio→Text tasks, comparing Qwen3-",
+          "Table 8: Music understanding performance for Audio→Text tasks, comparing Qwen3-Omni-Instruct"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": [
+          "Table 9: Vision →Text performance of Qwen3-Omni-Instruct and other non-reasoning baselines. The",
+          "Table 10: Vision →Text performance of Qwen3-Omni-Thinking and other reasoning baselines. The"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 11: AudioVisual →Text performance of Qwen3-Omni-Instruct and other non-reasoning base-",
+          "Table 12: AudioVisual →Text performance of Qwen3-Omni-30B-A3B-Thinking and other reasoning",
+          "Table 13: Zero-Shot Speech Generation on Seed-TTS Test Set. The highest scores are shown in bold."
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 14: Multilingual Speech Generation on MiniMax Multilingual Test Set. The highest scores are",
+          "Table 15: Cross-Lingual Speech Generation on CosyVoice3 Cross-Lingual Test Set. The highest scores"
+        ]
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 16: We compare the performance of 30A3 models that are contemporaneous and identical in size"
+        ]
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 17: Transcription performance for Audio→Text tasks (ASR & S2TT), comparing Qwen3-Omni-",
+          "Table 18: Music understanding performance for Audio→Text tasks, comparing Qwen3-Omni-Thinking"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "qwen25-vl",
+    "pages": 23,
+    "pdfPath": "article/pretraining/2502.13923v1.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 4,
+        "captions": []
+      },
+      {
+        "page": 8,
+        "captions": []
+      },
+      {
+        "page": 11,
+        "captions": []
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 5: Performance of Qwen2.5-VL and other models on OCR, chart, and document understanding"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": []
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "qwen3-vl",
+    "pages": 42,
+    "pdfPath": "article/pretraining/2511.21631v2.pdf",
+    "remaining": [
+      "尚未逐项复核全部附录与实现提交；迁移时仍需核对数据权限、版本和本地预算。"
+    ],
+    "tablePages": [
+      {
+        "page": 4,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": []
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 2: Performance of Qwen3-VL-235B-A22B and top-tier models on visual benchmarks. The highest"
+        ]
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 3: Performance of medium-sized Qwen3-VL models and previous models on visual benchmarks."
+        ]
+      },
+      {
+        "page": 17,
+        "captions": []
+      },
+      {
+        "page": 18,
+        "captions": []
+      },
+      {
+        "page": 19,
+        "captions": []
+      },
+      {
+        "page": 21,
+        "captions": [
+          "Table 5: Comparison among Qwen3-VL-235B-A22B (Instruct) and other baselines. The highest and"
+        ]
+      },
+      {
+        "page": 22,
+        "captions": [
+          "Table 6: Comparison among Qwen3-VL-235B-A22B (Thinking) and other reasoning baselines. The",
+          "Table 7: Comparison among Qwen3-VL-32B-Instruct, Qwen3-VL-30B-A3B-Instruct, and corresponding"
+        ]
+      },
+      {
+        "page": 23,
+        "captions": [
+          "Table 8: Comparison among Qwen3-VL-32B (Thinking), Qwen3-VL-30B-A3B (Thinking), and corre-",
+          "Table 9: Comparison among Qwen3-VL-2B (Instruct), Qwen3-VL-4B (Instruct), Qwen3-VL-8B (Instruct)"
+        ]
+      },
+      {
+        "page": 24,
+        "captions": [
+          "Table 10: Comparison among Qwen3-VL-2B (Thinking), Qwen3-VL-4B (Thinking), Qwen3-VL-8B",
+          "Table 11: Ablation on Qwen3-ViT. We compare the performance metrics of Qwen3-ViT and SigLIP-2",
+          "Table 12: Ablation on DeepStack. We conduct the ablation study on the DeepStack using an internal 15B-"
+        ]
+      }
+    ],
+    "appendixPages": [
+      33,
+      34
+    ]
+  },
+  {
+    "sourceId": "qwen1",
+    "pages": 59,
+    "pdfPath": "article/pretraining/2309.16609v1.pdf",
+    "remaining": [
+      "未把后训练超参数当作预训练配置。"
+    ],
+    "tablePages": [
+      {
+        "page": 7,
+        "captions": []
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Table 2: Overall performance on widely-used benchmarks compared to open-source base models."
+        ]
+      },
+      {
+        "page": 9,
+        "captions": [
+          "Table 3: Results of QWEN on long-context inference using various techniques. Our experimental"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 4: Test Accuracy of QWEN preference model pretraining (PMP) and reward model (RM) on"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": [
+          "Table 5: Performance of aligned models on widely-used benchmarks. We report both zero-shot"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 6: Performance of QWEN on the in-house Chinese benchmark that evaluates its ability to use"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 7: The proportion of code generated by QWEN that is executable on the in-house evaluation",
+          "Table 8: Correctness of the final response on the in-house evaluation benchmark for Code Interpreter."
+        ]
+      },
+      {
+        "page": 15,
+        "captions": []
+      },
+      {
+        "page": 16,
+        "captions": []
+      },
+      {
+        "page": 18,
+        "captions": [
+          "Table 10: Results of pass@1 (%) on HumanEval and MBPP. Most scores are retrieved from the"
+        ]
+      },
+      {
+        "page": 19,
+        "captions": [
+          "Table 11: Zero-shot pass@1 (%) performance on the HUMANEVALPACK (synthesize) bench-",
+          "Table 12: Results of models on mathematical reasoning. We report the accuracy of QWEN for all"
+        ]
+      },
+      {
+        "page": 20,
+        "captions": []
+      },
+      {
+        "page": 37,
+        "captions": [
+          "Table 13: Results on MMLU. All are tested with five-shot accuracy. We provide the reported results",
+          "Table 14: Leaderboard results of C-Eval. We include the results of both proprietary models and"
+        ]
+      },
+      {
+        "page": 38,
+        "captions": [
+          "Table 15: Results on the other datasets of examination. Specifically, we report the results on"
+        ]
+      },
+      {
+        "page": 39,
+        "captions": [
+          "Table 16: Results on the datasets concerning knowledge and understanding. Specifically, we",
+          "Table 17: Results on the datasets related to natural language reasoning. Specifically, we report"
+        ]
+      },
+      {
+        "page": 40,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      2,
+      36
+    ]
+  },
+  {
+    "sourceId": "qwen2",
+    "pages": 26,
+    "pdfPath": "article/pretraining/2407.10671v4.pdf",
+    "remaining": [
+      "长上下文细节仅覆盖正文披露，不补写未公开数据配比。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": [
+          "Table 1: Architecture of Qwen2 dense and MoE models. For MoE models, 57B-A14B denotes that"
+        ]
+      },
+      {
+        "page": 9,
+        "captions": [
+          "Table 2: Performance of the 70B+ models. We compare Qwen2-72B with the baselines, including"
+        ]
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 3: Performance of the 30B+ dense models and 40B+ MoE models. Qwen2-57B-A14B, an"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 4: Performance of the 7B+ models. We compare Qwen2-7B with previously released state-of-"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": [
+          "Table 5: Performance of the smaller models. We compare our Qwen2-0.5B and Qwen2-1.5B"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 6: Performance of 70B+ instruction-tuned models. We compare Qwen2-72B-Instruct with"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 7: Performance of 30B+ dense and 40B+ MoE instruction-tuned models. We compare",
+          "Table 10 and Table 11, respectively."
+        ]
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 8: Performance of 7B+ instruction-tuned models. We compare Qwen2-7B-Instruct with the",
+          "Table 9: Performance of smaller instruction-tuned models. We compare both Qwen2-0.5B-Instruct"
+        ]
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 10: Performances of Qwen2-Instruct models on our in-house Chinese automatic evaluation",
+          "Table 11: Performances of Qwen2-Instruct models on our in-house English automatic evaluation"
+        ]
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 12: Performance of Qwen2-72B-Instruct and Qwen2-7B-Instruct on NeedleBench and"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": [
+          "Table 13: Performance of Qwen2-72B-Instruct and proprietary LLMs in multilingual human"
+        ]
+      },
+      {
+        "page": 19,
+        "captions": [
+          "Table 14: Performance of models in safety evaluation. We compare Qwen2-72B-Instruct with",
+          "Table 15: Contamination Analysis. The contaminated samples in this table are identified using a"
+        ]
+      },
+      {
+        "page": 20,
+        "captions": []
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "qwen35-omni",
+    "pages": 28,
+    "pdfPath": "article/pretraining/2604.15804v2.pdf",
+    "remaining": [
+      "编码器音频小时数不直接换算为主干预训练token。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": [
+          "Table 1: Architecture of Qwen3.5-Omni and end-to-end first-packet latency under audio/video settings"
+        ]
+      },
+      {
+        "page": 6,
+        "captions": [
+          "Table 2: Theoretical first-packet latency of Qwen3.5-Omni under different concurrency levels. A/V"
+        ]
+      },
+      {
+        "page": 7,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 4: Text →Text performance of Qwen3.5-Omni and Qwen3.5-Plus-Instruct. The highest scores"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 5: Audio benchmark comparison across Gemini-3.1 Pro, Qwen3.5-Omni-Flash, and Qwen3.5-",
+          "Table 7. For general understanding, Qwen3.5-Omni achieves state-of-the-art performance on DailyOmni"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": [
+          "Table 6: Vision →Text performance of Qwen3.5-Omni and Qwen3.5-Plus-Instruct. The highest scores"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 7: Audio-Visual →Text performance of Qwen3.5-Omni and Gemini-3.1-Pro. The highest scores",
+          "Table 8: Zero-shot speech generation on the SEED-TTS test set. Performance is measured by Word Error"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 9: Multilingual speech generation on the TTS multilingual test set. Performance is measured by",
+          "Table 10: Multilingual speech generation on the internal multilingual test set. Performance is measured"
+        ]
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 11: Cross-lingual speech generation on the Cross-Lingual benchmark. Performance is measured"
+        ]
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 12: Custom-voice multilingual speech generation on the multilingual test set. Performance is"
+        ]
+      },
+      {
+        "page": 25,
+        "captions": []
+      },
+      {
+        "page": 26,
+        "captions": [
+          "Table 13: Multilingual ASR performance on the FLEURS test set. Results are reported using Word Error"
+        ]
+      },
+      {
+        "page": 27,
+        "captions": [
+          "Table 14: Multilingual translation performance on the FLEURS en2xx and zh2xx test sets. Results are"
+        ]
+      },
+      {
+        "page": 28,
+        "captions": [
+          "Table 15: Multilingual translation performance on the FLEURS xx2en and xx2zh test sets. Results are"
+        ]
+      }
+    ],
+    "appendixPages": []
+  }
+]

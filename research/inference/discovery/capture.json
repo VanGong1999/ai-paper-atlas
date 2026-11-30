@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "cutoff": "2026-11-29T23:59:59Z",
+  "queries": [
+    {
+      "topic": "架构与缓存",
+      "query": "(ti:\"multi-head latent attention\" OR ti:\"grouped-query attention\" OR (ti:\"KV cache compression\" AND abs:inference)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22multi-head+latent+attention%22+OR+ti%3A%22grouped-query+attention%22+OR+%28ti%3A%22KV+cache+compression%22+AND+abs%3Ainference%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:12+00:00",
+      "rawPath": "research/inference/discovery/raw/query-01.atom",
+      "responseSha256": "218c9f8fb73525001d985797ff3630761d6cb81b76ab32dd0df95e12642c916d"
+    },
+    {
+      "topic": "算子与硬件",
+      "query": "(ti:FlashAttention OR ti:FlashInfer OR (ti:\"attention kernel\" AND abs:inference)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3AFlashAttention+OR+ti%3AFlashInfer+OR+%28ti%3A%22attention+kernel%22+AND+abs%3Ainference%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:15+00:00",
+      "rawPath": "research/inference/discovery/raw/query-02.atom",
+      "responseSha256": "0e416b16c544188330d8e323813275572a688233e7172c56dc9cc5173140384f"
+    },
+    {
+      "topic": "量化",
+      "query": "((ti:\"KV cache\" AND ti:quantization) OR (ti:\"large language model\" AND ti:\"4-bit\" AND abs:inference)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3A%22KV+cache%22+AND+ti%3Aquantization%29+OR+%28ti%3A%22large+language+model%22+AND+ti%3A%224-bit%22+AND+abs%3Ainference%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:18+00:00",
+      "rawPath": "research/inference/discovery/raw/query-03.atom",
+      "responseSha256": "216122ce0b679a6150c33f8befb565b30460678df074aca8a4e49529d3b8b297"
+    },
+    {
+      "topic": "调度与批处理",
+      "query": "(ti:\"LLM serving\" AND (ti:scheduling OR ti:batching OR ti:latency)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22LLM+serving%22+AND+%28ti%3Ascheduling+OR+ti%3Abatching+OR+ti%3Alatency%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:21+00:00",
+      "rawPath": "research/inference/discovery/raw/query-04.atom",
+      "responseSha256": "3ac75e8b8c7b7c609399b26fee180fb81fb17bc93bbf166c11984fdee8e2efd8"
+    },
+    {
+      "topic": "投机解码",
+      "query": "(ti:\"speculative decoding\" AND (ti:inference OR ti:serving OR ti:speculative)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22speculative+decoding%22+AND+%28ti%3Ainference+OR+ti%3Aserving+OR+ti%3Aspeculative%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:24+00:00",
+      "rawPath": "research/inference/discovery/raw/query-05.atom",
+      "responseSha256": "0a34c54ed91986bfc5b4e563a05b0177dba7863db02d75379510e6ad90fb59c4"
+    },
+    {
+      "topic": "通信与并行",
+      "query": "((ti:\"tensor parallelism\" OR ti:\"communication overlap\") AND (abs:inference AND (abs:LLM OR abs:transformer))) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3A%22tensor+parallelism%22+OR+ti%3A%22communication+overlap%22%29+AND+%28abs%3Ainference+AND+%28abs%3ALLM+OR+abs%3Atransformer%29%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:27+00:00",
+      "rawPath": "research/inference/discovery/raw/query-06.atom",
+      "responseSha256": "a5fa5eff2a65736fce7b508bfe42483dd9e69e46c7c0ab970afe4ac7701e1def"
+    },
+    {
+      "topic": "MoE部署",
+      "query": "((ti:\"MoE inference\" OR ti:\"expert parallelism\" OR ti:\"mixture-of-experts inference\") AND (abs:LLM OR abs:language)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3A%22MoE+inference%22+OR+ti%3A%22expert+parallelism%22+OR+ti%3A%22mixture-of-experts+inference%22%29+AND+%28abs%3ALLM+OR+abs%3Alanguage%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:30+00:00",
+      "rawPath": "research/inference/discovery/raw/query-07.atom",
+      "responseSha256": "c0c51366792fa7e77ff3ac3abf9fedaf26a0b083bf37a769a0390a0e2061d143"
+    },
+    {
+      "topic": "预填充解码解耦",
+      "query": "(ti:disaggregated AND (ti:\"LLM serving\" OR ti:\"prefill\" OR ti:\"KV cache\")) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Adisaggregated+AND+%28ti%3A%22LLM+serving%22+OR+ti%3A%22prefill%22+OR+ti%3A%22KV+cache%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:33+00:00",
+      "rawPath": "research/inference/discovery/raw/query-08.atom",
+      "responseSha256": "074b915e912436b243d07a9564e19e3c094aa1829713b6c3bb17b25cda5bc0ed"
+    },
+    {
+      "topic": "缓存与路由",
+      "query": "((ti:\"prefix caching\" OR ti:\"cache-aware routing\" OR ti:\"prefix cache\") AND (abs:serving OR abs:inference)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3A%22prefix+caching%22+OR+ti%3A%22cache-aware+routing%22+OR+ti%3A%22prefix+cache%22%29+AND+%28abs%3Aserving+OR+abs%3Ainference%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:36+00:00",
+      "rawPath": "research/inference/discovery/raw/query-09.atom",
+      "responseSha256": "5e69204ccfe6b816e548bfc7ca87357da2dcc5b0b02e86ecb7156e07674e3a2e"
+    },
+    {
+      "topic": "多租户与公平",
+      "query": "((ti:\"multi-tenant\" AND (ti:LoRA OR ti:LLM)) OR (ti:LoRA AND ti:serving)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3A%22multi-tenant%22+AND+%28ti%3ALoRA+OR+ti%3ALLM%29%29+OR+%28ti%3ALoRA+AND+ti%3Aserving%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:40+00:00",
+      "rawPath": "research/inference/discovery/raw/query-10.atom",
+      "responseSha256": "00d5f363f05c15c0077a6ce3d6fee74e166094e75cdaa3a105975a65d4a58e7f"
+    },
+    {
+      "topic": "多模态",
+      "query": "((ti:multimodal AND ti:serving) OR (ti:multimodal AND ti:inference AND ti:scheduling)) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3Amultimodal+AND+ti%3Aserving%29+OR+%28ti%3Amultimodal+AND+ti%3Ainference+AND+ti%3Ascheduling%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:42+00:00",
+      "rawPath": "research/inference/discovery/raw/query-11.atom",
+      "responseSha256": "e5e1ede4fdd50fe6fdce5cd09613c24580d5d9ff3402edf222ae654caa36fdb0"
+    },
+    {
+      "topic": "生产评测",
+      "query": "((ti:benchmarking OR ti:benchmark) AND (ti:\"LLM serving\" OR ti:\"LLM inference\")) AND submittedDate:[201701010000 TO 202611292359]",
+      "start": 0,
+      "limit": 10,
+      "sortBy": "relevance",
+      "sortOrder": "descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28ti%3Abenchmarking+OR+ti%3Abenchmark%29+AND+%28ti%3A%22LLM+serving%22+OR+ti%3A%22LLM+inference%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611292359%5D&start=0&max_results=10&sortBy=relevance&sortOrder=descending",
+      "fetchedAt": "2026-11-29T15:24:45+00:00",
+      "rawPath": "research/inference/discovery/raw/query-12.atom",
+      "responseSha256": "5fd3010f036e9f49a52d5c5728ca3a1c0c4bdb7799bda2ffac8f478a6349a4e4"
+    }
+  ],
+  "seeds": [
+    {
+      "sourceId": "vllm",
+      "version": "2309.06180v1",
+      "url": "https://arxiv.org/html/2309.06180v1",
+      "fetchedAt": "2026-11-29T15:24:48+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-vllm.html.gz",
+      "responseSha256": "cdd57e1b503f1503fc221973f15bb049fe61a3a4a8a95474aac242f5a828df21"
+    },
+    {
+      "sourceId": "sarathi-serve",
+      "version": "2403.02310v3",
+      "url": "https://arxiv.org/html/2403.02310v3",
+      "fetchedAt": "2026-11-29T15:24:51+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-sarathi-serve.html.gz",
+      "responseSha256": "473e2a8c8a4c19f077a09f2bf81d1e8c1057cf79740253aaff606f7bf15c9d20"
+    },
+    {
+      "sourceId": "deepseek-v2",
+      "version": "2405.04434v5",
+      "url": "https://arxiv.org/html/2405.04434v5",
+      "fetchedAt": "2026-11-29T15:24:54+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-deepseek-v2.html.gz",
+      "responseSha256": "2b95222a510a3b4edccd243afced25db7b88284bb78ad548b4086d3888b45cbb"
+    },
+    {
+      "sourceId": "sglang",
+      "version": "2312.07104v2",
+      "url": "https://arxiv.org/html/2312.07104v2",
+      "fetchedAt": "2026-11-29T15:24:57+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-sglang.html.gz",
+      "responseSha256": "e5832b8bacdfe540d48406fd7d96a7e9b62e39f4135bb7ef08440ab41a301a11"
+    },
+    {
+      "sourceId": "distserve",
+      "version": "2401.09670v3",
+      "url": "https://arxiv.org/html/2401.09670v3",
+      "fetchedAt": "2026-11-29T15:25:00+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-distserve.html.gz",
+      "responseSha256": "6a026577132d18b5ce60554fee75d773026a4cb4dd2586015b4fbb3614d4c556"
+    },
+    {
+      "sourceId": "mooncake",
+      "version": "2407.00079v5",
+      "url": "https://arxiv.org/html/2407.00079v5",
+      "fetchedAt": "2026-11-29T15:25:03+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-mooncake.html.gz",
+      "responseSha256": "06a906393882b4e19be4e6d0b4ce61ccdf91e2359c1c3671a4a3fa274a474e7e"
+    },
+    {
+      "sourceId": "flashinfer",
+      "version": "2501.01005v2",
+      "url": "https://arxiv.org/html/2501.01005v2",
+      "fetchedAt": "2026-11-29T15:25:06+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-flashinfer.html.gz",
+      "responseSha256": "0a3896f502277e33ed49e499cd4e1cc733e5538aa667a27707fd1f414c996fbd"
+    },
+    {
+      "sourceId": "deepseek-v3",
+      "version": "2412.19437v2",
+      "url": "https://arxiv.org/html/2412.19437v2",
+      "fetchedAt": "2026-11-29T15:25:09+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-deepseek-v3.html.gz",
+      "responseSha256": "0768b63dd7e9cb632e71002c823275cf018a49dd3053ea9663c9c5a58eaee4a2"
+    },
+    {
+      "sourceId": "eagle3",
+      "version": "2503.01840v3",
+      "url": "https://arxiv.org/html/2503.01840v3",
+      "fetchedAt": "2026-11-29T15:25:14+00:00",
+      "rawPath": "research/inference/discovery/raw/seed-eagle3.html.gz",
+      "responseSha256": "0e6117887a2afb54d3020d79021d3558574437cbddf991e7b51b0c8b7e92bf79"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/R8kczl8BWoTjFryPoyvBNNJPDVI</id>
+  <title>arXiv Query: search_query=( (ti:"prefix caching" OR ti:"cache-aware routing" OR ti:"prefix cache") AND (abs:serving OR abs:inference) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:36Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=((ti:%22prefix+caching%22+OR+(ti:%22cache-aware+routing%22+OR+ti:%22prefix+cache%22))+AND+(abs:serving+OR+abs:inference))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>18</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.10726v3</id>
+    <title>CacheSolidarity: Preventing Prefix Caching Side Channels in Multi-Tenant LLM Serving Systems</title>
+    <updated>2026-10-29T09:58:08Z</updated>
+    <link href="https://arxiv.org/abs/2603.10726v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.10726v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) rely on optimizations like Automatic Prefix Caching (APC) to accelerate inference. APC works by reusing previously computed states for the beginning part of a request (prefix), when another request starts with the same text. While APC improves throughput, it introduces timing side channels: cache hits are faster than misses, creating observable latency differences. In multi-tenant systems, attackers can exploit these differences to infer sensitive information, e.g., by incrementally reconstructing another user's request by observing hit/miss patterns. Current defenses take a sledgehammer approach: they disable APC and cache sharing, isolating users, and sacrificing efficiency for regular users. This paper presents CacheSolidarity, a system that secures multi-tenant LLM serving systems against APC side channels without sacrificing performance and efficiency. CacheSolidarity monitors cache reuse across users, flags suspicious sharing, and selectively isolates prefixes, restricting their reuse only when necessary. Evaluation shows that CacheSolidarity enables up to 70% higher cache reuse and 30% lower inference latency compared to existing user-isolation defenses. CacheSolidarity's lightweight design demonstrates how LLM serving can be secured without sacrificing performance or incurring unbearable overheads.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-11T12:59:12Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Panagiotis Georgios Pennas</name>
+    </author>
+    <author>
+      <name>Konstantinos Papaioannou</name>
+    </author>
+    <author>
+      <name>Marco Guarnieri</name>
+    </author>
+    <author>
+      <name>Thaleia Dimitra Doudali</name>
+    </author>
+    <arxiv:doi>10.1145/3801927.3858638</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3801927.3858638" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.19379v3</id>
+    <title>Marconi: Prefix Caching for the Era of Hybrid LLMs</title>
+    <updated>2025-04-10T05:06:29Z</updated>
+    <link href="https://arxiv.org/abs/2411.19379v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.19379v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid models that combine the language modeling capabilities of Attention layers with the efficiency of Recurrent layers (e.g., State Space Models) have gained traction in practically supporting long contexts in Large Language Model serving. Yet, the unique properties of these models complicate the usage of complementary efficiency optimizations such as prefix caching that skip redundant computations across requests. Most notably, their use of in-place state updates for recurrent layers precludes rolling back cache entries for partial sequence overlaps, and instead mandates only exact-match cache hits; the effect is a deluge of (large) cache entries per sequence, most of which yield minimal reuse opportunities. We present Marconi, the first system that supports efficient prefix caching with Hybrid LLMs. Key to Marconi are its novel admission and eviction policies that more judiciously assess potential cache entries based not only on recency, but also on (1) forecasts of their reuse likelihood across a taxonomy of different hit scenarios, and (2) the compute savings that hits deliver relative to memory footprints. Across diverse workloads and Hybrid models, Marconi achieves up to 34.4$\times$ higher token hit rates (71.1% or 617 ms lower TTFT) compared to state-of-the-art prefix caching systems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-28T21:10:20Z</published>
+    <arxiv:comment>MLSys 2025 camera-ready version</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Rui Pan</name>
+    </author>
+    <author>
+      <name>Zhuang Wang</name>
+    </author>
+    <author>
+      <name>Zhen Jia</name>
+    </author>
+    <author>
+      <name>Can Karakus</name>
+    </author>
+    <author>
+      <name>Luca Zancato</name>
+    </author>
+    <author>
+      <name>Tri Dao</name>
+    </author>
+    <author>
+      <name>Yida Wang</name>
+    </author>
+    <author>
+      <name>Ravi Netravali</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.16857v1</id>
+    <title>ShadowServe: Interference-Free KV Cache Fetching for Distributed Prefix Caching</title>
+    <updated>2025-09-21T00:59:45Z</updated>
+    <link href="https://arxiv.org/abs/2509.16857v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.16857v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed prefix caching accelerates long-context LLM serving by reusing KV cache entries for common context prefixes. However, KV cache fetches can become a bottleneck when network bandwidth is limited. Compression mitigates the bandwidth issue, but can degrade overall performance when decompression interferes with model computation.
+  We present ShadowServe, the first SmartNIC-accelerated, interference-free prefix caching system for LLM serving. ShadowServe separates a control plane on the host and a data plane fully offloaded to the SmartNIC, which eliminates interference to both host GPU and CPU. To overcome the SmartNIC's limited compute and memory resources, we design a chunked pipeline that parallelizes data plane operations across the SmartNIC's compute resources, and a minimal-copy memory management scheme that reduces memory pressure on the SmartNIC. Compared to state-of-the-art solutions, ShadowServe achieves up to 2.2x lower loaded time-per-output-token (TPOT), and reduces time-to-first-token (TTFT) by up to 1.38x in low-bandwidth scenarios (&lt;= 20 Gbps), translating to up to 1.35x higher throughput.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-21T00:59:45Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Xingyu Xiang</name>
+    </author>
+    <author>
+      <name>Raj Joshi</name>
+    </author>
+    <author>
+      <name>Yuhan Liu</name>
+    </author>
+    <author>
+      <name>Jiayi Yao</name>
+    </author>
+    <author>
+      <name>Chenxingyu Zhao</name>
+    </author>
+    <author>
+      <name>Junchen Jiang</name>
+    </author>
+    <author>
+      <name>Yang Zhou</name>
+    </author>
+    <author>
+      <name>Eddie Kohler</name>
+    </author>
+    <author>
+      <name>Minlan Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.13412v1</id>
+    <title>Bursts That Outlast Themselves: Persistent Degradation in Prefix-Cached Agent Serving</title>
+    <updated>2026-11-10T00:46:51Z</updated>
+    <link href="https://arxiv.org/abs/2611.13412v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13412v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM agents drive inference engines with closed-loop sessions whose context grows every turn, and serving them economically depends on prefix caching: a hit costs an incremental prefill of about a thousand tokens, a miss recomputes a 10--40K-token context. We show that this makes prefix-cached agent serving metastable. With an identical base workload, a few minutes of extra arrivals leaves a vLLM server in a degraded regime--a ~10% hit ratio, about half the throughput, and a backlog that grows for the remaining 70 minutes--while its no-burst twin stays healthy (9 of 12 pairs; none in the reverse direction). The regime appears at loads the cache-warm server sustains, is absent without prefix caching, and also appears with Qwen3-32B on SWE-bench agent trace shapes and on SGLang, which tolerates larger triggers. Slower service keeps more sessions in the system, their working set outgrows the KV pool, and every turn becomes a recomputation; a first-order workload-balance condition, calibrated independently, brackets when the regime can drain. Getting out is the harder problem: throttling new admissions recovered 1 of 7 matched collapsed runs, while suspending admitted sessions against a capacity-based limit recovered all of them within minutes. A CPU offload tier delays the collapse but does not prevent it. A budgeter that bounds the resident KV demand of active sessions to the pool, with thresholds that need no per-workload tuning, prevented the failure in every run we tested.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-10T00:46:51Z</published>
+    <arxiv:comment>12 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Wen Huang</name>
+    </author>
+    <author>
+      <name>Jack Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.05219v1</id>
+    <title>Sparse Prefix Caching for Hybrid and Recurrent LLM Serving</title>
+    <updated>2026-04-17T09:24:58Z</updated>
+    <link href="https://arxiv.org/abs/2605.05219v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.05219v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prefix caching is a key latency optimization for autoregressive LLM serving, yet existing systems assume dense per-token key/value reuse. State-space models change the structure of the problem: a recurrent layer can resume from a single stored state rather than requiring the entire token history. This asymmetry opens a new design point between no reuse and dense caching: store exact recurrent states at a sparse set of checkpoint positions and, on a cache hit, resume from the deepest stored checkpoint and recompute the remaining suffix exactly.
+  We formalize sparse prefix caching as checkpoint placement under a distribution over overlap depths, yielding an exact O(NM) dynamic program. For use cases where requests share a non-trivial prefix (e.g. asking different questions about a single long document), we show that our method consistently improves the Pareto frontier traced by standard heuristics on real-world data. Across QuALITY and System Prompts, distribution-aware placement dominates every fixed-budget baseline on the measured layer-group Pareto frontier and matches or outperforms the strongest heuristic (block caching) while typically using substantially fewer checkpoints, with the largest gains at low checkpoint budgets where the overlap distribution is most non-uniform. The method is most relevant when many requests share a substantial but not identical prefix within a retained cache entry. It preserves exact outputs, does not change the recurrent computation itself or require new recurrent update kernels, applies to recurrent/SSM layers whose hidden state can be extracted and restored exactly, and for hybrid models can be combined with existing KV-cache compression techniques.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-17T09:24:58Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mikhail Shirokikh</name>
+    </author>
+    <author>
+      <name>Sergey Nikolenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.08523v3</id>
+    <title>InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching</title>
+    <updated>2025-09-16T10:33:29Z</updated>
+    <link href="https://arxiv.org/abs/2507.08523v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.08523v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern software systems generate massive volumes of runtime logs, necessitating efficient and accurate log parsing to enable critical downstream tasks such as anomaly detection and root cause analysis. Recently, large language models (LLMs) have achieved advanced accuracy on log parsing, but their deployment in production environments faces two major limitations: (1) the privacy risks associated with commercial LLMs, driving the adoption of local deployment, and (2) the stringent latency and throughput requirements imposed by high-volume log streams, which existing LLM-based parsers fail to meet. Although recent efforts have reduced the number of LLM queries, they overlook the high latency of the LLM invocations, where concurrent log parsing requests can cause serve performance degradation of LLM inference system.
+  In this study, we present InferLog, the first LLM inference optimization method for online log parsing. Our key insight is that the inference efficiency emerges as the vital bottleneck in LLM-based online log parsing, rather than parsing accuracy. InferLog accelerates inference by designing (1) A Prefix-aware ICL Refinement policy to refine the examples and permutation of in-context learning to improve the prefix caching efficiency. (2) A rapid and task-specific configuration tuning pipeline based on meta-learning to find the optimal LLM scheduling-related configuration for dynamic log parsing workloads. The experimental results based on Loghub dataset and vLLM demonstrate that InferLog significantly outperforms existing inference optimization methods and markedly accelerates the state-of-the-art LLM-based log parser without compromising parsing accuracy.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-11T12:21:29Z</published>
+    <arxiv:comment>Accepted by ICSE '26 (The 48th IEEE/ACM International Conference on Software Engineering)</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Yilun Wang</name>
+    </author>
+    <author>
+      <name>Pengfei Chen</name>
+    </author>
+    <author>
+      <name>Haiyu Huang</name>
+    </author>
+    <author>
+      <name>Zilong He</name>
+    </author>
+    <author>
+      <name>Gou Tan</name>
+    </author>
+    <author>
+      <name>Chuanfu Zhang</name>
+    </author>
+    <author>
+      <name>Jingkai He</name>
+    </author>
+    <author>
+      <name>Zibin Zheng</name>
+    </author>
+    <arxiv:doi>10.1145/3744916.3764523</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3744916.3764523" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.24179v1</id>
+    <title>KVCompass: A Discovery Plane for Internet-Scale Prefix Cache Sharing in LLM Serving</title>
+    <updated>2026-10-16T19:54:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.24179v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.24179v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>KV cache reuse is one of the most effective ways to reduce LLM inference cost, but today its benefits are largely confined to a single cluster. When a provider serves the same model across geographically distributed regions, each region may repeatedly prefill the same popular prefixes, wasting GPU time and increasing time-to-first-token (TTFT). Exploiting reuse across regions involves discovering which worker currently holds a reusable KV cache for each request's prefix. We show that this KV cache discovery problem is structurally harder than conventional object lookup. Unlike hash-placement mechanisms such as DHTs, where an object's location is a deterministic function of its key, KV caches are created on the workers that serve requests, and their holder sets change with subsequent requests and KV cache evictions. KV cache discovery therefore calls for decoupling KV cache identity from placement. We present KVCompass, a discovery plane for Internet-scale KV cache sharing. The discovery index supports variable-length prefix lookup with constant-time local table reads at the edge, allowing each request to be forwarded to the worker that best balances KV cache reuse against load and network distance. Evaluation includes a 64-worker geo-distributed simulation and a 14-worker three-continent real-machine testbed. Evaluation shows that KVCompass achieves $1.3-14\times$ lower P99 TTFT than the baselines, up to $3.7\times$ lower P99 end-to-end latency, up to $4.7\times$ the throughput, and a peak load factor within 2% of the Oracle floor.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-16T19:54:51Z</published>
+    <arxiv:comment>26 pages. Accepted for publication in Proceedings of the ACM on Measurement and Analysis of Computing Systems (POMACS)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Shiyi Ling</name>
+    </author>
+    <author>
+      <name>Fei Fang</name>
+    </author>
+    <author>
+      <name>Chen Qian</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.41508v1</id>
+    <title>HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads</title>
+    <updated>2026-10-30T09:59:44Z</updated>
+    <link href="https://arxiv.org/abs/2610.41508v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.41508v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid large language models combine full-attention and recurrent linear layers to reduce inference costs. Prefix caching can further reduce redundant computation across requests, but a recurrent checkpoint cannot recover an earlier state corresponding to a shorter prefix. Existing hybrid prefix caching systems retain checkpoints at selected boundaries to support common reuse patterns in conventional conversations. However, agent workloads modify and revisit earlier contexts, exposing reusable prefixes whose checkpoints were never saved or have already been evicted. A straightforward approach is to retain more checkpoints to reduce recomputation, but their cumulative footprint can displace reusable prefixes from other sessions and cause additional cache misses. To address these problems, we present HiState, a prefix cache management system for hybrid models serving agent workloads. Our key observation is that prefix reuse accesses all matching key-value (KV) entries but only one recurrent checkpoint, regardless of how many checkpoints are retained. This asymmetry allows HiState to retain historical checkpoints on SSD while prioritizing fast memory for KV entries: each hit retrieves only one checkpoint whose size is independent of context length. Within this hierarchy, we propose adaptive interval control to balance checkpoint storage against recomputation, and unified eviction to coordinate checkpoint sparsification with reclamation of stale trajectories. We implement HiState on top of vLLM and evaluate it on two public coding-agent trace datasets and controlled microbenchmarks. On real agent traces, HiState achieves up to 5.73x and 5.44x speedups in p99 TTFT over vLLM-Marconi and SGLang-HiCache, respectively.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-30T09:59:44Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zaifeng Pan</name>
+    </author>
+    <author>
+      <name>Lucas Wang</name>
+    </author>
+    <author>
+      <name>Xinwei Qiang</name>
+    </author>
+    <author>
+      <name>Yanbo Zhou</name>
+    </author>
+    <author>
+      <name>Chang Chen</name>
+    </author>
+    <author>
+      <name>Zhengding Hu</name>
+    </author>
+    <author>
+      <name>Yue Guan</name>
+    </author>
+    <author>
+      <name>Yufei Ding</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.01126v1</id>
+    <title>Spatial Prefix Caching for Wireless Edge LLM Inference: A Stochastic-Geometry and Queueing Framework</title>
+    <updated>2026-08-02T09:51:15Z</updated>
+    <link href="https://arxiv.org/abs/2608.01126v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.01126v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prefix caching reuses the key--value (KV) states of shared prompt prefixes and can substantially reduce the time to first token (TTFT) of large language model (LLM) inference. In a wireless edge network, however, prefix states are distributed across geographically separated GPU nodes. A nearby node offers a short radio path but may provide little reuse, whereas a more distant node may cache a longer matching prefix but incur additional communication and queueing delay. Moreover, persistent prefixes and active-request KV states compete for the same GPU memory, so aggressive caching can reduce inference concurrency and create queueing hotspots. This paper develops a stochastic-geometry and queueing framework for this spatial communication--caching--computation tradeoff. We represent the prompt workload by a prefix forest and define an ancestor-closed cache profile that may contain multiple reusable prefixes. Edge GPU nodes form a Poisson point process and are independently marked by cache profile, yielding analytically tractable spatial tiers. We derive the profile-association probability, conditional serving-distance distribution, token-level computation-offloading ratio, and TTFT coverage probability under a load-aware association policy. A fixed-point formulation captures the coupling between spatial association and multi-server GPU queues, while an outer optimization selects the cache-profile distribution subject to static-memory and stability constraints. Analytical and Monte Carlo results agree closely. The results show that the latency-optimal node need not be the nearest node, that TTFT can be non-monotonic in cached-prefix depth because of GPU-memory coupling.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-02T09:51:15Z</published>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Le Yang</name>
+    </author>
+    <author>
+      <name>Zhouyong Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.30310v2</id>
+    <title>Tail-Replay: Escaping the Curse of Linear Attention in Prefix Caching for Hybrid LLMs</title>
+    <updated>2026-10-15T14:12:48Z</updated>
+    <link href="https://arxiv.org/abs/2608.30310v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.30310v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hybrid large language models interleave full-attention layers with linear-attention layers to reduce the cost of long-context inference. This structure complicates prefix caching: full-attention key-value caches are token-addressable, whereas linear-attention layers maintain recurrent states that cannot be rolled back to arbitrary prefix boundaries. Existing hybrid prefix caching methods address this mismatch by storing recurrent-state checkpoints. As a result, token-level matches are directly usable only at positions aligned with stored checkpoints, constraining prefix reuse to a discrete set of boundaries. We present Tail-Replay, a prefix caching mechanism that enables unconstrained token-level prefix reuse in hybrid large language models. The key insight is that linear-attention mechanisms such as Gated DeltaNet can be viewed as a structured, lossy compression of the input prefix: gated recurrent updates progressively attenuate the contributions of earlier inputs. Consequently, the recurrent state of a matched prefix can be well approximated by replaying only a short, recent suffix of that prefix. Tail-Replay exploits this property by caching the exact full-attention key-value cache while omitting recurrent-state checkpoints. On a cache hit, it reconstructs the linear-attention states by replaying a short, recent suffix of the matched prefix. As a result, the reuse boundary is determined by the shared tokens rather than by recurrent-state checkpoints. We evaluate Tail-Replay on three Gated DeltaNet-based hybrid models using the LongBench and RULER benchmarks. With only a 5--10\% replay budget, it retains 92.8--99.9\% of full-prefill quality on LongBench and RULER. For serving efficiency, we evaluate time-to-first-token speedups across multiple matched-prefix lengths---8K, 16K, and 32K. The speedup grows with prefix length, reaching $9.1$--$14.3\times$ over full prefill at 32K.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-31T06:27:07Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yirui Liu</name>
+    </author>
+    <author>
+      <name>Ruoling Qi</name>
+    </author>
+    <author>
+      <name>Xuaner Wu</name>
+    </author>
+    <author>
+      <name>Penghang Liu</name>
+    </author>
+    <author>
+      <name>Jian Chen</name>
+    </author>
+  </entry>
+</feed>

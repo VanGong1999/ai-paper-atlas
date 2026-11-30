@@ -1,0 +1,5 @@
+--extra-index-url https://flashinfer.ai/whl/cu124/torch2.6
+# Install in a DIFFERENT virtual environment from vLLM.
+sglang[srt]==0.4.6.post5
+transformers==4.51.1
+huggingface-hub==0.30.2

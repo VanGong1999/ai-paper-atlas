@@ -8,3 +8,9 @@ docs
 .superpowers
 .playwright-cli
 output
+__pycache__/
+
+# Downloaded papers and generated full-text archives stay local.
+/public/article/**/*.pdf
+/public/article/**/*.txt
+/public/article/**/text-index/

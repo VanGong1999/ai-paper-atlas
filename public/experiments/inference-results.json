@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "label": "CPU 实测 · K/V 缓存增量计算",
+  "kind": "measured",
+  "model": "单层合成因果注意力 · 多头",
+  "modelRevision": "attention-v1:heads=4,width=64,weights-seed=1729,prompt-seed=2041",
+  "framework": "NumPy (einsum, optimize=False)",
+  "frameworkVersion": "2.2.6",
+  "hardware": "Apple M4 CPU",
+  "dtype": "float32",
+  "inputTokens": 192,
+  "outputTokens": 12,
+  "concurrency": 1,
+  "requestRate": null,
+  "cache": "cold",
+  "warmups": 3,
+  "startedAt": "2026-11-29T15:18:33.466904+00:00",
+  "requests": [
+    {
+      "id": "cpu-01",
+      "sentMs": 0.004083,
+      "firstMs": 9.528082999999999,
+      "endMs": 10.334624999999999,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 10.334624999999999
+    },
+    {
+      "id": "cpu-02",
+      "sentMs": 10.347083,
+      "firstMs": 18.358125,
+      "endMs": 19.180042,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 19.180042
+    },
+    {
+      "id": "cpu-03",
+      "sentMs": 19.1995,
+      "firstMs": 30.62625,
+      "endMs": 31.085,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 31.085
+    },
+    {
+      "id": "cpu-04",
+      "sentMs": 31.096667,
+      "firstMs": 38.422917,
+      "endMs": 39.192042,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 39.192042
+    },
+    {
+      "id": "cpu-05",
+      "sentMs": 39.20925,
+      "firstMs": 48.834624999999996,
+      "endMs": 49.436625,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 49.436625
+    },
+    {
+      "id": "cpu-06",
+      "sentMs": 49.451667,
+      "firstMs": 63.565667000000005,
+      "endMs": 64.585625,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 64.585625
+    },
+    {
+      "id": "cpu-07",
+      "sentMs": 64.655083,
+      "firstMs": 74.906375,
+      "endMs": 75.487875,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 75.487875
+    },
+    {
+      "id": "cpu-08",
+      "sentMs": 75.50075,
+      "firstMs": 86.771333,
+      "endMs": 88.121417,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 88.121417
+    },
+    {
+      "id": "cpu-09",
+      "sentMs": 88.143417,
+      "firstMs": 100.686792,
+      "endMs": 101.481542,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 101.481542
+    },
+    {
+      "id": "cpu-10",
+      "sentMs": 101.502708,
+      "firstMs": 114.456917,
+      "endMs": 115.172292,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 115.172292
+    },
+    {
+      "id": "cpu-11",
+      "sentMs": 115.192042,
+      "firstMs": 121.819292,
+      "endMs": 122.108917,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 122.108917
+    },
+    {
+      "id": "cpu-12",
+      "sentMs": 122.12475,
+      "firstMs": 127.7835,
+      "endMs": 128.187625,
+      "outputTokens": 12,
+      "status": "ok",
+      "lastOutputMs": 128.187625
+    }
+  ]
+}

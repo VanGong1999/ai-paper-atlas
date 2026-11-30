@@ -1,0 +1,4 @@
+# Teaching baseline: Linux x86_64, Python 3.12, CUDA-compatible NVIDIA driver.
+vllm==0.8.5
+transformers==4.51.1
+huggingface-hub==0.30.2

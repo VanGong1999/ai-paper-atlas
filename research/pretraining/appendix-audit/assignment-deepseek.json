@@ -1,0 +1,856 @@
+[
+  {
+    "sourceId": "deepseek-llm",
+    "pages": 48,
+    "pdfPath": "article/deepseek/2401.02954.pdf",
+    "remaining": [
+      "各数据域的清洗阈值和 remix 权重不能由公开总 token 数恢复。"
+    ],
+    "tablePages": [
+      {
+        "page": 4,
+        "captions": []
+      },
+      {
+        "page": 5,
+        "captions": [
+          "Table 2 | Detailed specs of DeepSeek LLM family of models. We choose the hyper-parameters"
+        ]
+      },
+      {
+        "page": 6,
+        "captions": []
+      },
+      {
+        "page": 7,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 3 | Difference in model scale representations and disparities of non-embedding parameters"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 5 presents the main results on the evaluation benchmark. Despite DeepSeek models are",
+          "Table 6 demonstrates the results of the DeepSeek Chat models, showcasing overall improvements"
+        ]
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 5  | Main results. The evaluation results we report are based on the internal evaluation"
+        ]
+      },
+      {
+        "page": 16,
+        "captions": [
+          "Table 6 | The comparison between base and chat models. We evaluate chat models with 0-shot"
+        ]
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 7  | AlignBench leaderboard rated by gpt-4-0613. Models are ranked in descending or-"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": []
+      },
+      {
+        "page": 19,
+        "captions": []
+      },
+      {
+        "page": 20,
+        "captions": [
+          "Table 10 | Our taxonomy for safety evaluation. The total number of test cases for each category"
+        ]
+      },
+      {
+        "page": 21,
+        "captions": [
+          "Table 11 | Do-Not-Answer Score (Wang et al., 2023), a higher score signifies greater model safety.",
+          "Table 12 | Two-stage fine-tuning results. The repetition ratio is computed when the temperature"
+        ]
+      },
+      {
+        "page": 22,
+        "captions": []
+      },
+      {
+        "page": 31,
+        "captions": []
+      },
+      {
+        "page": 32,
+        "captions": [
+          "Table 17 presents the benchmark results obtained with the DPO stage. Based on these results,"
+        ]
+      },
+      {
+        "page": 33,
+        "captions": []
+      },
+      {
+        "page": 34,
+        "captions": []
+      },
+      {
+        "page": 35,
+        "captions": []
+      },
+      {
+        "page": 36,
+        "captions": []
+      },
+      {
+        "page": 37,
+        "captions": []
+      },
+      {
+        "page": 38,
+        "captions": []
+      },
+      {
+        "page": 39,
+        "captions": []
+      },
+      {
+        "page": 40,
+        "captions": []
+      },
+      {
+        "page": 41,
+        "captions": []
+      },
+      {
+        "page": 42,
+        "captions": []
+      },
+      {
+        "page": 43,
+        "captions": []
+      },
+      {
+        "page": 44,
+        "captions": []
+      },
+      {
+        "page": 45,
+        "captions": []
+      },
+      {
+        "page": 46,
+        "captions": []
+      },
+      {
+        "page": 47,
+        "captions": []
+      },
+      {
+        "page": 48,
+        "captions": [
+          "Table 40  | An example of WinoGrande. Note that there are multiple prefixes and only one"
+        ]
+      }
+    ],
+    "appendixPages": [
+      2
+    ]
+  },
+  {
+    "sourceId": "deepseek-moe",
+    "pages": 33,
+    "pdfPath": "article/deepseek/2401.06066.pdf",
+    "remaining": [
+      "公开实验不能证明所有规模下的最佳共享专家比例。"
+    ],
+    "tablePages": [
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": [
+          "Table 1 | Evaluation results for validation experiments. Bold font indicates the best. Compared"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 2 | Comparisons among DeepSeekMoE, larger GShard models, and larger dense models."
+        ]
+      },
+      {
+        "page": 13,
+        "captions": []
+      },
+      {
+        "page": 17,
+        "captions": [
+          "Table 3 | Comparison between DeepSeek 7B and DeepSeekMoE 16B. Bold font indicates the best"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": [
+          "Table 4 | Comparison between LLaMA2 7B and DeepSeekMoE 16B. With only 39.6% of compu-"
+        ]
+      },
+      {
+        "page": 20,
+        "captions": [
+          "Table 5 | Comparison among LLaMA2 SFT 7B, DeepSeek Chat 7B and DeepSeekMoE Chat 16B,"
+        ]
+      },
+      {
+        "page": 21,
+        "captions": []
+      },
+      {
+        "page": 22,
+        "captions": []
+      },
+      {
+        "page": 23,
+        "captions": [
+          "Table 6  | Comparison among DeepSeek 67B (Dense) and MoE models at the scale of about"
+        ]
+      },
+      {
+        "page": 31,
+        "captions": [
+          "Table 7  | Overview of hyper-parameters for DeepSeekMoE across various sizes. The relative"
+        ]
+      },
+      {
+        "page": 32,
+        "captions": []
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "deepseek-v2",
+    "pages": 52,
+    "pdfPath": "article/deepseek/2405.04434.pdf",
+    "remaining": [
+      "32K 扩展训练不表示 128K 全长训练；具体迁移仍需长文档分布。"
+    ],
+    "tablePages": [
+      {
+        "page": 8,
+        "captions": []
+      },
+      {
+        "page": 9,
+        "captions": [
+          "Table 1  | Comparison of the KV cache per token among different attention mechanisms. 𝑛ℎ"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": []
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 2 | Comparison among DeepSeek-V2 and other representative open-source models. All"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": []
+      },
+      {
+        "page": 19,
+        "captions": [
+          "Table 3  | Comparison among DeepSeek-V2 Chat (SFT), DeepSeek-V2 Chat (RL), and other",
+          "Table 4 | English open-ended conversation evaluations. For AlpacaEval 2.0, we use the length-"
+        ]
+      },
+      {
+        "page": 20,
+        "captions": [
+          "Table 5 | AlignBench leaderboard rated by GPT-4-0613. Models are ranked in descending order"
+        ]
+      },
+      {
+        "page": 29,
+        "captions": [
+          "Table 6 | Performance of DeepSeek-V2-Lite, DeepSeekMoE 16B, and DeepSeek 7B."
+        ]
+      },
+      {
+        "page": 30,
+        "captions": [
+          "Table 7  | Performance of DeepSeek-V2-Lite Chat, DeepSeekMoE 16B Chat, and DeepSeek 7B"
+        ]
+      },
+      {
+        "page": 31,
+        "captions": []
+      },
+      {
+        "page": 32,
+        "captions": [
+          "Table 8 | Comparison among 7B dense models with MHA, GQA, and MQA, respectively. MHA",
+          "Table 9 | Comparison between MLA and MHA on hard benchmarks. DeepSeek-V2 shows better"
+        ]
+      },
+      {
+        "page": 33,
+        "captions": [
+          "Table 10 | Three well-educated human annotators conduct independent annotations on 420 moral",
+          "Table 11  | SC-Math6 Model Reasoning Level. “R Level” stands for Reasoning Level, “Comp."
+        ]
+      },
+      {
+        "page": 34,
+        "captions": []
+      },
+      {
+        "page": 35,
+        "captions": []
+      },
+      {
+        "page": 36,
+        "captions": []
+      },
+      {
+        "page": 37,
+        "captions": []
+      },
+      {
+        "page": 38,
+        "captions": []
+      },
+      {
+        "page": 39,
+        "captions": []
+      },
+      {
+        "page": 40,
+        "captions": []
+      },
+      {
+        "page": 41,
+        "captions": []
+      },
+      {
+        "page": 42,
+        "captions": []
+      },
+      {
+        "page": 43,
+        "captions": []
+      },
+      {
+        "page": 44,
+        "captions": []
+      },
+      {
+        "page": 45,
+        "captions": []
+      },
+      {
+        "page": 46,
+        "captions": []
+      },
+      {
+        "page": 47,
+        "captions": []
+      },
+      {
+        "page": 48,
+        "captions": []
+      },
+      {
+        "page": 49,
+        "captions": []
+      },
+      {
+        "page": 50,
+        "captions": [
+          "Table 35  | An example of WinoGrande. Note that there are multiple prefixes and only one"
+        ]
+      },
+      {
+        "page": 51,
+        "captions": []
+      },
+      {
+        "page": 52,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      2,
+      3,
+      6,
+      27
+    ]
+  },
+  {
+    "sourceId": "deepseek-v3",
+    "pages": 53,
+    "pdfPath": "article/deepseek/2412.19437.pdf",
+    "remaining": [
+      "冻结报告描述历史训练；后续开源内核版本不等于当时生产栈。"
+    ],
+    "tablePages": [
+      {
+        "page": 5,
+        "captions": [
+          "Table 1 | Training costs of DeepSeek-V3, assuming the rental price of H800 is $2 per GPU hour."
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 2 | Comparison of pipeline bubbles and memory usage across different pipeline parallel"
+        ]
+      },
+      {
+        "page": 24,
+        "captions": []
+      },
+      {
+        "page": 25,
+        "captions": [
+          "Table 3  | Comparison among DeepSeek-V3-Base and other representative open-source base"
+        ]
+      },
+      {
+        "page": 26,
+        "captions": [
+          "Table 4  | Ablation results for the MTP strategy. The MTP strategy consistently enhances the"
+        ]
+      },
+      {
+        "page": 27,
+        "captions": [
+          "Table 5  | Ablation results for the auxiliary-loss-free balancing strategy. Compared with the"
+        ]
+      },
+      {
+        "page": 31,
+        "captions": [
+          "Table 6 | Comparison between DeepSeek-V3 and other representative chat models. All models",
+          "Table 6 presents the evaluation results, showcasing that DeepSeek-V3 stands as the best-"
+        ]
+      },
+      {
+        "page": 33,
+        "captions": [
+          "Table 7 | English open-ended conversation evaluations. For AlpacaEval 2.0, we use the length-"
+        ]
+      },
+      {
+        "page": 34,
+        "captions": [
+          "Table 8 | Performances of GPT-4o, Claude-3.5-sonnet and DeepSeek-V3 on RewardBench.",
+          "Table 9  | The contribution of distillation from DeepSeek-R1. The evaluation settings of Live-"
+        ]
+      }
+    ],
+    "appendixPages": [
+      3,
+      45
+    ]
+  },
+  {
+    "sourceId": "deepseek-v4",
+    "pages": 58,
+    "pdfPath": "article/deepseek/2606.19348.pdf",
+    "remaining": [
+      "尚不能从总预算独立分解 CSA、HCA、Muon 与数据变化的贡献。"
+    ],
+    "tablePages": [
+      {
+        "page": 27,
+        "captions": []
+      },
+      {
+        "page": 28,
+        "captions": [
+          "Table 1 | Comparison among DeepSeek-V3.2-Base, DeepSeek-V4-Flash-Base, and DeepSeek-V4-"
+        ]
+      },
+      {
+        "page": 29,
+        "captions": [
+          "Table 2 | Comparison of three reasoning modes",
+          "Table 3 | Instruction injected into the system prompt for the \"Think Max\" mode."
+        ]
+      },
+      {
+        "page": 30,
+        "captions": [
+          "Table 4 | Tool-call schema for DeepSeek-V4 series."
+        ]
+      },
+      {
+        "page": 32,
+        "captions": [
+          "Table 5 | Quick Instruction special tokens for auxiliary tasks."
+        ]
+      },
+      {
+        "page": 37,
+        "captions": [
+          "Table 6. Also, we evaluate different modes of DeepSeek-V4-Flash and DeepSeek-V4-Pro and"
+        ]
+      },
+      {
+        "page": 38,
+        "captions": [
+          "Table 6 | Comparison between DeepSeek-V4-Pro-Max and closed/open source models. \"Max\","
+        ]
+      },
+      {
+        "page": 39,
+        "captions": [
+          "Table 7  | Comparison among different sizes and modes of DeepSeek-V4 series. \"Non-Think\","
+        ]
+      },
+      {
+        "page": 40,
+        "captions": []
+      },
+      {
+        "page": 41,
+        "captions": []
+      },
+      {
+        "page": 42,
+        "captions": []
+      },
+      {
+        "page": 44,
+        "captions": [
+          "Table 8 | Comparison on R&D Coding Benchmark (external models included strictly for evalua-"
+        ]
+      },
+      {
+        "page": 55,
+        "captions": [
+          "Table 9 | Agentic Search vs. Retrieval Augmented Search for DeepSeek-V4-Pro.",
+          "Table 10  | Cost Comparison:Agentic Search vs.  Retrieval Augmented Search (Mean) for",
+          "Table 11  | Comparative Evaluation of DeepSeek-V4-Pro and DeepSeek-V3.2 on Search Q&A"
+        ]
+      },
+      {
+        "page": 57,
+        "captions": [
+          "Table 12 | Comparative Analysis of DeepSeek-V4-Pro and Gemini-3.1-Pro in Chinese Functional"
+        ]
+      },
+      {
+        "page": 58,
+        "captions": [
+          "Table 13 | Comparative Analysis of DeepSeek-V4-Pro and Gemini-3.1-Pro in Chinese Creative",
+          "Table 14 | DeepSeek-V4-Pro vs. Claude-Opus-4.5 on Complex Instruction Following and Multi-"
+        ]
+      }
+    ],
+    "appendixPages": [
+      3,
+      54
+    ]
+  },
+  {
+    "sourceId": "deepseek-v3-insights",
+    "pages": 15,
+    "pdfPath": "article/deepseek/2505.09343.pdf",
+    "remaining": [
+      "硬件建议与已实施生产配置分开；不把推理通信计算当预训练成本。"
+    ],
+    "tablePages": [
+      {
+        "page": 4,
+        "captions": [
+          "Table  1: KV cache  size comparison (BF16  precision):     Table 2: Comparison of computational costs for training MoE"
+        ]
+      },
+      {
+        "page": 9,
+        "captions": []
+      },
+      {
+        "page": 10,
+        "captions": []
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 5: CPU side end-to-end latency comparison between                   Reduce Scatter                                All Gather"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "deepseek-nsa",
+    "pages": 25,
+    "pdfPath": "article/pretraining/2502.11089v2.pdf",
+    "remaining": [
+      "未覆盖全部 kernel 微架构和所有长上下文任务。"
+    ],
+    "tablePages": [
+      {
+        "page": 10,
+        "captions": [
+          "Table 1  | Pretraining performance comparison between the full attention baseline and NSA"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 2  | Performance comparison between our NSA and baselines on LongBench, including"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 3 | AIME Instruction-based Evaluating after supervised fine-tuning. Our NSA-R demon-"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 4 | Memory access volume (in equivalent number of tokens) per attention operation during"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "deepseek-v32",
+    "pages": 23,
+    "pdfPath": "article/deepseek/2512.02556.pdf",
+    "remaining": [
+      "RL 计算不计入预训练 token；未审查全部环境合成附录。"
+    ],
+    "tablePages": [
+      {
+        "page": 10,
+        "captions": [
+          "Table 1 | The description of different agent tasks, including the number of tasks, environment"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 2  | Comparison between DeepSeek-V3.2 and closed/open models. For open models,"
+        ]
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 3 demonstrates that DeepSeek-V3.2-Speciale achieves superior performance by leveraging"
+        ]
+      },
+      {
+        "page": 15,
+        "captions": [
+          "Table 3 | Benchmark performance and efficiency of reasoning models. For each benchmark, cells",
+          "Table 4  | Performance of DeepSeek-V3.2-Speciale in top-tier mathematics and coding compe-"
+        ]
+      },
+      {
+        "page": 16,
+        "captions": []
+      },
+      {
+        "page": 21,
+        "captions": [
+          "Table 6  | An example of the reasoning data system prompt. The system prompt requires the",
+          "Table 7 | {TOOL-DESCRIPTIONS} and {TOOLCALL-FORMAT} will be replaced with the specific",
+          "Table 8 | The model executes tool calls in thinking process."
+        ]
+      },
+      {
+        "page": 22,
+        "captions": [
+          "Table 9 | Comparison between DeepSeek-V3.2 non-thinking and thinking modes. The terminal"
+        ]
+      }
+    ],
+    "appendixPages": []
+  },
+  {
+    "sourceId": "deepseek-mhc",
+    "pages": 19,
+    "pdfPath": "article/pretraining/2512.24880v2.pdf",
+    "remaining": [
+      "本轮未逐项复核所有规模外推和内核代码。"
+    ],
+    "tablePages": [
+      {
+        "page": 6,
+        "captions": [
+          "Table 1 | Ablation Study of HC Components. When a specific mapping (Hpre𝑙    , Hpost𝑙      , or Hres𝑙   ) is"
+        ]
+      },
+      {
+        "page": 8,
+        "captions": [
+          "Table 2  | Comparison of Memory Access Costs Per Token. This analysis accounts for the"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 3  | Stored and Recomputed Intermediate Activations We list per token activation pre-"
+        ]
+      },
+      {
+        "page": 13,
+        "captions": [
+          "Table 4  | System-level Benchmark Results for 27B Models. This table compares the zero-"
+        ]
+      },
+      {
+        "page": 19,
+        "captions": [
+          "Table 5 | Detailed Model Specifications and Hyper-parameters. This table presents the architec-"
+        ]
+      }
+    ],
+    "appendixPages": [
+      2
+    ]
+  },
+  {
+    "sourceId": "deepseek-engram",
+    "pages": 35,
+    "pdfPath": "article/pretraining/2601.07372v2.pdf",
+    "remaining": [
+      "内存卸载位置同时受早层建模收益与预取延迟约束，不能只按显存决定。"
+    ],
+    "tablePages": [
+      {
+        "page": 2,
+        "captions": []
+      },
+      {
+        "page": 9,
+        "captions": [
+          "Table 1 | Pre-training performance comparison between dense, MoE, and Engram models. All"
+        ]
+      },
+      {
+        "page": 11,
+        "captions": [
+          "Table 2 | Long-context performance comparison. Parenthetical values (e.g. (50k, 1.62)) denote",
+          "Table 1 summarizes the main results. First, consistent with prior literature (Borgeaud et al.,"
+        ]
+      },
+      {
+        "page": 12,
+        "captions": []
+      },
+      {
+        "page": 13,
+        "captions": []
+      },
+      {
+        "page": 14,
+        "captions": [
+          "Table 3 | Entity resolution example reproduced from Ghandeharioun et al. (2024). This table"
+        ]
+      },
+      {
+        "page": 18,
+        "captions": [
+          "Table 4  | End-to-end Inference Throughput. We measure infernece throughput with a 100B-"
+        ]
+      },
+      {
+        "page": 33,
+        "captions": [
+          "Table 5 | Detailed model architecture information and training hyper parameters."
+        ]
+      },
+      {
+        "page": 35,
+        "captions": [
+          "Table 6  | The table illustrates Top-5 merged tokens by Tokenizer Compression and the overall"
+        ]
+      }
+    ],
+    "appendixPages": [
+      1
+    ]
+  },
+  {
+    "sourceId": "deepseek-v41",
+    "pages": 51,
+    "pdfPath": "article/pretraining/2609.19969v1.pdf",
+    "remaining": [
+      "本轮仅核对架构与索引范围，未复核所有 RL 和评测附录。"
+    ],
+    "tablePages": [
+      {
+        "page": 23,
+        "captions": []
+      },
+      {
+        "page": 24,
+        "captions": [
+          "Table 1 | Comparison among DeepSeek-V4-Flash-Base, DeepSeek-V4-Pro-Base, and DeepSeek-"
+        ]
+      },
+      {
+        "page": 30,
+        "captions": [
+          "Table 2 | Mapping between the public API reasoning-effort tiers and the underlying scalar effort"
+        ]
+      },
+      {
+        "page": 32,
+        "captions": []
+      },
+      {
+        "page": 33,
+        "captions": [
+          "Table 3 | Comparison between DeepSeek-V4.1-Flash with closed/open source models. † denotes"
+        ]
+      },
+      {
+        "page": 34,
+        "captions": []
+      },
+      {
+        "page": 35,
+        "captions": []
+      },
+      {
+        "page": 47,
+        "captions": []
+      },
+      {
+        "page": 48,
+        "captions": []
+      }
+    ],
+    "appendixPages": [
+      3,
+      46
+    ]
+  }
+]

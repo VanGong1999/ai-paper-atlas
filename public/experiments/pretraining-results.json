@@ -1,0 +1,196 @@
+{
+  "evidence": "measured_cpu_teaching_experiment",
+  "environment": {
+    "device": "cpu",
+    "torch_threads": 1,
+    "python": "3.12.13",
+    "torch": "2.8.0",
+    "numpy": "2.2.6",
+    "platform": "macOS-15.7.3-arm64-arm-64bit",
+    "architecture": "arm64"
+  },
+  "text": {
+    "steps": 240,
+    "seconds": 4.998682707999251,
+    "parameters": 134912,
+    "train_documents": 40,
+    "validation_documents": 10,
+    "validation_tokens": 1078,
+    "initial_train_ce": 5.699176236540806,
+    "final_train_ce": 1.6627182811048873,
+    "initial_validation_ce": 5.7037583388291395,
+    "final_validation_ce": 1.8561499034761277,
+    "final_validation_perplexity": 6.399052314078872,
+    "resume_verified": true,
+    "sample": "At dawn, the raintwo bow arronte st the blo bog, tught ondo tt it tarred ce the rom ped the ey a the. The",
+    "curve": [
+      {
+        "step": 0,
+        "train_ce": 5.699176236540806,
+        "validation_ce": 5.7037583388291395,
+        "validation_perplexity": 299.99275933926157,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 20,
+        "train_ce": 2.6559781972842176,
+        "validation_ce": 2.6728321988418946,
+        "validation_perplexity": 14.480924025566608,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 40,
+        "train_ce": 2.3391511207228057,
+        "validation_ce": 2.3902082283996697,
+        "validation_perplexity": 10.915766679036416,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 60,
+        "train_ce": 2.230587249181928,
+        "validation_ce": 2.2987309669961733,
+        "validation_perplexity": 9.961532916132022,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 80,
+        "train_ce": 2.1752619055824822,
+        "validation_ce": 2.2544812713792903,
+        "validation_perplexity": 9.530348363253548,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 100,
+        "train_ce": 2.1174137849721384,
+        "validation_ce": 2.1882809159485883,
+        "validation_perplexity": 8.919865927669099,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 120,
+        "train_ce": 2.040463715272739,
+        "validation_ce": 2.14053995843721,
+        "validation_perplexity": 8.50402821119567,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 140,
+        "train_ce": 1.9731859677015615,
+        "validation_ce": 2.0835403980262206,
+        "validation_perplexity": 8.032858145176423,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 160,
+        "train_ce": 1.8973203029769852,
+        "validation_ce": 2.021888492279902,
+        "validation_perplexity": 7.552574452921131,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 180,
+        "train_ce": 1.8266265422749304,
+        "validation_ce": 1.9880364582578416,
+        "validation_perplexity": 7.301183499681558,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 200,
+        "train_ce": 1.781917234570902,
+        "validation_ce": 1.9381989034960576,
+        "validation_perplexity": 6.946228868734319,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 220,
+        "train_ce": 1.7097948232437747,
+        "validation_ce": 1.9126248899328908,
+        "validation_perplexity": 6.77083819825361,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      },
+      {
+        "step": 240,
+        "train_ce": 1.6627182811048873,
+        "validation_ce": 1.8561499034761277,
+        "validation_perplexity": 6.399052314078872,
+        "train_tokens": 4307,
+        "validation_tokens": 1078
+      }
+    ]
+  },
+  "multimodal": {
+    "steps": 220,
+    "seconds": 1.502702291996684,
+    "parameters": 22521,
+    "initial_train_loss": 2.2112746238708496,
+    "final_train_loss": 0.26119372248649597,
+    "heldout_image_to_text_recall_at_1": 0.5416666666666666,
+    "heldout_text_to_image_recall_at_1": 0.875,
+    "heldout_compositions": 8,
+    "heldout_image_queries": 96,
+    "heldout_text_queries": 8,
+    "chance_recall_at_1": 0.125,
+    "curve": [
+      {
+        "step": 0,
+        "train_probe_loss": 2.2112746238708496
+      },
+      {
+        "step": 20,
+        "train_probe_loss": 0.3983508348464966
+      },
+      {
+        "step": 40,
+        "train_probe_loss": 0.4579004645347595
+      },
+      {
+        "step": 60,
+        "train_probe_loss": 0.5969053506851196
+      },
+      {
+        "step": 80,
+        "train_probe_loss": 0.4507327377796173
+      },
+      {
+        "step": 100,
+        "train_probe_loss": 0.3235756754875183
+      },
+      {
+        "step": 120,
+        "train_probe_loss": 0.30726927518844604
+      },
+      {
+        "step": 140,
+        "train_probe_loss": 0.3591846823692322
+      },
+      {
+        "step": 160,
+        "train_probe_loss": 0.30537211894989014
+      },
+      {
+        "step": 180,
+        "train_probe_loss": 0.24079886078834534
+      },
+      {
+        "step": 200,
+        "train_probe_loss": 0.16384828090667725
+      },
+      {
+        "step": 220,
+        "train_probe_loss": 0.26119372248649597
+      }
+    ]
+  }
+}

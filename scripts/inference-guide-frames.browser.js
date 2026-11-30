@@ -1,0 +1,26 @@
+async (page)=>{
+ const root='http://127.0.0.1:5190/topics/inference?chapter='
+ await page.setViewportSize({width:1440,height:1100})
+ await page.goto(root+'kv-cache')
+ let g=page.locator('[data-guide=token]');await g.waitFor()
+ await g.getByRole('button',{name:'下一步',exact:true}).click();await g.getByRole('button',{name:'下一步',exact:true}).click()
+ await g.getByRole('button',{name:'展开 Q/K/V 与 Attention 的具体数字'}).click()
+ await g.screenshot({path:'output/playwright/inference-deepening-kv-computed.png',animations:'disabled'})
+ await page.goto(root+'chunked-prefill');g=page.locator('[data-guide=scheduler]');await g.waitFor()
+ const s=g.getByRole('slider',{name:'推演步骤'});await s.focus();await s.press('End')
+ await g.screenshot({path:'output/playwright/inference-deepening-schedule-computed.png',animations:'disabled'})
+ await page.goto(root+'communication');g=page.locator('[data-guide=ring]');await g.waitFor()
+ await g.getByRole('button',{name:'下一步',exact:true}).click()
+ await g.locator('.if-ring-picture').scrollIntoViewIfNeeded()
+ const packet=g.locator('.if-ring-packet').first()
+ const a=await packet.evaluate(el=>{const r=el.getBoundingClientRect();return [r.x,r.y]})
+ await page.waitForTimeout(250)
+ const b=await packet.evaluate(el=>{const r=el.getBoundingClientRect();return [r.x,r.y]})
+ if(Math.hypot(b[0]-a[0],b[1]-a[1])<2)throw Error('Ring packets did not travel on screen')
+ await g.screenshot({path:'output/playwright/inference-deepening-ring-computed.png',animations:'disabled'})
+ await page.setViewportSize({width:390,height:1000})
+ await g.getByRole('combobox',{name:'通信参与卡数'}).selectOption('2')
+ await g.getByRole('button',{name:'下一步',exact:true}).click()
+ await g.screenshot({path:'output/playwright/inference-deepening-ring-two-mobile.png',animations:'disabled'})
+ return {packetsMove:true,computedFrames:4}
+}

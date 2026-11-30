@@ -1,0 +1,381 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/50rxmAwPyZdecNBtxelPb7HzhaI</id>
+  <title>arXiv Query: search_query=( (ti:multimodal AND ti:serving) OR (ti:multimodal AND ti:inference AND ti:scheduling) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=((ti:multimodal+AND+ti:serving)+OR+(ti:multimodal+AND+(ti:inference+AND+ti:scheduling)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>19</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.29629v4</id>
+    <title>Energy-Efficient Multimodal Inference Serving with Tri-serve</title>
+    <updated>2026-09-07T17:20:35Z</updated>
+    <link href="https://arxiv.org/abs/2606.29629v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.29629v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal model inference creates substantial energy demand with growing performance requirements. Within GPUs, power is autonomously managed by an on-board power management unit (PMU), which makes frequency boosting/throttling decisions. However, we find that these hardware-managed frequency decisions can cause significant power inefficiency. This work identifies three classes of power inefficiencies within modern multimodal inference serving: (1) inter-stage dependency stalls run at near-maximum frequency despite being idle; (2) anti-correlation between auto-boost frequency and arithmetic intensity (A.I.) results in compute-bound phases (e.g., prefill) running at lower frequency and vice versa; and (3) thermal throttling degrades SM frequency and throughput. We propose Tri-serve, a software-based DVFS controller that jointly accounts for inter-stage dependency stalls, the arithmetic-intensity effect on frequency and power, and the thermal-throttling effect of high A.I. phases, to deliver energy-efficient multimodal serving on commodity GPUs. We show that Tri-serve achieves a 22% energy-efficiency improvement with no latency or throughput impact.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-28T22:22:43Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Ziyang Jia</name>
+    </author>
+    <author>
+      <name>Sara Rashidi Golrouye</name>
+    </author>
+    <author>
+      <name>Laxmi Bhuyan</name>
+    </author>
+    <author>
+      <name>Benjamin Kubwimana</name>
+    </author>
+    <author>
+      <name>Devashree Tripathy</name>
+    </author>
+    <author>
+      <name>Zexin Li</name>
+    </author>
+    <author>
+      <name>Cong Liu</name>
+    </author>
+    <author>
+      <name>Daniel Wong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.18875v1</id>
+    <title>Parallel Vision Token Scheduling for Fast and Accurate Multimodal LMMs Inference</title>
+    <updated>2025-11-24T08:29:36Z</updated>
+    <link href="https://arxiv.org/abs/2511.18875v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.18875v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (MLLMs) deliver impressive vision-language reasoning but suffer steep inference latency because self-attention scales quadratically with sequence length and thousands of visual tokens contributed by high-resolution images. Naively pruning less-informative visual tokens reduces this burden, yet indiscriminate removal can strip away contextual cues essential for background or fine-grained questions, undermining accuracy. In this paper, we present ParVTS (Parallel Vision Token Scheduling), a training-free scheduling framework that partitions visual tokens into subject and non-subject groups, processes them in parallel to transfer their semantics into question tokens, and discards the non-subject path mid-inference to reduce computation. This scheduling reduces computational complexity, requires no heuristics or additional modules, and is compatible with diverse existing MLLM architectures. Experiments across multiple MLLM backbones show that ParVTS prunes up to 88.9% of visual tokens with minimal performance drop, achieving 1.77x speedup and 70% FLOPs reduction.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-24T08:29:36Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Wengyi Zhan</name>
+    </author>
+    <author>
+      <name>Mingbao Lin</name>
+    </author>
+    <author>
+      <name>Zhihang Lin</name>
+    </author>
+    <author>
+      <name>Rongrong Ji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.10069v3</id>
+    <title>ElasticMM: Efficient Multimodal LLMs Serving with Elastic Multimodal Parallelism</title>
+    <updated>2025-11-11T12:44:32Z</updated>
+    <link href="https://arxiv.org/abs/2507.10069v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.10069v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (MLLMs) extend LLMs to handle images, videos, and audio by incorporating feature extractors and projection modules. However, these additional components -- combined with complex inference pipelines and heterogeneous workloads -- introduce significant inference overhead. Therefore, efficiently serving MLLMs remains a major challenge. Current tightly coupled serving architectures struggle to distinguish between mixed request types or adapt parallelism strategies to different inference stages, leading to increased time-to-first-token (TTFT) latency and poor resource utilization. To address this, we introduce Elastic Multimodal Parallelism (EMP), a new serving paradigm that elastically adapts to resource heterogeneity across request types and inference stages. Building upon EMP, we develop ElasticMM, an MLLM serving system that (1) separates requests into independent modality groups with dynamic resource allocation via a modality-aware load balancer; (2) decouples inference stages and enables parallelism adjustment and adaptive scaling via elastic partition scheduling; and (3) improves inference efficiency through unified multimodal prefix caching and non-blocking encoding. Experiments on diverse real-world datasets show that ElasticMM outperforms state-of-the-art (SOTA) serving systems, reducing TTFT by up to 4.2x and achieving 3.2-4.5x higher throughput while meeting service-level objectives (SLOs).</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-14T08:53:48Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2025 Oral (Thirty-Ninth Conference on Neural Information Processing Systems)</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Zedong Liu</name>
+    </author>
+    <author>
+      <name>Shenggan Cheng</name>
+    </author>
+    <author>
+      <name>Guangming Tan</name>
+    </author>
+    <author>
+      <name>Yang You</name>
+    </author>
+    <author>
+      <name>Dingwen Tao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.11590v1</id>
+    <title>EPD-Serve: A Flexible Multimodal EPD Disaggregation Inference Serving System On Ascend</title>
+    <updated>2026-01-05T03:17:15Z</updated>
+    <link href="https://arxiv.org/abs/2601.11590v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11590v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the widespread adoption of large multimodal models, efficient inference across text, image, audio, and video modalities has become critical. However, existing multimodal inference systems typically employ monolithic architectures that tightly couple the Encode, Prefill, and Decode stages on homogeneous hardware, neglecting the heterogeneous computational characteristics of each stage. This design leads to inefficient resource utilization and limited system throughput. To address these issues, we propose EPD-Serve, a stage-level disaggregated inference serving system for multimodal models. EPD-Serve decouples the inference pipeline into independent Encode, Prefill, and Decode stages, enabling logical isolation and flexible co-located deployment through dynamic orchestration. Leveraging the Ascend interconnect topology, EPD-Serve introduces asynchronous feature prefetching between Encode and Prefill stages and a hierarchical grouped KV cache transmission mechanism between Prefill and Decode stages to improve cross-node communication efficiency. In addition, EPD-Serve incorporates multi-route scheduling, instance-level load balancing, and multi-stage hardware co-location with spatial multiplexing to better support diverse multimodal workloads. Comprehensive experiments on multimodal understanding models demonstrate that, under high-concurrency scenarios, EPD-Serve improves end-to-end throughput by 57.37-69.48% compared to PD-disaggregated deployment, while satisfying strict SLO constraints, including TTFT below 2000 ms and TPOT below 50 ms. These results highlight the effectiveness of stage-level disaggregation for optimizing multimodal large model inference systems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-05T03:17:15Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Fan Bai</name>
+    </author>
+    <author>
+      <name>Pai Peng</name>
+    </author>
+    <author>
+      <name>Zhengzhi Tang</name>
+    </author>
+    <author>
+      <name>Zhe Wang</name>
+    </author>
+    <author>
+      <name>Gong Chen</name>
+    </author>
+    <author>
+      <name>Xiang Lu</name>
+    </author>
+    <author>
+      <name>Yinuo Li</name>
+    </author>
+    <author>
+      <name>Huan Lin</name>
+    </author>
+    <author>
+      <name>Weizhe Lin</name>
+    </author>
+    <author>
+      <name>Yaoyuan Wang</name>
+    </author>
+    <author>
+      <name>Xiaosong Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.26498v3</id>
+    <title>Rocks, Pebbles and Sand: Modality-aware Scheduling for Multimodal Large Language Model Inference</title>
+    <updated>2026-10-29T15:25:40Z</updated>
+    <link href="https://arxiv.org/abs/2603.26498v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26498v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal Large Language Models (MLLMs) power platforms like ChatGPT, Gemini, and Copilot, enabling rich interactions across text, images, and videos. Unlike text-only workloads, multimodal requests are inherently heterogeneous, differing by orders of magnitude in latency and memory footprint. Existing LLM serving systems, designed for homogeneous text workloads, struggle under this heterogeneity: large image and video requests monopolize GPU resources, causing severe head-of-line blocking and degrading the responsiveness of lightweight, latency-critical text queries. Recent multimodal serving systems mitigate this interference through disaggregation, isolating encoding and inference stages across GPUs. While effective at large scale, such designs introduce severe GPU underutilization in more practical, moderate-scale deployments. In response, we build RPS-Serve a modality-aware scheduling framework that leverages the extreme heterogeneity in multimodal workloads and introduces a simple abstraction: videos behave like rocks, images like pebbles, and text like sand. Then, it lets sand flow quickly through pebbles and rocks, maximizing GPU utilization while ensuring fast responsiveness for lightweight requests and controlled execution for heavier ones. To achieve this, RPS-Serve estimates the GPU admission cost of each request, classifies requests into rocks, pebbles, and sand using lightweight clustering, and applies priority-based scheduling with aging to balance performance across modalities. Evaluation across state-of-the-art MLLMs shows that RPS-Serve increases GPU utilization by 65% and reduces TTFT by up to 9.3x, on average across models, compared to disaggregation-based multi-modal systems.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-27T15:00:53Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Konstantinos Papaioannou</name>
+    </author>
+    <author>
+      <name>Thaleia Dimitra Doudali</name>
+    </author>
+    <arxiv:doi>10.1145/3828523.3857088</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3828523.3857088" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.12688v2</id>
+    <title>M*: A Modular, Extensible, Serving System for Multimodal Models</title>
+    <updated>2026-06-13T05:57:49Z</updated>
+    <link href="https://arxiv.org/abs/2606.12688v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.12688v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We are entering a new era of composite model architectures that integrate diverse components such as vision encoders, language backbones, diffusion and flow heads, audio codecs, action generators, and world-model predictors. Such architectures underpin a broad class of multimodal models, including unified multimodal models, omni models, speech-language models, vision-language-action policies, and world models. However, existing model serving frameworks were built on narrow assumptions about model structure, making them ill-suited to accommodate this new architectural diversity. Here we present M*, a universal serving system for efficient serving of composite AI models. M* represents models as dataflow graphs, processing requests spanning diverse modalities and tasks as traversals over these graphs. The core insight is a modular abstraction that supports arbitrary composition of model components, flexible placement onto a physical cluster, and model-agnostic optimizations within a distributed runtime. We call this abstraction the Walk Graph and show how it can concisely capture composite models from a broad range of families. We instantiate M* on representative models and find that it achieves, on average, 20% lower end-to-end latency than vLLM-Omni for text-to-image workloads on BAGEL, while delivering up to 2.9x lower real-time factor and 2.7x higher throughput for text-to-speech workloads on Qwen3-Omni. M* also outperforms the V-JEPA 2-AC rollout baseline for robotic planning by up to 12.5x. Thus, our work paves the road towards more efficient serving of complex models with minimal developer effort.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-10T21:22:22Z</published>
+    <arxiv:comment>The codebase is available at https://github.com/mstar-project/mstar</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Atindra Jha</name>
+    </author>
+    <author>
+      <name>Naomi Sagan</name>
+    </author>
+    <author>
+      <name>Keisuke Kamahori</name>
+    </author>
+    <author>
+      <name>Irmak Sivgin</name>
+    </author>
+    <author>
+      <name>Rohan Sanda</name>
+    </author>
+    <author>
+      <name>Steven Gao</name>
+    </author>
+    <author>
+      <name>Mark Horowitz</name>
+    </author>
+    <author>
+      <name>Luke Zettlemoyer</name>
+    </author>
+    <author>
+      <name>Olivia Hsu</name>
+    </author>
+    <author>
+      <name>Jure Leskovec</name>
+    </author>
+    <author>
+      <name>Baris Kasikci</name>
+    </author>
+    <author>
+      <name>Stephanie Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.14098v3</id>
+    <title>Cornfigurator: Automated Planning for Any-to-Any Multimodal Model Serving</title>
+    <updated>2026-04-15T20:49:22Z</updated>
+    <link href="https://arxiv.org/abs/2512.14098v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.14098v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Any-to-Any models are an emerging class of multimodal models that accept combinations of text and multimodal data as input and generate them as output, introducing heterogeneous computation paths and component scaling characteristics. There are existing mechanisms for deploying Any-to-Any models--or special cases of them--for inference serving, but they either require manual effort and expertise to tune, or do not generalize to generic Any-to-Any models.
+  We present Cornfigurator, the first deployment planner for generic Any-to-Any model inference serving. The goal of Cornfigurator is to maximize the overall goodput of serving the model, defined as the throughput of requests meeting their latency targets. To do so, based on model and workload characteristics, Cornfigurator explores the full spectrum of deployment strategies, from colocation to disaggregation and mixing different strategies. Cornfigurator performs coarse-to-fine statistical evaluation to efficiently navigate the large space of candidate plans. Plans generated by Cornfigurator either match or deliver 1.12$\times$-6.32$\times$ higher goodput compared to existing systems and expert-tuned deployment plans.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-16T05:14:41Z</published>
+    <arxiv:comment>Open-source at https://github.com/cornserve-ai/cornfigurator</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jeff J. Ma</name>
+    </author>
+    <author>
+      <name>Jae-Won Chung</name>
+    </author>
+    <author>
+      <name>Jisang Ahn</name>
+    </author>
+    <author>
+      <name>Yizhuo Liang</name>
+    </author>
+    <author>
+      <name>Runyu Lu</name>
+    </author>
+    <author>
+      <name>Akshay Jajoo</name>
+    </author>
+    <author>
+      <name>Myungjin Lee</name>
+    </author>
+    <author>
+      <name>Mosharaf Chowdhury</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.12118v2</id>
+    <title>Cornserve: A Distributed Serving System for Any-to-Any Multimodal Models</title>
+    <updated>2026-04-28T03:32:12Z</updated>
+    <link href="https://arxiv.org/abs/2603.12118v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.12118v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Any-to-Any models are an emerging class of multimodal models that accept combinations of multimodal data (e.g., text, image, video, audio) as input and generate them as output. Serving these models are challenging; different requests with different input and output modalities traverse different paths through the model computation graph, and each component of the model have different scaling characteristics.
+  We present Cornserve, a distributed serving system for generic Any-to-Any models. Cornserve provides a flexible task abstraction for expressing Any-to-Any model computation graphs, enabling component disaggregation and independent scaling. The distributed runtime dispatches compute to the data plane via an efficient record-and-replay execution model that keeps track of data dependencies, and forwards tensor data between components directly from the producer to the consumer. Built on Kubernetes with approximately 23K new lines of Python, Cornserve supports diverse Any-to-Any models and delivers up to 3.81$\times$ higher throughput and 5.79$\times$ lower tail latency. Cornserve is open-source, and the demo video is available on YouTube.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-12T16:20:35Z</published>
+    <arxiv:comment>CAIS 2026 Demo track | Open source at https://github.com/cornserve-ai/cornserve | Demo video at https://www.youtube.com/watch?v=nb8R-vztLRg</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jae-Won Chung</name>
+    </author>
+    <author>
+      <name>Jeff J. Ma</name>
+    </author>
+    <author>
+      <name>Jisang Ahn</name>
+    </author>
+    <author>
+      <name>Yizhuo Liang</name>
+    </author>
+    <author>
+      <name>Akshay Jajoo</name>
+    </author>
+    <author>
+      <name>Myungjin Lee</name>
+    </author>
+    <author>
+      <name>Mosharaf Chowdhury</name>
+    </author>
+    <arxiv:doi>10.1145/3786335.3813209</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3786335.3813209" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.05460v4</id>
+    <title>Efficiently Serving Large Multimodal Models Using EPD Disaggregation</title>
+    <updated>2025-06-28T03:53:17Z</updated>
+    <link href="https://arxiv.org/abs/2501.05460v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.05460v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Multimodal Models (LMMs) extend Large Language Models (LLMs) by handling diverse inputs such as images, audio, and video, but at the cost of adding a multimodal encoding stage that increases both computational and memory overhead. This step negatively affects key Service Level Objectives (SLOs), such as time to first token (TTFT) and time per output token (TPOT). We introduce Encode-Prefill-Decode (EPD) Disaggregation, a novel framework that separates the encoding, prefill, and decode stages onto dedicated resources. Unlike current systems, which bundle encoding and prefill together, our approach decouples these steps, unlocking new opportunities and optimizations. These include a mechanism to cache multimedia tokens for efficient transfer, a novel way to parallelize the encoding load within a request, a module for optimal resource allocation for disaggregated serving, and a novel role-switching method to handle changing workload characteristics. Experimental evaluations with popular LMMs show substantial gains in memory efficiency (up to 15x lower peak memory utilization), batch sizes (up to 22x larger), 10x more images per request, and 2.2x larger KV caches. Furthermore, it leads to significant improvements in SLO attainment (up to 90-100% improvement) and TTFT (up to 71% reduction), compared to systems that do not disaggregate. The code is available at https://github.com/vbdi/epdserve.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-25T10:11:31Z</published>
+    <arxiv:comment>17 pages, 12 figures, 9 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>International Conference on Machine Proceedings of the 42nd International Conference on Machine Learning, Vancouver, Canada. PMLR 267, 2025</arxiv:journal_ref>
+    <author>
+      <name>Gursimran Singh</name>
+    </author>
+    <author>
+      <name>Xinglu Wang</name>
+    </author>
+    <author>
+      <name>Yifan Hu</name>
+    </author>
+    <author>
+      <name>Timothy Yu</name>
+    </author>
+    <author>
+      <name>Linzi Xing</name>
+    </author>
+    <author>
+      <name>Wei Jiang</name>
+    </author>
+    <author>
+      <name>Zhefeng Wang</name>
+    </author>
+    <author>
+      <name>Xiaolong Bai</name>
+    </author>
+    <author>
+      <name>Yi Li</name>
+    </author>
+    <author>
+      <name>Ying Xiong</name>
+    </author>
+    <author>
+      <name>Yong Zhang</name>
+    </author>
+    <author>
+      <name>Zhenan Fan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.12658v2</id>
+    <title>HydraInfer: Hybrid Disaggregated Scheduling for Multimodal Large Language Model Serving</title>
+    <updated>2025-11-10T08:42:20Z</updated>
+    <link href="https://arxiv.org/abs/2505.12658v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.12658v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal Large Language Models (MLLMs) have been rapidly advancing, enabling cross-modal understanding and generation, and propelling artificial intelligence towards artificial general intelligence. However, existing MLLM inference systems are typically designed based on the architecture of language models, integrating image processing and language processing as a single scheduling unit. This design struggles to accommodate the heterogeneous demands of different stages in terms of computational resources, memory access patterns, and service-level objectives (SLOs), leading to low resource utilization and high request latency, ultimately failing to meet the service requirements of diverse inference scenarios.
+  To address these challenges, we propose HydraInfer, an efficient MLLM inference system that adopts a Hybrid Encode-Prefill-Decode (EPD) Disaggregation architecture. By scheduling the three stages - encode, prefill, and decode - onto separate heterogeneous inference instances, the system flexibly reallocates resources across stages, significantly reducing idle computation, alleviating resource bottlenecks, and improving overall system throughput and scalability. In addition, HydraInfer supports a stage-level batching strategy that enhances load balancing, enables parallel execution of visual and language models, and further optimizes inference performance. Experiments under real multimodal inference workloads demonstrate that HydraInfer can achieve up to 4x higher inference throughput compared to state-of-the-art systems (e.g., vLLM) on a single-node 8xH800 GPU cluster, while meeting the 90th percentile request SLO.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-19T03:16:22Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Xianzhe Dong</name>
+    </author>
+    <author>
+      <name>Tongxuan Liu</name>
+    </author>
+    <author>
+      <name>Yuting Zeng</name>
+    </author>
+    <author>
+      <name>Liangyu Liu</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+    <author>
+      <name>Siyu Wu</name>
+    </author>
+    <author>
+      <name>Yu Wu</name>
+    </author>
+    <author>
+      <name>Hailong Yang</name>
+    </author>
+    <author>
+      <name>Ke Zhang</name>
+    </author>
+    <author>
+      <name>Jing Li</name>
+    </author>
+  </entry>
+</feed>

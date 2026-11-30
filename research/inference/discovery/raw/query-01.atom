@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/MW3MgDK7+r8Dpf3gmuGmEuFmu+c</id>
+  <title>arXiv Query: search_query=(ti:"multi-head latent attention" OR ti:"grouped-query attention" OR (ti:"KV cache compression" AND abs:inference) ) AND submittedDate:"201701010000 TO 202611292359"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T15:24:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(ti:%22multi-head+latent+attention%22+OR+(ti:%22grouped-query+attention%22+OR+(ti:%22KV+cache+compression%22+AND+abs:inference)))+AND+submittedDate:%22201701010000+TO+202611292359%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>132</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.06479v1</id>
+    <title>Behavior-Preserving KV Cache Compression</title>
+    <updated>2026-10-05T15:06:18Z</updated>
+    <link href="https://arxiv.org/abs/2610.06479v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.06479v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>KV caches are a major bottleneck in long-context inference and long-form generation with large language models. Existing training-free eviction policies largely rely on proxy importance signals, such as attention mass, to decide which past tokens to retain. We argue that cache compression should instead preserve the predictive behavior of the full-cache model, retaining entries whose removal would substantially change the model's output distribution. We propose Behavior-Preserving KV Cache Compression, a training-free framework that scores candidate evictions by estimating the compressed-cache logits induced by their removal and evaluating the resulting KL to the full-cache next-token distribution. Using pre-eviction forward statistics, the method avoids running separate masked forward passes for each candidate. Across diverse architectures and both prefill-time and generation-time compression, our method delivers substantial gains in downstream task quality over lightweight attention-based heuristics at matched retained-KV budgets, with the largest gains under aggressive compression. It achieves these gains with additional compression-time computation while retaining an end-to-end speedup over full-cache inference in our evaluated settings.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-05T15:06:18Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>EMNLP 2026 Main Conference Published</arxiv:journal_ref>
+    <author>
+      <name>Doo Hwan Hwang</name>
+    </author>
+    <author>
+      <name>Junyoung Jang</name>
+    </author>
+    <author>
+      <name>Junho Na</name>
+    </author>
+    <author>
+      <name>Hosung Lim</name>
+    </author>
+    <author>
+      <name>Kee-Eung Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.27819v1</id>
+    <title>KVSculpt: KV Cache Compression as Distillation</title>
+    <updated>2026-03-29T19:14:25Z</updated>
+    <link href="https://arxiv.org/abs/2603.27819v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.27819v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>KV cache compression is critical for efficient long-context LLM inference. Approaches that reduce the per-pair footprint -- quantization and low-rank decomposition -- are orthogonal to those that reduce the sequence length of the cache. Along the sequence-length dimension, existing methods range from pure eviction -- selecting which KV pairs to keep -- to merging, which combines similar pairs into fewer ones. Both remain anchored to the original cache entries. We propose KVSculpt, which moves to the other end of this spectrum: instead of selecting or combining original pairs, we optimize a smaller set of unconstrained KV pairs in continuous embedding space to preserve each layer's attention behavior. Keys are optimized via L-BFGS and values are solved in closed form via least squares, alternating every few steps. On top of this, we introduce adaptive budget allocation, which uses a cheap pilot compression run to redistribute the compression budget across layers and KV heads based on per-component difficulty. On Qwen2.5-1.5B-Instruct with 2048-token contexts, KVSculpt reduces KL divergence by 3.5-4.1x compared to Select+Fit -- attention-score eviction with least-squares value fitting -- across compression ratios r in {0.3, 0.5, 0.7}. Adaptive allocation provides an additional 1.3x KL reduction at no extra inference cost. Analysis reveals that compression difficulty is highly non-uniform: per-layer pilot MSE varies by up to 100x across layers, and the two KV heads within a single layer can differ by up to 467x -- demonstrating that fine-grained budget allocation is essential.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-29T19:14:25Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Bo Jiang</name>
+    </author>
+    <author>
+      <name>Sian Jin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.05345v2</id>
+    <title>Inference-Time Hyper-Scaling with KV Cache Compression</title>
+    <updated>2025-11-07T16:42:30Z</updated>
+    <link href="https://arxiv.org/abs/2506.05345v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.05345v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inference-time scaling trades efficiency for increased reasoning accuracy by generating longer or more parallel sequences. However, in Transformer LLMs, generation cost is bottlenecked by the size of the key-value (KV) cache, rather than the number of generated tokens. Hence, we explore inference-time hyper-scaling: by compressing the KV cache, we can generate more tokens within the same compute budget and further improve the accuracy of scaled inference. The success of this approach, however, hinges on the ability of compression methods to preserve accuracy even at high compression ratios. To make hyper-scaling practical, we introduce Dynamic Memory Sparsification (DMS), a novel method for sparsifying KV caches that only requires 1K training steps to achieve 8$\times$ compression, while maintaining better accuracy than training-free sparse attention. Instead of prematurely discarding cached tokens, DMS delays token eviction, implicitly merging representations and preserving critical information. We demonstrate the effectiveness of inference-time hyper-scaling with DMS on multiple families of LLMs, showing that it boosts accuracy for comparable inference latency and memory load. For instance, we enhance Qwen-R1 32B by 12.0 points on AIME 24, 8.6 on GPQA, and 9.7 on LiveCodeBench on average for an equivalent number of memory reads.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-05T17:59:55Z</published>
+    <arxiv:comment>Accepted to NeurIPS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Adrian Łańcucki</name>
+    </author>
+    <author>
+      <name>Konrad Staniszewski</name>
+    </author>
+    <author>
+      <name>Piotr Nawrot</name>
+    </author>
+    <author>
+      <name>Edoardo M. Ponti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.15252v1</id>
+    <title>Lossless KV Cache Compression to 2%</title>
+    <updated>2024-10-20T02:17:35Z</updated>
+    <link href="https://arxiv.org/abs/2410.15252v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.15252v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models have revolutionized data processing in numerous domains, with their ability to handle extended context reasoning receiving notable recognition. To speed up inference, maintaining a key-value (KV) cache memory is essential. Nonetheless, the growing demands for KV cache memory create significant hurdles for efficient implementation. This work introduces a novel architecture, Cross-Layer Latent Attention (CLLA), aimed at compressing the KV cache to less than 2% of its original size while maintaining comparable performance levels. CLLA integrates multiple aspects of KV cache compression, including attention head/dimension reduction, layer sharing, and quantization techniques, into a cohesive framework. Our extensive experiments demonstrate that CLLA achieves lossless performance on most tasks while utilizing minimal KV cache, marking a significant advancement in practical KV cache compression.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-20T02:17:35Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhen Yang</name>
+    </author>
+    <author>
+      <name>J. N. Han</name>
+    </author>
+    <author>
+      <name>Kan Wu</name>
+    </author>
+    <author>
+      <name>Ruobing Xie</name>
+    </author>
+    <author>
+      <name>An Wang</name>
+    </author>
+    <author>
+      <name>Xingwu Sun</name>
+    </author>
+    <author>
+      <name>Zhanhui Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.02901v1</id>
+    <title>AnchorKV: Anchor-Residual KV Cache Compression</title>
+    <updated>2026-08-03T21:38:30Z</updated>
+    <link href="https://arxiv.org/abs/2608.02901v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.02901v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The key-value (KV) cache is the primary memory bottleneck in long-context LLM inference. Existing approaches attack it from opposite ends: eviction methods permanently discard tokens, degrading performance whenever a discarded token later proves essential, while quantization methods retain all tokens at low precision but offer limited compression. We propose AnchorKV, a compression scheme that shrinks the cache by $20\times$ without discarding a single token. AnchorKV represents the cache using a small set of anchors stored exactly, expresses every other token through its most similar anchor, and refines only those whose approximation most affects the model's output. AnchorKV consistently preserves accuracy across models and datasets, retaining 99% of the full-cache score at the 70B scale, while keeping the entire context at a fraction of its cost.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-03T21:38:30Z</published>
+    <arxiv:comment>Under review</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Malik Khalaf</name>
+    </author>
+    <author>
+      <name>Yara Shamshoum</name>
+    </author>
+    <author>
+      <name>Nitzan Hodos</name>
+    </author>
+    <author>
+      <name>Yuval Sieradzki</name>
+    </author>
+    <author>
+      <name>Assaf Schuster</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.10235v1</id>
+    <title>CodeComp: Structural KV Cache Compression for Agentic Coding</title>
+    <updated>2026-04-11T14:38:11Z</updated>
+    <link href="https://arxiv.org/abs/2604.10235v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10235v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic code tasks such as fault localization and patch generation require processing long codebases under tight memory constraints, where the Key-Value (KV) cache becomes the primary inference bottleneck. Existing compression methods rely exclusively on attention signals to estimate token importance, systematically discarding structurally critical tokens such as call sites, branch conditions, and assignments that are essential for code understanding. We present CodeComp, a training-free KV cache compression framework that incorporates static program analysis into LLM inference via Code Property Graph priors extracted by Joern. Across bug localization and code generation benchmarks, CodeComp consistently outperforms attention-only compression baselines under equal memory budgets, recovering the majority of full-context accuracy under aggressive KV cache compression, while matching the patch generation quality of uncompressed full-context inference and integrating seamlessly into SGLang-based agentic coding pipelines without model modification.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-11T14:38:11Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Qiujiang Chen</name>
+    </author>
+    <author>
+      <name>Jing Xiong</name>
+    </author>
+    <author>
+      <name>Chenyang Zhao</name>
+    </author>
+    <author>
+      <name>Sidi Yang</name>
+    </author>
+    <author>
+      <name>Ngai Wong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.21335v3</id>
+    <title>Sub-Token Routing for KV Cache Compression</title>
+    <updated>2026-06-12T16:58:45Z</updated>
+    <link href="https://arxiv.org/abs/2604.21335v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.21335v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer inference often requires a large KV cache, especially for long-context language modeling and multimodal generation. Existing compression methods usually reduce cache cost by selecting, evicting, quantizing, or compressing cached tokens, or by reducing the visual-token sequence before language-model inference. We introduce sub-token routing, a KV-compression method that adds a finer control axis inside retained tokens. It splits each retained value vector into groups and keeps only selected groups, while leaving query and key states unchanged. The method is designed to work after token-level reduction. First, a token-reduction method determines which tokens are retained. Then, sub-token routing compresses the value states inside those retained tokens. Experiments under matched KV budgets show that adding sub-token routing improves token-level reduction performance in both LLM and VLM settings, including Quest on LLaMA-2-7B and Qwen2.5-7B, and FastV/VisionZip across LLaVA and Qwen-VL models. The gains are larger at smaller KV budgets, suggesting that value-group routing is especially useful when further token removal becomes costly. Overall, token-level reduction and sub-token routing provide complementary ways to reduce KV cost.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-23T06:47:33Z</published>
+    <arxiv:comment>17 pages, 8 tables, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Wei Jiang</name>
+    </author>
+    <author>
+      <name>Wei Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.03235v1</id>
+    <title>SGD-KV: Summarization Guided KV Cache Compression</title>
+    <updated>2026-09-03T00:31:11Z</updated>
+    <link href="https://arxiv.org/abs/2609.03235v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.03235v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) face severe memory bottlenecks in long-context inference due to the linearly growing size of key-value (KV) caches. Existing KV cache compression techniques typically rely on simple heuristics, overlooking the distinct functional roles of different attention heads. We present SGD-KV (Summarization-Guided KV Cache Compression), a head-aware framework that leverages a novel chunk-summarization diagnostic task to systematically identify and prioritize attention heads specialized in hierarchical information aggregation. Experiments on Qwen2.5-7B-1M and Qwen3-32B across diverse long-context benchmarks demonstrate that SGD-KV achieves state-of-the-art performance with contexts up to 1M tokens, while reducing KV cache memory usage by up to 75%. Our findings show that strategically allocating the KV cache budget based on the summarization score distribution of attention heads yields a superior efficiency-accuracy trade-off for long-context inference.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-03T00:31:11Z</published>
+    <arxiv:comment>Accepted in NeurIPS2026 Efficient Reasoning Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zeyu Liu</name>
+    </author>
+    <author>
+      <name>Woomin Song</name>
+    </author>
+    <author>
+      <name>Xuandi Fu</name>
+    </author>
+    <author>
+      <name>Sai Muralidhar Jayanthi</name>
+    </author>
+    <author>
+      <name>Vivek Govindan</name>
+    </author>
+    <author>
+      <name>Aram Galstyan</name>
+    </author>
+    <author>
+      <name>Sravan Babu Bodapati</name>
+    </author>
+    <author>
+      <name>Srikanth Ronanki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.35621v1</id>
+    <title>Cartridges++: KV Cache Compression without Off-Context Derailment</title>
+    <updated>2026-09-28T16:57:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.35621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.35621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Serving long documents to a Large Language Model (LLM) repeatedly is expensive: computations grow with context length, and the memory footprint of the key-value (KV) cache balloons. Compressed KV (CKV) representations aim to mimic the cache of a document and are typically computed once and for all, ahead of inference time. Methods to obtain CKVs range from drop mechanisms that reduce their number of columns, to learned approaches. Among the latter, Cartridges have emerged as a leading compression method, learning compact KV representations through distillation on relevant Q/A pairs. While existing evaluations focus primarily on whether Cartridges and other CKVs yield approximately similar responses to document-related, on-context queries, we investigate the crucial deployment question of whether they can handle off-context queries, something the native KV representation is particularly good at, thanks to the mechanics of attention. We observe a fundamental trade-off: while Cartridges perform better for on-context queries, heuristic-variants preserve better the original LLM's ability to operate off-context. We measure this through their capability to avoid context contamination in their response, retain general knowledge, and follow instructions. We propose Cartridges++, simple modifications to cartridges that retain off-context abilities at small or negligible cost. The router variant decides at inference time whether the query should use the learned long-context memory, while the data-mixing variant allocates a small fraction of training Q/As to queries outside the reference long document. Our study shows that assessing CKVs on document utility alone can mask substantial degradation in broader model capabilities, yet those issues can be fixed with benign changes to CKV inference or training.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T16:57:36Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sonia Laguna</name>
+    </author>
+    <author>
+      <name>Joao Monteiro</name>
+    </author>
+    <author>
+      <name>Marco Cuturi</name>
+    </author>
+    <author>
+      <name>Pierre Ablin</name>
+    </author>
+    <author>
+      <name>Eleonora Gualdoni</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.01520v2</id>
+    <title>The risk of KV cache compression</title>
+    <updated>2026-11-11T09:13:30Z</updated>
+    <link href="https://arxiv.org/abs/2607.01520v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.01520v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer inference on long sequences is expensive because softmax attention repeatedly reads from a large KV cache. The prevalent approach to this bottleneck is KV cache compression, which replaces the full cache with a compact summary. Despite its practical importance, the design of such summaries is largely driven by empirical experimentation. On the theoretical side, existing results show that KV cache compression can be impossible in the worst case, but offer little systematic guidance for designing algorithms in regimes where accurate compression is possible. We bridge this gap by characterizing the minimax risk of KV cache compression in terms of the intrinsic compressibility of a cache, revealing when and how accurate compression is possible. In particular, we show that, once attention can sharply retrieve individual tokens, compression can only uniformly outperform random sampling by exploiting information about future queries, regardless how redundant the cache is inherently. Additionally, our results yield novel design principles for KV cache compression under causal masking that map efficiently to prefill and autoregressive decoding while achieving minimax-optimal risk. We instantiate these principles in a practical algorithm and illustrate how our theoretical findings can be put to practical use. Overall, our results opens a principled avenue for KV cache compression with theoretical guarantees.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-01T22:36:21Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Lukas Haverbeck</name>
+    </author>
+    <author>
+      <name>Carmen Amo Alonso</name>
+    </author>
+    <author>
+      <name>Andres Felipe Posada-Moreno</name>
+    </author>
+    <author>
+      <name>Sebastian Trimpe</name>
+    </author>
+    <author>
+      <name>Marco Pavone</name>
+    </author>
+  </entry>
+</feed>

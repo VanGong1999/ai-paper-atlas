@@ -1,0 +1,21 @@
+.pt-measured { margin: 30px 0; padding: 27px; border: 1px solid var(--line-strong); border-radius: 5px; background: var(--surface); }
+.pt-measured-heading h3 { font-size: 22px; font-weight: 500; margin: 15px 0; line-height: 1.6; }
+.pt-measured-heading>p,.pt-measured-grid p { font-size: 11px; color: var(--muted); line-height: 1.9; }
+.pt-measured-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 28px 0; }
+.pt-measured-grid>article { min-width: 0; }
+.pt-measured-grid>article>strong { display: block; font: 27px var(--font-mono); letter-spacing: -.05em; margin: 18px 0 5px; }
+.pt-measured-grid>article>strong i { font-style: normal; color: var(--muted-2); }
+.pt-measured-grid>article>strong small { font-size: 9px; color: var(--muted); letter-spacing: 0; }
+.pt-measured-grid details { color: var(--muted); font-size: 11px; line-height: 1.9; margin-top: 15px; }
+.pt-measured-grid summary { cursor: pointer; color: var(--lime); }
+.pt-measured-grid blockquote { margin: 15px 0; font: 11px/1.9 var(--font-mono); padding: 14px; background: var(--bg); border: 1px solid var(--line); overflow-wrap: anywhere; }
+.pt-retrieval-stats { display: flex; gap: 30px; margin-top: 28px; }
+.pt-retrieval-stats>div { flex: 1; }
+.pt-retrieval-stats small { display: block; color: var(--muted); font-size: 9px; }
+.pt-retrieval-stats strong { display: block; font: 35px var(--font-mono); letter-spacing: -.05em; margin: 10px 0 8px; color: var(--lime); }
+.pt-retrieval-stats strong small { display: inline; font-size: 18px; color: var(--muted); }
+.pt-retrieval-stats span { color: var(--muted-2); font-size: 10px; }
+.pt-measurement-footer { border-top: 1px solid var(--line); padding-top: 18px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; font-size: 9px; color: var(--muted-2); }
+.pt-measurement-footer a { color: var(--lime); }
+@media(max-width:800px) { .pt-measured { padding: 22px; }.pt-measured-grid { grid-template-columns: 1fr; gap: 24px; }.pt-measured-grid>article+article { border-top: 1px solid var(--line); padding-top: 25px; } }
+@media(max-width:480px) { .pt-measured { padding: 19px; }.pt-measured-heading h3 { font-size: 19px; }.pt-measured-grid>article>strong { font-size: 24px; }.pt-retrieval-stats strong { font-size: 31px; } }

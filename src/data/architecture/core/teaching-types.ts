@@ -1,0 +1,1 @@
+export type CoreTeaching={id:string;problem:string;intuition:string;principle:string;walkthrough:string[];example:string;benefits:string[];tradeoffs:string[];scenarios:string[];misconceptions:string[];prerequisites:string[];check:{question:string;answer:string}}

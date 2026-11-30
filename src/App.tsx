@@ -1,4 +1,4 @@
-import { useLayoutEffect, useState } from 'react'
+import { lazy, Suspense, useLayoutEffect, useState } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { TopBar } from './components/layout/TopBar'
 import { HomePage } from './pages/HomePage'
@@ -7,6 +7,9 @@ import { LibraryPage } from './pages/LibraryPage'
 import { PaperRouter } from './pages/PaperRouter'
 
 type Theme = 'light' | 'dark'
+const PretrainingPage = lazy(() => import('./pages/PretrainingPage'))
+const InferencePage = lazy(() => import('./pages/InferencePage'))
+const ArchitecturePage = lazy(() => import('./pages/ArchitecturePage'))
 
 export default function App() {
   const [theme, setTheme] = useState<Theme>(() =>
@@ -44,6 +47,9 @@ export default function App() {
           <Route path="/library" element={<LibraryPage />} />
           <Route path="/library/:id" element={<LibraryDetailPage />} />
           <Route path="/papers/:slug" element={<PaperRouter />} />
+          <Route path="/topics/pretraining" element={<Suspense fallback={<div role="status" style={{padding:32}}>正在载入预训练专题…</div>}><PretrainingPage /></Suspense>} />
+          <Route path="/topics/inference" element={<Suspense fallback={<div role="status" style={{padding:32}}>正在载入推理 Infra 学院…</div>}><InferencePage /></Suspense>} />
+          <Route path="/topics/architecture" element={<Suspense fallback={<div role="status" style={{padding:32}}>正在载入模型架构图谱…</div>}><ArchitecturePage /></Suspense>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
