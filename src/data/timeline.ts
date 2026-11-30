@@ -73,6 +73,19 @@ export const KINDS: Kind[] = ['论文', '开源权重', '系统与框架', '协�
 
 export const timeline: TimelineEvent[] = [
   {
+    id: 'deepseek-ocr-2025',
+    date: '2025-10-20',
+    year: 2025,
+    title: 'DeepSeek-OCR · Contexts Optical Compression',
+    org: 'DeepSeek',
+    topics: ['模型架构', 'AI Infra'],
+    kind: '论文',
+    blurb: '以 DeepEncoder 将文档图像压成较短视觉 token 序列，再由 DeepSeek-3B-MoE 解码文本与结构。',
+    why: '通过 OCR 任务初步研究视觉 token 对长文本上下文的压缩率与识别精度边界。',
+    url: 'https://arxiv.org/abs/2510.18234',
+    visual: '/papers/deepseek-ocr',
+  },
+  {
     id: 'ctc-2006',
     date: '2006-06',
     year: 2006,
@@ -84,6 +97,19 @@ export const timeline: TimelineEvent[] = [
     why: '让循环网络可以直接从未分段输入学习标签序列，并通过前向后向动态规划计算序列似然。',
     url: 'https://www.cs.toronto.edu/~graves/icml_2006.pdf',
     visual: '/papers/ctc',
+  },
+  {
+    id: 'crnn-2015',
+    date: '2015-07',
+    year: 2015,
+    title: 'CRNN · 图像序列识别',
+    org: 'Research',
+    topics: ['模型架构'],
+    kind: '论文',
+    blurb: '卷积提取视觉序列，双向循环网络建模上下文，CTC 将帧级分布转写为文字。',
+    why: '展示了整张图像到可变长字符串的端到端识别路径，训练无需字符级切分标注。',
+    url: 'https://arxiv.org/abs/1507.05717v1',
+    visual: '/papers/crnn',
   },
   {
     id: 'attention-2017',

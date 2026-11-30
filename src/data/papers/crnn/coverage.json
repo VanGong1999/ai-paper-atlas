@@ -1,0 +1,50 @@
+{
+  "paper": "arXiv:1507.05717v1",
+  "source": {
+    "title": "An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition",
+    "authors": ["Baoguang Shi", "Xiang Bai", "Cong Yao"],
+    "submitted": "2015-07-21",
+    "pdf": "/article/1507.05717v1.pdf",
+    "pdfPages": 9,
+    "sha256": "16274fe89262a9dee10acb47d84b417ffb50cbddee6acba026efa3c9d1e6c13e"
+  },
+  "sections": [
+    {"id":"abstract-intro","locator":"Abstract; §1","pdfPages":[1,2],"status":"explained","lesson":"idea"},
+    {"id":"architecture","locator":"§2; Fig. 1","pdfPages":[2],"status":"explained-and-interactive","lesson":"architecture"},
+    {"id":"feature-sequence","locator":"§2.1; Fig. 2","pdfPages":[2,3],"status":"explained","lesson":"architecture"},
+    {"id":"sequence-labeling","locator":"§2.2; Fig. 3","pdfPages":[3,4],"status":"explained","lesson":"architecture"},
+    {"id":"ctc-probability","locator":"§2.3.1; Eq. (1)","pdfPages":[4],"status":"explained-and-interactive","lesson":"ctc"},
+    {"id":"greedy-decoding","locator":"§2.3.2","pdfPages":[4],"status":"explained","lesson":"decode"},
+    {"id":"lexicon-decoding","locator":"§2.3.3; Eq. (2)","pdfPages":[4],"status":"explained-and-interactive","lesson":"decode"},
+    {"id":"training","locator":"§2.4; Eq. (3)","pdfPages":[4,5],"status":"explained","lesson":"network"},
+    {"id":"datasets","locator":"§3.1","pdfPages":[5],"status":"explained","lesson":"training"},
+    {"id":"implementation","locator":"§3.2; Table 1","pdfPages":[5,6],"status":"explained","lesson":"network"},
+    {"id":"text-results","locator":"§3.3; Tables 2–3; Fig. 4","pdfPages":[6,7],"status":"transcribed-and-explained","lesson":"results"},
+    {"id":"music-score","locator":"§3.4; Fig. 5; Table 4","pdfPages":[7,8],"status":"transcribed-and-explained","lesson":"omr"},
+    {"id":"conclusion","locator":"§4","pdfPages":[8],"status":"explained","lesson":"limits"},
+    {"id":"acknowledgement-references","locator":"Acknowledgement; References","pdfPages":[9],"status":"source-preserved","lesson":"limits"}
+  ],
+  "equations": [
+    {"id":"eq-1","locator":"§2.3.1, Eq. (1), p.4","status":"explained-and-interactive"},
+    {"id":"eq-2","locator":"§2.3.3, Eq. (2), p.4","status":"explained-and-interactive"},
+    {"id":"eq-3","locator":"§2.4, Eq. (3), pp.4–5","status":"explained"}
+  ],
+  "figures": [
+    {"id":"fig-1","locator":"p.2","status":"teaching-redraw","lesson":"architecture"},
+    {"id":"fig-2","locator":"pp.2–3","status":"explained-in-text","lesson":"architecture"},
+    {"id":"fig-3","locator":"p.3","status":"explained-in-text","lesson":"architecture"},
+    {"id":"fig-4","locator":"p.7","status":"numeric-labels-transcribed-no-interpolated-bars","lesson":"decode"},
+    {"id":"fig-5","locator":"p.8","status":"dataset-and-task-explained-original-in-pdf","lesson":"omr"}
+  ],
+  "tables": [
+    {"id":"table-1","locator":"p.5","status":"layer-config-transcribed","lesson":"architecture"},
+    {"id":"table-2","locator":"pp.6–7","status":"all-16-method-rows-transcribed","lesson":"results"},
+    {"id":"table-3","locator":"p.7","status":"all-method-rows-and-properties-transcribed","lesson":"results"},
+    {"id":"table-4","locator":"p.8","status":"all-results-transcribed","lesson":"omr"}
+  ],
+  "interpretationNotes": [
+    "CTC frame symbols are teaching inputs, not paper predictions or learned weights.",
+    "Paper measurements and OCR engineering implications are described separately in page copy.",
+    "Full PDF is linked for original figure inspection and bibliographic material."
+  ]
+}

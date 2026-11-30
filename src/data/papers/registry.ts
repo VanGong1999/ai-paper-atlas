@@ -3,7 +3,9 @@ import { AttentionPage } from '../../pages/AttentionPage'
 import { PagedAttentionPage } from '../../pages/PagedAttentionPage'
 import { DistillationPage } from '../../pages/DistillationPage'
 import { ReactPage } from '../../pages/ReactPage'
+const CrnnPage = lazy(() => import('../../pages/CrnnPage').then(module => ({ default: module.CrnnPage })))
 import { CtcPage } from '../../pages/CtcPage'
+import { DeepSeekOcrPage } from '../../pages/DeepSeekOcrPage'
 import { DeepSeekMoEPage } from '../../pages/DeepSeekMoEPage'
 const DeepSeekV2Page = lazy(() => import('../../pages/DeepSeekV2Page').then(module => ({ default: module.DeepSeekV2Page })))
 const DeepSeekR1Page = lazy(() => import('../../pages/DeepSeekR1Page').then(module => ({ default: module.DeepSeekR1Page })))
@@ -14,7 +16,9 @@ export const paperRegistry: Record<string, ComponentType> = {
   pagedattention: PagedAttentionPage,
   distillation: DistillationPage,
   react: ReactPage,
+  crnn: CrnnPage,
   ctc: CtcPage,
+  'deepseek-ocr': DeepSeekOcrPage,
   'deepseek-moe': DeepSeekMoEPage,
   'deepseek-v2': DeepSeekV2Page,
   'deepseek-r1': DeepSeekR1Page,
