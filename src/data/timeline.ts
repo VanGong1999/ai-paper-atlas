@@ -73,6 +73,19 @@ export const KINDS: Kind[] = ['论文', '开源权重', '系统与框架', '协�
 
 export const timeline: TimelineEvent[] = [
   {
+    id: 'ctc-2006',
+    date: '2006-06',
+    year: 2006,
+    title: 'Connectionist Temporal Classification',
+    org: 'Research',
+    topics: ['模型架构'],
+    kind: '论文',
+    blurb: '提出面向未对齐序列标注的 CTC：借助 blank 与路径合并，对所有可映射到目标标签的路径求和。',
+    why: '让循环网络可以直接从未分段输入学习标签序列，并通过前向后向动态规划计算序列似然。',
+    url: 'https://www.cs.toronto.edu/~graves/icml_2006.pdf',
+    visual: '/papers/ctc',
+  },
+  {
     id: 'attention-2017',
     date: '2017-06',
     year: 2017,
