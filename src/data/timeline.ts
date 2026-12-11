@@ -73,6 +73,19 @@ export const KINDS: Kind[] = ['论文', '开源权重', '系统与框架', '协�
 
 export const timeline: TimelineEvent[] = [
   {
+    id: 'refusal-direction-2024',
+    date: '2024-06-17',
+    year: 2024,
+    title: 'Refusal Is Mediated by a Single Direction',
+    org: 'Research',
+    topics: ['模型架构'],
+    kind: '论文',
+    blurb: '在 13 个开源对话模型中识别与拒绝行为相关的残差流方向，并以激活干预、权重正交化研究安全机制的可解释性与脆弱性。',
+    why: '展示 mechanistic interpretability 如何从内部表示发现行为上的因果线索，同时揭示安全微调的适用边界。',
+    url: 'https://arxiv.org/abs/2406.11717v3',
+    visual: '/papers/refusal-direction',
+  },
+  {
     id: 'deepseek-ocr-2025',
     date: '2025-10-20',
     year: 2025,

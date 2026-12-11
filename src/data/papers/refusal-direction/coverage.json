@@ -1,0 +1,28 @@
+{
+  "paper": "arXiv:2406.11717v3, submitted 2024-06-17; v3 dated 2024-10-30",
+  "title": "Refusal in Language Models Is Mediated by a Single Direction",
+  "source": "https://arxiv.org/html/2406.11717v3",
+  "chapters": [
+    {"id":"abstract-introduction","source":"Abstract; §1","page":"overview, question","status":"explained"},
+    {"id":"method-background","source":"§2.1; Eq. (1)","page":"question; equation index","status":"explained"},
+    {"id":"models-data","source":"§2.2; Table 1; Appendix A","page":"data; Table 1; appendices","status":"explained"},
+    {"id":"direction-extraction","source":"§2.3; Eq. (2); Appendix C","page":"extract; equation index; appendices","status":"explained"},
+    {"id":"interventions","source":"§2.4; Eq. (3)–(4); §3; Figures 1–4","page":"interventions; figures; equation index","status":"explained"},
+    {"id":"metrics","source":"§2.5; Appendices B, D","page":"metrics; appendices","status":"explained"},
+    {"id":"weight-orthogonalization","source":"§4.1; Eq. (5); Appendix E","page":"weight; equation index; appendices","status":"explained"},
+    {"id":"harmbench","source":"§4.2; Table 2; Appendix F","page":"jailbreak-results; source link","status":"explained; original table image linked, full cell transcription deferred where HTML extraction merges columns"},
+    {"id":"coherence","source":"§4.3; Table 3; Appendices G, I, L","page":"coherence; appendices; Table 3","status":"explained"},
+    {"id":"suffix-mechanism","source":"§5; Figures 5–6; Appendix H","page":"suffix; figures; appendices","status":"explained; suffix string omitted"},
+    {"id":"related-work","source":"§6","page":"related","status":"explained"},
+    {"id":"discussion-limitations-ethics","source":"§7; Acknowledgments; funding; author contributions; tooling","page":"limits; source archive","status":"explained / linked"},
+    {"id":"appendix-j","source":"Appendix J","page":"appendices","status":"explained as a reported base-model result; full evidence at source"},
+    {"id":"appendix-k","source":"Appendix K","page":"appendices","status":"explained as qualitative examples; individual original examples at source"},
+    {"id":"appendix-l","source":"Appendix L","page":"appendices","status":"explained as further experiments; details at source"},
+    {"id":"appendices-mn","source":"Appendices M–N","page":"appendices","status":"asset-use and compute notes linked at source"},
+    {"id":"references","source":"References","page":"source archive link","status":"original reference list linked"}
+  ],
+  "equations": [1,2,3,4,5],
+  "figures": [1,2,3,4,5,6],
+  "tables": [1,2,3],
+  "notes": ["Version boundary is v3 only; v3 is dated 2024-10-30, first submitted 2024-06-17.", "The 2-D projection widget is synthetic teaching material, not model data.", "Author code repository: https://github.com/andyrdt/refusal_direction"]
+}

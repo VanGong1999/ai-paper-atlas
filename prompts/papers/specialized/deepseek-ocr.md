@@ -1,5 +1,7 @@
 # DeepSeek-OCR · Contexts Optical Compression
 
+后续整理按 [通用主提示词](../master.md) 执行，并核对以下技术重点。
+
 ## 论文信息与专属整理要求
 
 - Haoran Wei, Yaofeng Sun, Yukun Li, DeepSeek-AI. arXiv:2510.18234v1，PDF 日期 2025-10-21，arXiv 首次提交日期 2025-10-20。以用户提供的版本为准。
