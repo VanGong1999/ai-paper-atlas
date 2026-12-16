@@ -8,7 +8,7 @@
 
 **[打开在线 Demo ↗](https://vangong1999.github.io/ai-paper-atlas/)** · **[浏览论文库 ↗](https://vangong1999.github.io/ai-paper-atlas/library)** · **[Star this repo ⭐](https://github.com/VanGong1999/ai-paper-atlas)**
 
-我在 [**X @huahua11022**](https://x.com/huahua11022) 分享 AI 论文解读、图解和复现实验，欢迎关注。
+我在 [**X @huahua11022**](https://x.com/huahua11022) 分享 AI 前沿资讯、AI Agent 开发和 AI Infra 实践，也会解读论文、推荐开源项目。欢迎关注！
 
 AI Paper Atlas 是一个面向 AI 学习者、研究者和工程师的开源交互式知识库。它将论文、模型、系统和训练方法组织成研究时间线、论文工作台、跨论文课程和可操作的数学/工程实验。
 
