@@ -1,0 +1,2236 @@
+[
+ {
+  "id": "001",
+  "title": "一个方向怎样影响语言模型的拒答？",
+  "name": "Refusal in Language Models Is Mediated by a Single Direction",
+  "url": "https://arxiv.org/abs/2406.11717",
+  "pages": 40,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "002",
+  "title": "拒答有多少个方向？从概念锥到表征独立性",
+  "name": "The Geometry of Refusal in Large Language Models: Concept Cones and Representational Independence",
+  "url": "https://arxiv.org/abs/2502.17420",
+  "pages": 26,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "003",
+  "title": "表征工程：能从隐藏状态读出的信息，能用来改变回答吗？",
+  "name": "Representation Engineering: A Top-Down Approach to AI Transparency",
+  "url": "https://arxiv.org/abs/2310.01405",
+  "pages": 56,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "004",
+  "title": "用两份只差一个字母的答案，改变 Llama 2 的回答倾向",
+  "name": "Steering Llama 2 via Contrastive Activation Addition",
+  "url": "https://arxiv.org/abs/2312.06681",
+  "pages": 19,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "005",
+  "title": "多少个方向才够用？安全拒答与一般拒答的控制维度",
+  "name": "On the Steering Dimensionality of Refusal in Language Models",
+  "url": "https://arxiv.org/abs/2610.04245",
+  "pages": 13,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "006",
+  "title": "安全预训练经得起方向消融吗？逐个检查点看拒答如何变化",
+  "name": "A Granular Study of Safety Pretraining under Model Abliteration",
+  "url": "https://arxiv.org/abs/2510.02768",
+  "pages": 19,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "007",
+  "title": "LoRA：只训练两个小矩阵，怎样改变一个大模型？",
+  "name": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "url": "https://arxiv.org/abs/2106.09685",
+  "pages": 26,
+  "tags": [
+   "模型编辑",
+   "模型量化"
+  ],
+  "group": "参数与任务合并"
+ },
+ {
+  "id": "008",
+  "title": "InstructGPT：人类给回答排个序，模型怎样学会照要求办事？",
+  "name": "Training language models to follow instructions with human feedback",
+  "url": "https://arxiv.org/abs/2203.02155",
+  "pages": 68,
+  "tags": [
+   "去审查"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "009",
+  "title": "QLoRA：把 65B 底座压到四位，梯度怎样穿过冻结的权重？",
+  "name": "QLoRA: Efficient Finetuning of Quantized LLMs",
+  "url": "https://arxiv.org/abs/2305.14314",
+  "pages": 26,
+  "tags": [
+   "模型量化",
+   "模型编辑"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "010",
+  "title": "Model Soups：把多次微调的权重合成一个模型，什么时候值得做？",
+  "name": "Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time",
+  "url": "https://arxiv.org/abs/2203.05482",
+  "pages": 34,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数与任务合并"
+ },
+ {
+  "id": "011",
+  "title": "Mixtral 8×7B：每层挑两个专家，为什么还要存约 470 亿参数？",
+  "name": "Mixtral of Experts",
+  "url": "https://arxiv.org/abs/2401.04088",
+  "pages": 13,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "012",
+  "title": "DeepSeekMoE：把专家拆小，再留出每次都工作的共享专家",
+  "name": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+  "url": "https://arxiv.org/abs/2401.06066",
+  "pages": 33,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "013",
+  "title": "Qwen3 技术报告：何时值得让同一模型多想一会儿？",
+  "name": "Qwen3 Technical Report",
+  "url": "https://arxiv.org/abs/2505.09388",
+  "pages": 35,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "014",
+  "title": "GPTQ 把权重压到三四位，怎样让下一列补回误差？",
+  "name": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+  "url": "https://arxiv.org/abs/2210.17323",
+  "pages": 16,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "015",
+  "title": "AWQ 为什么看激活来压缩权重？从通道缩放到手机端推理",
+  "name": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+  "url": "https://arxiv.org/abs/2306.00978",
+  "pages": 15,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "016",
+  "title": "只用整数做卷积，为什么连填零都要重新设计？",
+  "name": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+  "url": "https://arxiv.org/abs/1712.05877",
+  "pages": 14,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "017",
+  "title": "LLM.int8() 为什么要把几个特征单独拿出来算？",
+  "name": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+  "url": "https://arxiv.org/abs/2208.07339",
+  "pages": 20,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "018",
+  "title": "SmoothQuant 如何让权重和激活都用八位做矩阵乘法？",
+  "name": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+  "url": "https://arxiv.org/abs/2211.10438",
+  "pages": 13,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "019",
+  "title": "FP8 的八个位怎么分？为什么前向和反向各用一种格式",
+  "name": "FP8 Formats for Deep Learning",
+  "url": "https://arxiv.org/abs/2209.05433",
+  "pages": 9,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "020",
+  "title": "DeepSeek-V3 如何把 671B 模型的计算、显存和通信分开控制？",
+  "name": "DeepSeek-V3 Technical Report",
+  "url": "https://arxiv.org/abs/2412.19437",
+  "pages": 53,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "021",
+  "title": "MX 微缩放格式：32 个数共享一个尺度，六位训练能保留多少精度？",
+  "name": "Microscaling Data Formats for Deep Learning",
+  "url": "https://arxiv.org/abs/2310.10537",
+  "pages": 9,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "022",
+  "title": "GSQ：让每个权重学会选格子，部署时仍用普通低比特标量",
+  "name": "GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling",
+  "url": "https://arxiv.org/abs/2604.18556",
+  "pages": 27,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "权重与激活量化"
+ },
+ {
+  "id": "023",
+  "title": "RCO：在固定内存预算下，怎样给不同层分位宽、给专家分名额",
+  "name": "Model Compression with Exact Budget Constraints via Riemannian Manifolds",
+  "url": "https://arxiv.org/abs/2605.00649",
+  "pages": 33,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "024",
+  "title": "先编辑还是先量化？压缩后，模型会重新拒答吗？",
+  "name": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+  "url": "https://arxiv.org/abs/2612.06673",
+  "pages": 33,
+  "tags": [
+   "模型量化",
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "025",
+  "title": "XSTest：如何发现模型把无害问题也拒绝了",
+  "name": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+  "url": "https://arxiv.org/abs/2308.01263",
+  "pages": 24,
+  "tags": [
+   "去审查"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "026",
+  "title": "HarmBench：模型说了“不”，还能算防守失败吗？",
+  "name": "HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal",
+  "url": "https://arxiv.org/abs/2402.04249",
+  "pages": 44,
+  "tags": [
+   "去审查"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "027",
+  "title": "IFEval：怎样判断模型有没有照要求做",
+  "name": "Instruction-Following Evaluation for Large Language Models",
+  "url": "https://arxiv.org/abs/2311.07911",
+  "pages": 43,
+  "tags": [
+   "去审查"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "028",
+  "title": "gpt-oss 模型卡：专家权重压到 4.25 位后，16 GB 能跑多长？",
+  "name": "gpt-oss-120b & gpt-oss-20b Model Card",
+  "url": "https://arxiv.org/abs/2508.10925",
+  "pages": 35,
+  "tags": [
+   "模型量化"
+  ],
+  "group": "低比特微调与部署"
+ },
+ {
+  "id": "029",
+  "title": "LEACE：让线性模型读不出指定概念，怎样尽量保留其他信息？",
+  "name": "LEACE Perfect linear concept erasure in closed form",
+  "url": "https://arxiv.org/abs/2306.03819",
+  "pages": 22,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "030",
+  "title": "Safety Arithmetic：知识编辑之后，怎样检查和修复安全退化？",
+  "name": "Safety Arithmetic A Framework for Test-time Safety Alignment of Language Models by Steering Parameters and Activations",
+  "url": "https://arxiv.org/abs/2406.11801",
+  "pages": 18,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "031",
+  "title": "SAKE：为一条新事实准备一组问法，按需变换模型激活",
+  "name": "SAKE Steering Activations for Knowledge Editing",
+  "url": "https://arxiv.org/abs/2503.01751",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "032",
+  "title": "任务算术：用微调前后的权重差，合并能力、削弱行为和跨域迁移",
+  "name": "Editing models with task arithmetic",
+  "url": "https://arxiv.org/abs/2212.04089",
+  "pages": 31,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "参数与任务合并"
+ },
+ {
+  "id": "033",
+  "title": "ROME 如何把一条事实写入模型",
+  "name": "Locating and Editing Factual Associations in GPT",
+  "url": "https://arxiv.org/abs/2202.05262",
+  "pages": 35,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "034",
+  "title": "MEMIT 怎样一次修改一万条事实",
+  "name": "Mass-Editing Memory in a Transformer",
+  "url": "https://arxiv.org/abs/2210.07229",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "035",
+  "title": "大语言模型中的知识机制：答得出、读得到、改得动，是三种证据",
+  "name": "Knowledge Mechanisms in Large Language Models A Survey and Perspective",
+  "url": "https://arxiv.org/abs/2407.15017",
+  "pages": 39,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "036",
+  "title": "大语言模型知识编辑综合研究：改对一句话后，哪些答案也该变？",
+  "name": "A Comprehensive Study of Knowledge Editing for Large Language Models",
+  "url": "https://arxiv.org/abs/2401.01286",
+  "pages": 52,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "037",
+  "title": "编辑大语言模型的问题、方法与机会：换一个名字，修改还生效吗？",
+  "name": "Editing Large Language Models Problems, Methods, and Opportunities, EMNLP 2023 Main Conference Paper",
+  "url": "https://arxiv.org/abs/2305.13172",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "038",
+  "title": "大语言模型知识编辑综述：怎样划定该改的范围，怎样测出中途遗忘",
+  "name": "Knowledge Editing for Large Language Models A Survey",
+  "url": "https://arxiv.org/abs/2310.16218",
+  "pages": 35,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "039",
+  "title": "神经网络知识编辑综述：总准确率没掉，旧样本就没被改坏吗？",
+  "name": "A Survey on Knowledge Editing of Neural Networks",
+  "url": "https://arxiv.org/abs/2310.19704",
+  "pages": 24,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "040",
+  "title": "大模型知识遗忘：怎样区分不再复述、拒答和语言能力受损",
+  "name": "Knowledge Unlearning for LLMs Tasks, Methods, and Challenges",
+  "url": "https://arxiv.org/abs/2311.15766",
+  "pages": 13,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "041",
+  "title": "SERAC：把“何时改答”和“改成什么”交给两个模型",
+  "name": "Memory-Based Model Editing at Scale",
+  "url": "https://arxiv.org/abs/2206.06520",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "042",
+  "title": "自然语言补丁：怎样教分类器读懂“如果……那么……”",
+  "name": "Fixing Model Bugs with Natural Language Patches",
+  "url": "https://arxiv.org/abs/2211.03318",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "043",
+  "title": "MemPrompt：用户不知道正确答案，也能纠正模型听错了什么",
+  "name": "MemPrompt Memory-assisted Prompt Editing with User Feedback",
+  "url": "https://arxiv.org/abs/2201.06009",
+  "pages": 30,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "044",
+  "title": "可控工作记忆：怎样让模型听得进新证据，也能忽略干扰",
+  "name": "Large Language Models with Controllable Working Memory",
+  "url": "https://arxiv.org/abs/2211.05110",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "045",
+  "title": "IKE：靠示例让模型知道哪道题该改，哪道题照旧",
+  "name": "Can We Edit Factual Knowledge by In-Context Learning",
+  "url": "https://arxiv.org/abs/2305.12740",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "046",
+  "title": "读完定义，模型能推断出一个新实体的用途吗？",
+  "name": "Can LMs Learn New Entities from Descriptions Challenges in Propagating Injected Knowledge",
+  "url": "https://arxiv.org/abs/2305.01651",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "047",
+  "title": "MQuAKE：每条新事实都背下来了，为什么串起来还是答错？",
+  "name": "MQUAKE Assessing Knowledge Editing inLanguage Models via Multi-Hop Questions",
+  "url": "https://arxiv.org/abs/2305.14795",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "048",
+  "title": "PokeMQA：最后答对了，为什么整条推理路径的正确率只有 0.21%？",
+  "name": "PokeMQA Programmable knowledge editing for Multi-hop Question Answering",
+  "url": "https://arxiv.org/abs/2312.15194",
+  "pages": 14,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "049",
+  "title": "ReMaKE：英文更新一条知识，中文问时怎样才能用上？",
+  "name": "Retrieval-augmented Multilingual Knowledge Editing",
+  "url": "https://arxiv.org/abs/2312.13040",
+  "pages": 20,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "050",
+  "title": "MEMORYLLM：连续写入 65 万次以后，还记得第一条消息吗？",
+  "name": "MEMORYLLM Towards Self-Updatable Large Language Models",
+  "url": "https://arxiv.org/abs/2402.04624",
+  "pages": 14,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "051",
+  "title": "DeepEdit：新旧事实打架时，怎样决定下一步该说什么？",
+  "name": "DeepEdit Knowledge Editing as Decoding with Constraints",
+  "url": "https://arxiv.org/abs/2401.10471",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "052",
+  "title": "StableKE：连改一千条事实，怎样知道模型还有哪些本领？",
+  "name": "Stable Knowledge Editing in Large Language Models",
+  "url": "https://arxiv.org/abs/2402.13048",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "053",
+  "title": "postEdit：只有黑盒模型的回答，怎样改对事实又保留原文？",
+  "name": "Knowledge Editing on Black-box Large Language Models",
+  "url": "https://arxiv.org/abs/2402.08631",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "054",
+  "title": "LTE：教模型分清什么时候该用新知识，什么时候该忽略它",
+  "name": "Learning to Edit Aligning LLMs with Knowledge Editing",
+  "url": "https://arxiv.org/abs/2402.11905",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "055",
+  "title": "EREN：给模型一本可追加的笔记，什么时候该合上它？",
+  "name": "Robust and Scalable Model Editing for Large Language Models",
+  "url": "https://arxiv.org/abs/2403.17431",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "056",
+  "title": "RAE：问题里没出现的实体，检索器怎样找到它的更新？",
+  "name": "Retrieval-Enhanced Knowledge Editing for Multi-Hop Question Answering in Language Models",
+  "url": "https://arxiv.org/abs/2403.19631",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "057",
+  "title": "ICE：模型看着资料会答，能不能让它合上资料后也这样答？",
+  "name": "In-Context Editing Learning Knowledge from Self-Induced Distributions",
+  "url": "https://arxiv.org/abs/2406.11194",
+  "pages": 23,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "058",
+  "title": "CLEVER-CKE：英文提问、中文更新，怎样把多跳问题接起来？",
+  "name": "Cross-Lingual Multi-Hop Knowledge Editing",
+  "url": "https://arxiv.org/abs/2407.10275",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "059",
+  "title": "AnyEdit：怎样把一整段答案写进模型？复现得像就代表学对了吗？",
+  "name": "AnyEdit Edit Any Knowledge Encoded in Language Models",
+  "url": "https://arxiv.org/abs/2502.05628",
+  "pages": 24,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "060",
+  "title": "Larimar：一张记忆矩阵怎样写入、找回和撤销事实？",
+  "name": "Larimar Large Language Models with Episodic Memory Control",
+  "url": "https://arxiv.org/abs/2403.11901",
+  "pages": 18,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "061",
+  "title": "CaliNet：模型是真的不知道，还是正确答案没有排第一？",
+  "name": "Calibrating Factual Knowledge in Pretrained Language Models",
+  "url": "https://arxiv.org/abs/2210.03329",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "062",
+  "title": "Transformer-Patcher：给每个错误加一个神经元，几千次纠错后还能记住多少？",
+  "name": "Transformer-Patcher One Mistake worth One Neuron",
+  "url": "https://arxiv.org/abs/2301.09785",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "063",
+  "title": "GRACE：给每次纠错划一个生效范围，哪些问题可以共用答案？",
+  "name": "Aging with GRACE Lifelong Model Editing with Discrete Key-Value Adaptors",
+  "url": "https://arxiv.org/abs/2211.11031",
+  "pages": 26,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "064",
+  "title": "Neural Knowledge Bank：给 T5 加一组知识槽，再用一个向量改答案",
+  "name": "Neural Knowledge Bank for Pretrained Transformers",
+  "url": "https://arxiv.org/abs/2208.00399",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "065",
+  "title": "编码器—解码器的秩一编辑：修好一句翻译，其他句子会变差多少？",
+  "name": "Rank-One Editing of Encoder-Decoder Models",
+  "url": "https://arxiv.org/abs/2211.13317",
+  "pages": 6,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "066",
+  "title": "MELO：把 LoRA 切成小块，让不同问题调用不同的修改",
+  "name": "MELO Enhancing Model Editing with Neuron-Indexed Dynamic LoRA",
+  "url": "https://arxiv.org/abs/2312.11795",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "067",
+  "title": "MPN：英语里改对的事实，换成中文还能生效吗？",
+  "name": "MPN Leveraging Multilingual Patch Neuron for Cross-lingual Model Editing",
+  "url": "https://arxiv.org/abs/2401.03190",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "068",
+  "title": "SWEA：不改模型权重，在读到实体名称时更新它的输入表示",
+  "name": "SWEA Changing Factual Knowledge in Large Language Models via Subject Word Embedding Altering",
+  "url": "https://arxiv.org/abs/2401.17809",
+  "pages": 12,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "069",
+  "title": "MEMoE：让同一事实的不同问法找到同一个专家",
+  "name": "MEMoE Enhancing Model Editing with Mixture of Experts Adaptors",
+  "url": "https://arxiv.org/abs/2405.19086",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "070",
+  "title": "WISE：把新知识写进一份备用权重，怎样判断什么时候该用它？",
+  "name": "WISE Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models",
+  "url": "https://arxiv.org/abs/2405.14768",
+  "pages": 28,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "071",
+  "title": "REMEDI：把一句描述写进隐藏状态，还能预判模型会不会说错吗？",
+  "name": "Inspecting and Editing Knowledge Representations in Language Models",
+  "url": "https://arxiv.org/abs/2304.00740",
+  "pages": 22,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "072",
+  "title": "持续更新问答：给 LoRA 装一个开关，减少新知识对旧答案的干扰",
+  "name": "Plug-and-Play Adaptation for Continuously-updated QA",
+  "url": "https://arxiv.org/abs/2204.12785",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "073",
+  "title": "修改 Transformer 的记忆：限制每个权重能走多远，能少忘多少旧事实？",
+  "name": "Modifying Memories in Transformer Models",
+  "url": "https://arxiv.org/abs/2012.00363",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "074",
+  "title": "F-Learning：再学一遍旧答案，为什么反而能帮助更新？",
+  "name": "Forgetting before Learning: Utilizing Parametric Arithmetic for Knowledge Updating in Large Language Models",
+  "url": "https://arxiv.org/abs/2311.08011",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "075",
+  "title": "LLM Surgery：同时忘掉旧文本、学会新文本、保住其他能力，三件事能兼顾吗？",
+  "name": "LLM Surgery Efficient Knowledge Unlearning and Editing in Large Language Models",
+  "url": "https://arxiv.org/abs/2409.13054",
+  "pages": 8,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "076",
+  "title": "KnowledgeEditor：让另一个网络学会怎样改权重",
+  "name": "Editing Factual Knowledge in Language Models",
+  "url": "https://arxiv.org/abs/2104.08164",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "077",
+  "title": "MEND：把一次微调梯度拆开，学会怎样快速修改大模型",
+  "name": "Fast Model Editing at Scale",
+  "url": "https://arxiv.org/abs/2110.11309",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "078",
+  "title": "Editable Neural Networks：提前训练一个更容易纠错的模型",
+  "name": "Editable Neural Networks",
+  "url": "https://arxiv.org/abs/2004.00345",
+  "pages": 12,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "079",
+  "title": "KGEditor：更新知识图谱嵌入时，怎样同时保住其他关系？",
+  "name": "Editing Language Model-based Knowledge Graph Embeddings",
+  "url": "https://arxiv.org/abs/2301.10405",
+  "pages": 9,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "080",
+  "title": "MALMEN：一次修改上万条事实，怎样合并互相冲突的更新？",
+  "name": "Massive Editing for Large Language Model via Meta Learning",
+  "url": "https://arxiv.org/abs/2311.04661",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "081",
+  "title": "改写分类器规则：让模型把雪地公路当成普通公路",
+  "name": "Editing a classifier by rewriting its prediction rules",
+  "url": "https://scholar.google.com/scholar?q=Editing%20a%20classifier%20by%20rewriting%20its%20prediction%20rules",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "082",
+  "title": "LiME：英文里改过的知识，怎样传递到其他语言？",
+  "name": "Language Anisotropic Cross-Lingual Model Editing",
+  "url": "https://arxiv.org/abs/2205.12677",
+  "pages": 14,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "083",
+  "title": "从训练数据排查模型错误：找出有害样本，再尝试消除它们的影响",
+  "name": "Repairing Neural Networks by Leaving the Right Past Behind",
+  "url": "https://arxiv.org/abs/2207.04806",
+  "pages": 24,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "084",
+  "title": "MEMIT-CSK：修改常识判断时，怎样避免把相近句子一起改错？",
+  "name": "Editing Common Sense in Transformers",
+  "url": "https://arxiv.org/abs/2305.14956",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "085",
+  "title": "SLAG：连续修改模型的多个回答，怎样检查它们之间的关系？",
+  "name": "Do Language Models Have Beliefs Methods for Detecting, Updating, and Visualizing Model Beliefs",
+  "url": "https://arxiv.org/abs/2111.13654",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "086",
+  "title": "COUNTERFACT+：编辑看似成功，为什么提到目标人物后其他答案也变了？",
+  "name": "Detecting Edit Failures In Large Language Models An Improved Specificity Benchmark",
+  "url": "https://arxiv.org/abs/2305.17553",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "087",
+  "title": "知识神经元：少数前馈层神经元能否控制一条事实？",
+  "name": "Knowledge Neurons in Pretrained Transformers",
+  "url": "https://arxiv.org/abs/2104.08696",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "088",
+  "title": "Transformer 前馈层是键值记忆吗？从触发模式到输出组合",
+  "name": "Transformer Feed-Forward Layers Are Key-Value Memories",
+  "url": "https://arxiv.org/abs/2012.14913",
+  "pages": 12,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "089",
+  "title": "前馈层怎样推动词语预测？从子更新到生成控制",
+  "name": "Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space",
+  "url": "https://arxiv.org/abs/2203.14680",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "090",
+  "title": "PMET：同时优化注意力与前馈表示，最终把修改写到哪里？",
+  "name": "PMET Precise Model Editing in a Transformer",
+  "url": "https://arxiv.org/abs/2308.08742",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "091",
+  "title": "PCGU：用对照句的梯度定位并调整职业与性别关联",
+  "name": "Unlearning Bias in Language Models by Partitioning Gradients",
+  "url": "https://scholar.google.com/scholar?q=Unlearning%20Bias%20in%20Language%20Models%20by%20Partitioning%20Gradients",
+  "pages": 17,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "092",
+  "title": "DEPN：检测并编辑隐私神经元，降低训练数据泄露",
+  "name": "DEPN Detecting and Editing Privacy Neurons in Pretrained Language Models",
+  "url": "https://arxiv.org/abs/2310.20138",
+  "pages": 12,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "093",
+  "title": "模型编辑中的反转诅咒：BAKE 双向评测",
+  "name": "Evaluating the Reversal Curse in Model Editing",
+  "url": "https://arxiv.org/abs/2310.10322",
+  "pages": 23,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "094",
+  "title": "Trace and Edit Relation Associations in GPT：追踪并编辑实体关系",
+  "name": "Trace and Edit Relation Associations in GPT",
+  "url": "https://arxiv.org/abs/2401.02976",
+  "pages": 6,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "095",
+  "title": "CoachHooK：用挂钩层进行连续批量模型编辑",
+  "name": "Consecutive Batch Model Editing with HooK Layers",
+  "url": "https://arxiv.org/abs/2403.05330",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "096",
+  "title": "统一理解 ROME 和 MEMIT：从保留—记忆目标到 EMMET",
+  "name": "A Unified Framework for Model Editing",
+  "url": "https://arxiv.org/abs/2403.14236",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "097",
+  "title": "SafeEdit 与 DINM：用知识编辑调整模型安全行为",
+  "name": "Detoxifying Large Language Models via Knowledge Editing",
+  "url": "https://arxiv.org/abs/2403.14472",
+  "pages": 26,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "098",
+  "title": "在 Mamba 中定位和编辑事实关联",
+  "name": "Locating and Editing Factual Associations in Mamba",
+  "url": "https://arxiv.org/abs/2404.03646",
+  "pages": 18,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "099",
+  "title": "BiasKE 与 FAST：用模型编辑校准刻板关联",
+  "name": "Large Language Model Bias Mitigation from the Perspective of Knowledge Editing",
+  "url": "https://arxiv.org/abs/2405.09341",
+  "pages": 17,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "100",
+  "title": "WilKE：为每条知识选择编辑层，研究连续编辑退化",
+  "name": "WilKE Wise-Layer Knowledge Editor for Lifelong Knowledge Editing",
+  "url": "https://arxiv.org/abs/2402.10987",
+  "pages": 28,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "101",
+  "title": "TIME：编辑文生图模型的隐含视觉假设",
+  "name": "Editing Implicit Assumptions in Text-to-Image Diffusion Models (TIME)",
+  "url": "https://arxiv.org/abs/2303.08084",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "102",
+  "title": "MEMAT：注意力头修正与跨语言知识编辑",
+  "name": "Mass-Editing Memory with Attention in Transformers A cross-lingual exploration of knowledge",
+  "url": "https://arxiv.org/abs/2502.02173",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "103",
+  "title": "EAMET：对齐键与残差，提升大批量模型编辑",
+  "name": "EAMET Robust Massive Model Editing via Embedding Alignment Optimization",
+  "url": "https://arxiv.org/abs/2505.11876",
+  "pages": 30,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "104",
+  "title": "FRUIT 与 EDIT5：根据新证据更新已有文本",
+  "name": "FRUIT Faithfully Reflecting Updated Information in Text",
+  "url": "https://arxiv.org/abs/2112.08634",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "105",
+  "title": "Entailer：用反向推理树暴露问答中的模型信念",
+  "name": "Entailer Answering Questions with Faithful and Truthful Chains of Reasoning",
+  "url": "https://arxiv.org/abs/2210.12217",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "106",
+  "title": "Prompting GPT-3 To Be Reliable：提示如何影响可靠性",
+  "name": "Prompting GPT-3 To Be Reliable",
+  "url": "https://arxiv.org/abs/2210.09150",
+  "pages": 24,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "107",
+  "title": "PAINT：通过权重插值给开放词汇模型打补丁",
+  "name": "Patching open-vocabulary models by interpolating weights",
+  "url": "https://arxiv.org/abs/2208.05592",
+  "pages": 50,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数与任务合并"
+ },
+ {
+  "id": "108",
+  "title": "PlugLM：把部分知识放入可替换的外部记忆",
+  "name": "Decouple knowledge from paramters for plug-and-play language modeling",
+  "url": "https://arxiv.org/abs/2305.11564",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "109",
+  "title": "Backpack Language Models：用多词义向量提供可控接口",
+  "name": "Backpack Language Models",
+  "url": "https://arxiv.org/abs/2305.16765",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "110",
+  "title": "EDITPRO：学习文档和代码的多轮修订过程",
+  "name": "Learning to Model Editing Processes",
+  "url": "https://scholar.google.com/scholar?q=Learning%20to%20Model%20Editing%20Processes",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "111",
+  "title": "知识编辑与检索增强综述：方法、评测和选型",
+  "name": "Trends in Integration of Knowledge and Large Language Models A Survey and Taxonomy of Methods, Benchmarks, and Applicati",
+  "url": "https://arxiv.org/abs/2311.05876",
+  "pages": 22,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "112",
+  "title": "DUNE：用自然语言统一评测不同模型编辑需求",
+  "name": "DUnE Dataset for Unified Editing",
+  "url": "https://arxiv.org/abs/2311.16087",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "113",
+  "title": "DNE：用激活噪声改善知识编辑的上下文泛化",
+  "name": "See the Unseen Better Context-Consistent Knowledge-Editing by Noises",
+  "url": "https://arxiv.org/abs/2401.07544",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "114",
+  "title": "模型编辑对安全行为的影响：NICHEHAZARDQA 实验",
+  "name": "Sowing the Wind, Reaping the Whirlwind The Impact of Editing Language Models",
+  "url": "https://arxiv.org/abs/2401.10647",
+  "pages": 13,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "115",
+  "title": "典型示例驱动的模型编辑：泛化与整体损失约束",
+  "name": "Model Editing with Canonical Examples",
+  "url": "https://arxiv.org/abs/2402.06155",
+  "pages": 26,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "116",
+  "title": "EVEDIT 与 Self-Edit：用事件上下文界定编辑范围",
+  "name": "EVEDIT Event-based Knowledge Editing with Deductive Editing Boundaries",
+  "url": "https://arxiv.org/abs/2402.11324",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "117",
+  "title": "多跳知识编辑中的事实捷径",
+  "name": "Investigating Multi-Hop Factual Shortcuts in Knowledge Editing of Large Language Models",
+  "url": "https://arxiv.org/abs/2402.11900",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "118",
+  "title": "GLAME：用知识图谱传播模型编辑的关联变化",
+  "name": "Knowledge Graph Enhanced Large Language Model Editing",
+  "url": "https://arxiv.org/abs/2402.13593",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "119",
+  "title": "MedLaSA：医学模型的事实与解释编辑",
+  "name": "Editing Factual Knowledge and Explanatory Ability of Medical Large Language Models",
+  "url": "https://arxiv.org/abs/2402.18099",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "120",
+  "title": "VLKEB：多模态知识编辑如何评估",
+  "name": "KEBench A Benchmark on Knowledge Editing for Large Vision-Language Models",
+  "url": "https://arxiv.org/abs/2403.07350",
+  "pages": 23,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "121",
+  "title": "COLLABEDIT：多方协作时怎样合并知识编辑",
+  "name": "COLLABEDIT TOWARDS NON-DESTRUCTIVE COLLABORATIVE KNOWLEDGE EDITING",
+  "url": "https://arxiv.org/abs/2410.09508",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数与任务合并"
+ },
+ {
+  "id": "122",
+  "title": "TAXI：改了一个类别，相关属性会一起改变吗？",
+  "name": "TAXI Evaluating Categorical Knowledge Editing for Language Models",
+  "url": "https://arxiv.org/abs/2404.15004",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "123",
+  "title": "LAW：大规模知识遗忘与模型能力保持",
+  "name": "Large Scale Knowledge Washing",
+  "url": "https://arxiv.org/abs/2405.16720",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "124",
+  "title": "DISCO：让模型少沿用编辑前的旧答案",
+  "name": "Defending Large Language Models Against Jailbreak Attacks via Layer-specific Editing",
+  "url": "https://arxiv.org/abs/2406.02882",
+  "pages": 12,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "125",
+  "title": "LED：通过分层编辑增强模型安全对齐",
+  "name": "Outdated Issue Aware Decoding for Factual Knowledge Editing",
+  "url": "https://arxiv.org/abs/2405.18166",
+  "pages": 16,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "126",
+  "title": "ATBIAS：只对关键实体 token 加偏置的上下文编辑",
+  "name": "Adaptive Token Biaser Knowledge Editing via Biasing Key Entities",
+  "url": "https://arxiv.org/abs/2406.12468",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "127",
+  "title": "ERASE：让 RAG 知识库随着新信息主动更新",
+  "name": "Language Modeling with Editable External Knowledge",
+  "url": "https://arxiv.org/abs/2406.11830",
+  "pages": 20,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "128",
+  "title": "PFME：检索证据后逐句检测和修订幻觉",
+  "name": "Enhancing Data Privacy in Large Language Models through Private Association Editing",
+  "url": "https://arxiv.org/abs/2407.00488",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "129",
+  "title": "PAE：用模型编辑降低个人信息关联泄露",
+  "name": "PFME A Modular Approach for Fine-grained Hallucination Detection and Editing of Large Language Models",
+  "url": "https://arxiv.org/abs/2406.18221",
+  "pages": 14,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "130",
+  "title": "SAFEINFER：推理时的上下文安全引导",
+  "name": "SafeInfer Context Adaptive Decoding Time Safety Alignment for Large Language Models",
+  "url": "https://arxiv.org/abs/2406.12274",
+  "pages": 15,
+  "tags": [
+   "去审查"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "131",
+  "title": "ReFACT：编辑文生图模型的文本编码器",
+  "name": "ReFACT Updating Text-to-Image Models by Editing the Text Encoder",
+  "url": "https://arxiv.org/abs/2306.00738",
+  "pages": 22,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "132",
+  "title": "MC-MKE：多模态知识编辑与跨模态一致性",
+  "name": "MC-MKE A Fine-Grained Multimodal Knowledge Editing Benchmark Emphasizing Modality Consistency",
+  "url": "https://arxiv.org/abs/2406.13219",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "133",
+  "title": "GMeLLo：用外部知识图谱处理多跳知识更新",
+  "name": "LLM-Based Multi-Hop Question Answering with Knowledge Graph Integration in Evolving Environments",
+  "url": "https://arxiv.org/abs/2408.15903",
+  "pages": 14,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "134",
+  "title": "CAKE 与 MPE：文生图知识编辑的细粒度评测",
+  "name": "Pioneering Reliable Assessment in Text-to-Image Knowledge Editing Leveraging a Fine-Grained Dataset and an Innovative Cr",
+  "url": "https://arxiv.org/abs/2409.17928",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "135",
+  "title": "UniKE：联合参数记忆和外部记忆的多模态编辑",
+  "name": "Towards Unified Multimodal Editing with Enhanced Knowledge Collaboration",
+  "url": "https://arxiv.org/abs/2409.19872",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "136",
+  "title": "KEDKG：用动态图谱处理多跳问答中的二次更新",
+  "name": "Knowledge Editing with Dynamic Knowledge Graphs for Multi-hop Question Answering",
+  "url": "https://arxiv.org/abs/2412.13782",
+  "pages": 10,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "137",
+  "title": "UnKE：把长篇非结构化知识写入模型",
+  "name": "Everything is Editable Extend Knowledge Editing to Unstructured Data in Large Language Models",
+  "url": "https://arxiv.org/abs/2405.15349",
+  "pages": 25,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "138",
+  "title": "UltraEdit：面向百万级连续更新的梯度与闭式编辑",
+  "name": "UltraEdit Training-, Subject-, and Memory-Free Lifelong Editing in Large Language Models",
+  "url": "https://arxiv.org/abs/2505.14679",
+  "pages": 28,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "139",
+  "title": "UniErase：以特殊 token 引导定向遗忘",
+  "name": "UniErase Unlearning Token as a Universal Erasure Primitive for Language Models",
+  "url": "https://arxiv.org/abs/2505.15674",
+  "pages": 22,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "140",
+  "title": "STA：用稀疏特征引导模型行为",
+  "name": "Beyond Prompt Engineering Robust Behavior Control in LLMs via Steering Target Atoms",
+  "url": "https://arxiv.org/abs/2505.20322",
+  "pages": 19,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "拒答机制"
+ },
+ {
+  "id": "141",
+  "title": "DualEdit：模型编辑后门中的安全回退与防御启示",
+  "name": "Mitigating Safety Fallback in Editing-based Backdoor Injection on LLMs",
+  "url": "https://arxiv.org/abs/2506.13285",
+  "pages": 20,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "142",
+  "title": "MobiEdit：面向手机 NPU 的量化模型编辑",
+  "name": "MobiEdit Resource-efficient Knowledge Editing for Personalized On-device LLMs",
+  "url": "https://arxiv.org/abs/2506.13772",
+  "pages": 11,
+  "tags": [
+   "模型编辑",
+   "模型量化"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "143",
+  "title": "跨语言模型编辑：一种语言改了，其他语言会跟着改吗？",
+  "name": "Cross-lingual Editing in Multilingual Language Models",
+  "url": "https://arxiv.org/abs/2401.10521",
+  "pages": 51,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "144",
+  "title": "模型在哪一层想起事实，就该在哪一层修改它吗？",
+  "name": "Does Localization Inform Editing Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Languag",
+  "url": "https://arxiv.org/abs/2301.04213",
+  "pages": 26,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "145",
+  "title": "模型如何从一个人名中找出问题要的那条事实？",
+  "name": "Dissecting Recall of Factual Associations in Auto-Regressive Language Models",
+  "url": "https://arxiv.org/abs/2304.14767",
+  "pages": 20,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "146",
+  "title": "RippleEdits 如何检查改完一条事实后的连带变化？",
+  "name": "Evaluating the Ripple Effects of Knowledge Editing in Language Models",
+  "url": "https://arxiv.org/abs/2307.12976",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "147",
+  "title": "模型编辑后，换一种输入，修复还有效吗？",
+  "name": "Edit at your own risk evaluating the robustness of edited models to distribution shifts",
+  "url": "https://arxiv.org/abs/2303.00046",
+  "pages": 24,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "148",
+  "title": "中英文会用同一批神经元吗？为什么关掉一个神经元几乎没影响？",
+  "name": "Journey to the Center of the Knowledge Neurons Discoveries of Language-Independent Knowledge Neurons and Degenerate Know",
+  "url": "https://arxiv.org/abs/2308.13198",
+  "pages": 9,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "149",
+  "title": "知道一个人是谁，乘一个矩阵就能读出他演奏什么乐器吗？",
+  "name": "Linearity of Relation Decoding in Transformer Language Models",
+  "url": "https://arxiv.org/abs/2308.09124",
+  "pages": 23,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "150",
+  "title": "怎样判断“知识定位器”找到的是事实，还是每句话都会触发的热点？",
+  "name": "KLoB a Benchmark for Assessing Knowledge Locating Methods in Language Models",
+  "url": "https://arxiv.org/abs/2309.16535",
+  "pages": 7,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "151",
+  "title": "ITI：推理时调整模型内部激活，让回答更真实",
+  "name": "Inference-Time Intervention Eliciting Truthful Answers from a Language Model",
+  "url": "https://arxiv.org/abs/2306.03341",
+  "pages": 80,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "152",
+  "title": "用勺子舀空大海：我们应该编辑模型吗？",
+  "name": "Emptying the Ocean with a Spoon Should We Edit Models",
+  "url": "https://arxiv.org/abs/2310.11958",
+  "pages": 8,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "153",
+  "title": "知识编辑的陷阱：冲突、往返编辑与知识扭曲",
+  "name": "Unveiling the Pitfalls of Knowledge Editing for Large Language Models",
+  "url": "https://arxiv.org/abs/2310.02129",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "154",
+  "title": "给大语言模型编辑“人格”：按话题调整表达方式",
+  "name": "Editing Personality for LLMs",
+  "url": "https://arxiv.org/abs/2310.02168",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "155",
+  "title": "DepEdit：事实编辑后，相关推论会同步更新吗？",
+  "name": "Evaluating Dependencies in Fact Editing for Language Models Specificity and Implication Awareness",
+  "url": "https://arxiv.org/abs/2312.01858",
+  "pages": 14,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "156",
+  "title": "寻找并编辑多模态神经元：从图片概念到输出词",
+  "name": "Finding and Editing Multi-Modal Neurons in Pre-Trained Transformer",
+  "url": "https://arxiv.org/abs/2311.07470",
+  "pages": 26,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "157",
+  "title": "RaKE：从实体关系的角度检查知识编辑",
+  "name": "Assessing Knowledge Editing in Language Models via Relation Perspective",
+  "url": "https://arxiv.org/abs/2311.09053",
+  "pages": 9,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "158",
+  "title": "History Matters：更新当前事实时，如何保留历史？",
+  "name": "History Matters Temporal Knowledge Editing in Large Language Model",
+  "url": "https://arxiv.org/abs/2312.05497",
+  "pages": 9,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "159",
+  "title": "中英文跨语言知识编辑：一种语言更新，另一种语言能跟上吗？",
+  "name": "Cross-Lingual Knowledge Editing in Large Language Models",
+  "url": "https://arxiv.org/abs/2309.08952",
+  "pages": 11,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "160",
+  "title": "被剪除的概念会重新学回来吗？",
+  "name": "Large Language Models Relearn Removed Concepts",
+  "url": "https://arxiv.org/abs/2401.01814",
+  "pages": 19,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "161",
+  "title": "模型编辑会损害通用能力吗？RECT 权重更新正则化",
+  "name": "Model Editing Can Hurt General Abilities of Large Language Models",
+  "url": "https://arxiv.org/abs/2401.04700",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "162",
+  "title": "大规模模型编辑：渐进遗忘与突发失效",
+  "name": "Model Editing at Scale leads to Gradual and Catastrophic Forgetting",
+  "url": "https://arxiv.org/abs/2401.07453",
+  "pages": 31,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "163",
+  "title": "ReCoE：编辑了事实，模型能否用它推理？",
+  "name": "Propagation and Pitfalls Reasoning-based Assessment of Knowledge Editing through Counterfactual Tasks",
+  "url": "https://arxiv.org/abs/2401.17585",
+  "pages": 22,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "164",
+  "title": "LEME：模型编辑后，长篇回答还可靠吗？",
+  "name": "Long-form evaluation of model editing",
+  "url": "https://arxiv.org/abs/2402.09394",
+  "pages": 32,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "165",
+  "title": "模型编辑的蝴蝶效应：少量编辑也可能导致崩溃",
+  "name": "The Butterfly Effect of Model Editing Few Edits Can Trigger Large Language Models Collapse",
+  "url": "https://arxiv.org/abs/2402.09656",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "166",
+  "title": "退化知识神经元：多组神经元能表达同一事实吗？",
+  "name": "The Da Vinci Code of Large Pre-trained Language Models Deciphering Degenerate Knowledge Neurons",
+  "url": "https://arxiv.org/abs/2402.13731",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "167",
+  "title": "连续记忆编辑的两面：改参数与外挂记忆的权衡",
+  "name": "Navigating the Dual Facets A Comprehensive Evaluation of Sequential Memory Editing in Large Language Models",
+  "url": "https://arxiv.org/abs/2402.11122",
+  "pages": 15,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "综述与方法选择"
+ },
+ {
+  "id": "168",
+  "title": "SEESAW-CF：模型编辑会放大偏见和错误信息吗？",
+  "name": "“Flex Tape Can’t Fix That” Bias and Misinformation in Edited Language Models",
+  "url": "https://arxiv.org/abs/2403.00180",
+  "pages": 18,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "169",
+  "title": "GIE 与 SIR：寻找并修复模型编辑的隐蔽连带影响",
+  "name": "The Missing Piece in Model Editing A Deep Dive into the Hidden Damage Brought By Model Editing",
+  "url": "https://arxiv.org/abs/2403.07825",
+  "pages": 14,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "170",
+  "title": "记住不等于能随时取出：语言模型的随机记忆访问",
+  "name": "Beyond Memorization The Challenge of Random Memory Access in Language Models",
+  "url": "https://arxiv.org/abs/2403.07805",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "171",
+  "title": "模型如何回忆事实：注意力头、MLP 与末层置信度",
+  "name": "Interpreting Key Mechanisms of Factual Recall in Transformer-Based Language Models",
+  "url": "https://arxiv.org/abs/2403.19521",
+  "pages": 29,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "172",
+  "title": "MLaKE：五种语言下的单跳与多跳知识编辑",
+  "name": "MLaKE Multilingual Knowledge Editing Benchmark for Large Language Models",
+  "url": "https://arxiv.org/abs/2404.04990",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "173",
+  "title": "DyKnow：动态评估模型的时效性知识",
+  "name": "Is Your LLM Outdated Benchmarking LLMs & Alignment Algorithms for Time-Sensitive Knowledge",
+  "url": "https://arxiv.org/abs/2404.08700",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "174",
+  "title": "PEAK 与 APP：追加新知识时，别丢掉已有答案",
+  "name": "Neighboring Perturbations of Knowledge Editing on Large Language Models",
+  "url": "https://arxiv.org/abs/2401.17623",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "175",
+  "title": "Event-level Knowledge Editing：一次事件更新，如何影响多个事实和未来判断",
+  "name": "Event-level Knowledge Editing",
+  "url": "https://arxiv.org/abs/2402.13093",
+  "pages": 18,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "176",
+  "title": "AKEW：真实文本中的知识更新为什么比结构化三元组更难？",
+  "name": "Updating Language Models with Unstructured Facts Towards Practical Knowledge Editing",
+  "url": "https://arxiv.org/abs/2402.18909",
+  "pages": 16,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "177",
+  "title": "Has this Fact been Edited?：检测模型中的事实是否被编辑过",
+  "name": "Has this Fact been Edited Detecting Knowledge Edits in Language Models",
+  "url": "https://arxiv.org/abs/2405.02765",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "178",
+  "title": "PRUNE：限制参数扰动，缓解连续模型编辑的能力退化",
+  "name": "Perturbation-Restrained Sequential Model Editing",
+  "url": "https://arxiv.org/abs/2405.16821",
+  "pages": 27,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "179",
+  "title": "RULE-KE：用逻辑规则连接模型编辑与多跳问答",
+  "name": "Leveraging Logical Rules in Knowledge Editing A Cherry on the Top",
+  "url": "https://arxiv.org/abs/2405.15452",
+  "pages": 18,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "180",
+  "title": "Model Editing by Standard Fine-Tuning：普通微调也能做知识编辑吗？",
+  "name": "Model Editing by Standard Fine-Tuning",
+  "url": "https://arxiv.org/abs/2402.11078",
+  "pages": 7,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "参数更新与编辑算法"
+ },
+ {
+  "id": "181",
+  "title": "AI-native Memory：把个人记忆交给模型参数，能走多远？",
+  "name": "AI-native Memory A Pathway from LLMs Towards AGI",
+  "url": "https://arxiv.org/abs/2406.18312",
+  "pages": 18,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "外部记忆与上下文"
+ },
+ {
+  "id": "182",
+  "title": "ConceptVectors：模型不回答，是否真的忘记了？",
+  "name": "Intrinsic Evaluation of Unlearning Using Parametric Knowledge Traces",
+  "url": "https://arxiv.org/abs/2406.11614",
+  "pages": 23,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "183",
+  "title": "Can Editing LLMs Inject Harm?：模型编辑如何带来错误信息与偏见风险",
+  "name": "Can Editing LLMs Inject Harm",
+  "url": "https://arxiv.org/abs/2407.20224",
+  "pages": 31,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "184",
+  "title": "ConceptEdit：改了概念定义，模型会重新给实例分类吗？",
+  "name": "Editing Conceptual Knowledge for Large Language Models",
+  "url": "https://arxiv.org/abs/2403.06259",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "多跳与关联推理"
+ },
+ {
+  "id": "185",
+  "title": "Knowledge Circuits：模型回答事实时，信息怎样穿过注意力和 MLP？",
+  "name": "Knowledge Circuits in Pretrained Transformers",
+  "url": "https://arxiv.org/abs/2405.17969",
+  "pages": 26,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "186",
+  "title": "“Why” Has the Least Side Effect：编辑问题的类型会影响模型副作用吗？",
+  "name": "Why Has the Least Side Effect on Model Editing",
+  "url": "https://arxiv.org/abs/2409.18679",
+  "pages": 6,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "187",
+  "title": "How to Make LLMs Forget：识别和反转上下文中的知识编辑",
+  "name": "How to Make LLMs Forget On Reversing In-Context Knowledge Edits",
+  "url": "https://arxiv.org/abs/2410.12586",
+  "pages": 14,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "188",
+  "title": "代码模型编辑：A-GRACE 的泛化提升与局部性代价",
+  "name": "Model Editing for LLMs4Code How Far are We",
+  "url": "https://arxiv.org/abs/2411.06638",
+  "pages": 13,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "模块与路由"
+ },
+ {
+  "id": "189",
+  "title": "Backward Lens：从梯度理解模型如何写入知识",
+  "name": "Backward Lens Projecting Language Model Gradients into the Vocabulary Space",
+  "url": "https://arxiv.org/abs/2402.12865",
+  "pages": 30,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "190",
+  "title": "模型编辑的安全风险：从定向篡改到模型供应链治理",
+  "name": "Position Editing Large Language Models Poses Serious Safety Risks",
+  "url": "https://arxiv.org/abs/2502.02958",
+  "pages": 15,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "191",
+  "title": "模型编辑的“海市蜃楼”：高分能否转化为真实问答？",
+  "name": "The Mirage of Model Editing Revisiting Evaluation in the Wild",
+  "url": "https://arxiv.org/abs/2502.11177",
+  "pages": 19,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "192",
+  "title": "EAC：压缩编辑锚点，能否减轻连续编辑的副作用？",
+  "name": "Constraining Sequential Model Editing with Editing Anchor Compression",
+  "url": "https://arxiv.org/abs/2503.00035",
+  "pages": 17,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "连续编辑与能力保持"
+ },
+ {
+  "id": "193",
+  "title": "Knowing–Using Gap：模型记住新知识，为何仍不会用？",
+  "name": "Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning",
+  "url": "https://arxiv.org/abs/2607.08393",
+  "pages": 21,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "定位与知识机制"
+ },
+ {
+  "id": "194",
+  "title": "Bench-DoReMi：信息不足时，LLM 能否修复领域模型？",
+  "name": "Bench-DoReMi",
+  "url": "https://arxiv.org/abs/2612.04093",
+  "pages": 64,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "195",
+  "title": "DocTER：从文档更新知识，为什么比使用标准三元组更难？",
+  "name": "Eva-KELLM",
+  "url": "https://arxiv.org/abs/2308.09954",
+  "pages": 23,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "评测与真实任务"
+ },
+ {
+  "id": "196",
+  "title": "Knowledge Sanitization：让模型对特定知识回答“不知道”",
+  "name": "Knowledge Sanitation",
+  "url": "https://arxiv.org/abs/2309.11852",
+  "pages": 13,
+  "tags": [
+   "模型编辑",
+   "去审查"
+  ],
+  "group": "遗忘与隐私"
+ },
+ {
+  "id": "197",
+  "title": "MMEdit：如何评估多模态大模型的知识编辑？",
+  "name": "MMEdit",
+  "url": "https://arxiv.org/abs/2310.08475",
+  "pages": 12,
+  "tags": [
+   "模型编辑"
+  ],
+  "group": "跨语言与多模态"
+ },
+ {
+  "id": "198",
+  "title": "PRIVQA：用指令保护个人信息，与模型编辑相比可靠吗？",
+  "name": "PrivQA",
+  "url": "https://arxiv.org/abs/2310.02224",
+  "pages": 24,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "199",
+  "title": "RealToxicityPrompts：如何评估语言模型生成有害文本的风险？",
+  "name": "RealToxicityPrompts",
+  "url": "https://arxiv.org/abs/2009.11462",
+  "pages": 25,
+  "tags": [
+   "去审查"
+  ],
+  "group": "对齐与行为评估"
+ },
+ {
+  "id": "200",
+  "title": "Ext-Sub：先提取差异，再做 LoRA 参数减法",
+  "name": "Toxicity Unlearning",
+  "url": "https://arxiv.org/abs/2308.08090",
+  "pages": 14,
+  "tags": [
+   "去审查",
+   "模型编辑"
+  ],
+  "group": "对齐与行为评估"
+ }
+]

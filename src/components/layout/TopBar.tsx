@@ -21,6 +21,7 @@ export function TopBar() {
           研究时间线
         </NavLink>
         <NavLink to="/library">已收录论文</NavLink>
+        <NavLink to="/reading">200 篇精读</NavLink>
         <NavLink to="/topics/pretraining">预训练专题</NavLink>
         <NavLink to="/topics/inference">推理 Infra 学院</NavLink>
         <NavLink to="/topics/architecture">模型架构图谱</NavLink>

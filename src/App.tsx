@@ -7,6 +7,7 @@ import { LibraryPage } from './pages/LibraryPage'
 import { PaperRouter } from './pages/PaperRouter'
 
 type Theme = 'light' | 'dark'
+const ReadingPage = lazy(() => import('./pages/ReadingPage'))
 const PretrainingPage = lazy(() => import('./pages/PretrainingPage'))
 const InferencePage = lazy(() => import('./pages/InferencePage'))
 const ArchitecturePage = lazy(() => import('./pages/ArchitecturePage'))
@@ -44,6 +45,7 @@ export default function App() {
       <main className="app-main">
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/reading/:id?" element={<Suspense fallback={<p>正在载入精读目录…</p>}><ReadingPage /></Suspense>} />
           <Route path="/library" element={<LibraryPage />} />
           <Route path="/library/:id" element={<LibraryDetailPage />} />
           <Route path="/papers/:slug" element={<PaperRouter />} />

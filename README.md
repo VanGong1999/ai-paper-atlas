@@ -14,6 +14,8 @@ AI Paper Atlas 是一个面向 AI 学习者、研究者和工程师的开源交�
 
 这里不只是“论文摘要列表”：你可以沿着引用和时间线理解一个方法为什么出现，拖动参数观察小规模计算，打开论文原文页码核对证据，再把学习路径保存到 URL 中分享给别人。
 
+[200 篇中文精读与专题综述](https://vangong1999.github.io/ai-paper-atlas/reading) · [按方向浏览 Markdown](public/reading/分类.md) · [下载离线合集](https://vangong1999.github.io/ai-paper-atlas/reading200.zip)
+
 ## 为什么值得打开
 
 - **从概念到机制**：用动画、公式、张量和小规模演算解释 Attention、MoE、KV Cache、RL、蒸馏等核心概念。

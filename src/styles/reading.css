@@ -1,0 +1,30 @@
+.rd{max-width:1140px;margin:auto;padding:36px clamp(16px,4vw,50px) 90px;line-height:1.8;color:var(--text);overflow-wrap:anywhere}
+.rd h1{font-size:clamp(30px,4vw,50px);line-height:1.35;margin:22px 0}
+.rd small,.rd>p,.rd-bar{color:var(--muted)}
+.rd a,.rd b{color:var(--accent-ink)}
+.rd a:hover{text-decoration:underline}
+.rd-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;font-size:14px;margin:18px 0}
+.rd-topics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}
+.rd-topics a{padding:22px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-top:3px solid var(--accent-ink);border-radius:9px;font-size:14px}
+.rd-topics a:nth-child(2){border-top-color:var(--orange)}
+.rd-topics a:nth-child(3){border-top-color:var(--blue)}
+.rd h2{font-size:22px;margin:12px 0}
+.rd button,.rd input,.rd select{color:var(--text);background:var(--surface);padding:10px 12px;border-radius:7px;border:1px solid var(--line-strong);font:inherit;max-width:100%}
+.rd button,.rd select{cursor:pointer}
+.rd input{flex:1;min-width:170px}
+.rd button[aria-pressed=true],.rd button:hover,.rd-row:hover{background:var(--accent-fill)}
+.rd .rd-row{display:grid;grid-template-columns:42px 1fr auto;align-items:center;color:var(--text);padding:17px 4px;border-bottom:1px solid var(--line);gap:8px}
+.rd-row small{display:block;font-size:12px}
+.rd-detail{max-width:920px}
+.rd article{font-size:17px;line-height:1.95;margin:32px 0}
+.rd article h1{font-size:clamp(26px,4vw,38px)}
+.rd article h2{margin-top:36px;border-top:1px solid var(--line);padding-top:20px}
+.rd article p,.rd article li{margin:14px 0}
+.rd article ul,.rd article ol{padding-left:1.6em}
+.rd article table,.rd pre,.rd .katex-display{display:block;overflow-x:auto;margin:20px 0}
+.rd article table{font-size:15px;border-collapse:collapse;white-space:nowrap}
+.rd td,.rd th{border:1px solid var(--line-strong);padding:8px 14px}
+.rd th,.rd code,.rd pre{background:var(--surface-2)}
+.rd pre{padding:15px}
+.rd article a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.rd-topics{grid-template-columns:1fr}.rd article{font-size:16px}.rd .rd-row{grid-template-columns:32px 1fr}.rd-row>small{display:none}}
